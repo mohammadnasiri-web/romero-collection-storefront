@@ -32,13 +32,17 @@ function initRack(root){
   if(dragged){event.preventDefault();return}
   if(i!==current){event.preventDefault();go(i)}
  }));
+ stage.addEventListener('dragstart',event=>event.preventDefault());
  stage.addEventListener('pointerdown',event=>{
   if(event.button!==0&&event.pointerType==='mouse')return;
   startX=event.clientX;startY=event.clientY;dragged=false;
  });
  stage.addEventListener('pointermove',event=>{
   if(startX===null)return;
-  if(Math.abs(event.clientX-startX)>8){stage.classList.add('is-dragging')}
+  if(Math.abs(event.clientX-startX)>8){
+   stage.classList.add('is-dragging');
+   if(stage.setPointerCapture&&!stage.hasPointerCapture(event.pointerId))stage.setPointerCapture(event.pointerId);
+  }
  });
  stage.addEventListener('pointerup',event=>{
   if(startX===null)return;
@@ -60,3 +64,4 @@ function boot(){document.querySelectorAll('.romero-rack').forEach(root=>{if(root
 if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',boot);else boot();
 if(window.elementorFrontend?.hooks)window.elementorFrontend.hooks.addAction('frontend/element_ready/romero_rack.default',boot);
 })();
+
