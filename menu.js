@@ -9,4 +9,16 @@ document.querySelectorAll('.mega-layout').forEach(layout=>{
  }));
 });
 const menuButton=document.getElementById('mega-toggle')||document.getElementById('menu-button');
-if(menuButton) new MutationObserver(()=>document.body.classList.toggle('menu-open',menuButton.getAttribute('aria-expanded')==='true')).observe(menuButton,{attributes:true,attributeFilter:['aria-expanded']});
+if(menuButton){
+ const positionMenu=()=>{
+  const header=document.querySelector('.header');
+  if(header) document.documentElement.style.setProperty('--menu-top',Math.round(header.getBoundingClientRect().bottom)+'px');
+ };
+ new MutationObserver(()=>{
+  const opened=menuButton.getAttribute('aria-expanded')==='true';
+  document.body.classList.toggle('menu-open',opened);
+  if(opened) positionMenu();
+ }).observe(menuButton,{attributes:true,attributeFilter:['aria-expanded']});
+ window.addEventListener('resize',positionMenu);
+ window.addEventListener('scroll',()=>{if(document.body.classList.contains('menu-open')) positionMenu()},{passive:true});
+}
