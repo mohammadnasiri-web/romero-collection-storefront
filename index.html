@@ -80,7 +80,7 @@
     const megaToggle=document.getElementById('mega-toggle'),megaMenu=document.getElementById('mega-menu');megaToggle.addEventListener('click',()=>{const open=megaMenu.classList.toggle('open');megaToggle.setAttribute('aria-expanded',String(open))});document.addEventListener('click',e=>{if(!e.target.closest('.nav-shell')){megaMenu.classList.remove('open');megaToggle.setAttribute('aria-expanded','false')}});document.addEventListener('keydown',e=>{if(e.key==='Escape'){megaMenu.classList.remove('open');megaToggle.setAttribute('aria-expanded','false');megaToggle.focus()}});
   document.querySelectorAll('.switcher button').forEach((button,index)=>button.onclick=()=>{document.querySelectorAll('.campaign>a').forEach((slide,i)=>slide.hidden=i!==index);document.querySelectorAll('.switcher button').forEach((dot,i)=>dot.setAttribute('aria-pressed',String(i===index)))});
 </script>
-<nav class="mobile-bottom" aria-label="ناوبری موبایل"><a href="index.html"><b>⌂</b>خانه</a><a class="current" href="categories/women.html"><b>▦</b>دسته‌بندی‌ها</a><a href="categories/featured.html"><b>♡</b>علاقه‌مندی</a><a href="categories/women.html"><b>🛒</b>سبد خرید</a><a href="categories/women.html"><b>♙</b>حساب کاربری</a></nav><script src="menu.js"></script></body>
+<nav class="mobile-bottom" aria-label="ناوبری موبایل"><a href="index.html"><b>⌂</b>خانه</a><button type="button" class="current" data-open-categories aria-expanded="false" aria-controls="mega-menu"><b>▦</b>دسته‌بندی‌ها</button><a href="categories/featured.html"><b>♡</b>علاقه‌مندی</a><a href="categories/women.html"><b>🛒</b>سبد خرید</a><a href="categories/women.html"><b>♙</b>حساب کاربری</a></nav><script src="menu.js"></script></body>
 </html>
 
 
