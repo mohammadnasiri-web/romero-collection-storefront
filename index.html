@@ -55,10 +55,23 @@
 .look-stage{width:100%;max-width:472px;max-height:none;justify-self:center;align-self:center;aspect-ratio:4/5}.look-stage>img{object-fit:fill}.look-select.look-crop img{position:absolute;left:50%;top:50%;width:var(--zoom);height:auto;max-width:none;aspect-ratio:4/5;object-fit:fill;transform:translate(var(--tx),var(--ty))}.look-select.look-crop span{z-index:1}.look-cards{grid-auto-columns:minmax(115px,1fr)}
 @media(max-width:900px){.look-stage{max-width:none}}@media(max-width:760px){.look-cards{grid-auto-columns:37%}}
 .romero-announcement.campaign-strip{min-height:42px;width:100%;display:flex;align-items:center;justify-content:center;gap:8px;padding:8px 16px;background:linear-gradient(100deg,#550d1c,#811027,#550d1c);color:#fff;font-size:13px;font-weight:650;line-height:1.6;letter-spacing:0;border-bottom:1px solid #ffffff24}.romero-announcement svg{flex:none}
+
+/* Animated announcement and original Romero editorial image. */
+.romero-announcement.campaign-strip{height:42px;min-height:42px;overflow:hidden;padding:0 12px;display:flex;justify-content:center;align-items:center}
+.romero-announcement-window{width:100%;height:42px;overflow:hidden;text-align:center}
+.romero-announcement-track{display:flex;flex-direction:column;animation:romero-message-roll 12s cubic-bezier(.5,0,.2,1) infinite;will-change:transform}
+.romero-announcement-track span{height:42px;min-height:42px;display:grid;place-items:center;line-height:1.4;font-size:13px;font-weight:650}
+@keyframes romero-message-roll{0%,25%{transform:translateY(0)}33.333%,58.333%{transform:translateY(-42px)}66.666%,91.666%{transform:translateY(-84px)}100%{transform:translateY(-126px)}}
+@media(prefers-reduced-motion:reduce){.romero-announcement-track{animation:none}}
+.look-stage{aspect-ratio:4/5}.look-stage>img{object-fit:fill}
+.look-image-unavailable{position:absolute;inset:0;display:grid;place-items:center;padding:24px;text-align:center;background:#28282a;font-size:14px}.look-image-unavailable[hidden]{display:none}
+.romero-look.image-unavailable .look-point,.romero-look.image-unavailable .look-side{display:none}.romero-look.image-unavailable .look-layout{grid-template-columns:1fr}
+.look-cards{grid-auto-columns:minmax(105px,1fr)}
+@media(max-width:760px){.look-cards{grid-auto-columns:37%}}
 </style>
 </head>
 <body>
-  <div class="campaign-strip romero-announcement"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 5h12v13H3zM15 10h4l3 4v4h-7"/><circle cx="7" cy="18" r="2" fill="#711027"/><circle cx="18" cy="18" r="2" fill="#711027"/></svg><span>همراه با ارسال رایگان</span></div>
+  <div class="campaign-strip romero-announcement" aria-label="رومرو کالکشن، همراه با ارسال رایگان"><div class="romero-announcement-window" aria-hidden="true"><div class="romero-announcement-track"><span>همراه با ارسال رایگان</span><span>ROMERO COLLECTION · استایل خودت را زندگی کن</span><span>کالکشن زنانه رومرو</span><span>همراه با ارسال رایگان</span></div></div></div>
   <header class="header">
     <div class="header-main">
       <a class="logo" href="#top">ROMERO<small>COLLECTION</small></a>
@@ -78,22 +91,21 @@
       <div class="look-head"><div><span class="look-kicker">ROMERO · SHOP THE LOOK</span><h2 id="look-title">استایلت را با رومرو بساز</h2><p>روی هر قسمت عکس بزن و آیتم‌های این استایل را کشف کن.</p></div></div>
       <div class="look-layout">
         <div class="look-stage" role="group" aria-label="انتخاب آیتم‌های استایل روی تصویر">
-          <img src="https://images.unsplash.com/photo-1539109136881-3be0616acf4b?auto=format&amp;fit=crop&amp;w=800&amp;h=1000&amp;q=85" alt="نمونه استایل خیابانی زنانه" loading="lazy" width="800" height="1000">
-          <button type="button" class="look-point" data-look-index="0" style="--x:47%;--y:26%" aria-label="انتخاب عینک آفتابی" aria-controls="look-card-sunglasses" aria-pressed="true"></button>
-          <button type="button" class="look-point" data-look-index="1" style="--x:48%;--y:35%" aria-label="انتخاب شال و روسری" aria-controls="look-card-scarf" aria-pressed="false"></button>
-          <button type="button" class="look-point" data-look-index="2" style="--x:54%;--y:49%" aria-label="انتخاب رویه بلند زنانه" aria-controls="look-card-coat" aria-pressed="false"></button>
-          <button type="button" class="look-point" data-look-index="3" style="--x:41%;--y:69%" aria-label="انتخاب کیف زنانه" aria-controls="look-card-bag" aria-pressed="false"></button>
+          <img src="romero_shoplook.jpg" alt="استایل رومرو با کت طرح‌دار زغالی، عینک زرد و کیف مشکی" loading="eager" width="900" height="1125">
+          <button type="button" class="look-point" data-look-index="0" style="--x:48%;--y:34%" aria-label="انتخاب کت طرح‌دار زغالی" aria-controls="look-card-coat" aria-pressed="true"></button>
+          <button type="button" class="look-point" data-look-index="1" style="--x:47.5%;--y:14.7%" aria-label="انتخاب عینک آفتابی زرد" aria-controls="look-card-sunglasses" aria-pressed="false"></button>
+          <button type="button" class="look-point" data-look-index="2" style="--x:64.5%;--y:53.8%" aria-label="انتخاب کیف طرح‌دار مشکی" aria-controls="look-card-bag" aria-pressed="false"></button>
+          <p class="look-image-unavailable" hidden>تصویر اختصاصی استایل هنوز بارگذاری نشده است.</p>
         </div>
         <div class="look-side">
           <div class="look-side-head"><strong>آیتم‌های این استایل</strong><div class="look-controls"><button type="button" class="look-control" data-look-step="-1" aria-label="آیتم قبلی">›</button><button type="button" class="look-control" data-look-step="1" aria-label="آیتم بعدی">‹</button></div></div>
           <div class="look-cards" aria-label="آیتم‌های مرتبط با تصویر">
-            <article id="look-card-sunglasses" class="look-card is-active" data-look-card="0"><button type="button" class="look-select look-crop" data-look-select="0" aria-label="انتخاب عینک آفتابی" aria-pressed="true" style="--zoom:430%;--tx:-47%;--ty:-26%"><img src="https://images.unsplash.com/photo-1539109136881-3be0616acf4b?auto=format&amp;fit=crop&amp;w=800&amp;h=1000&amp;q=85" alt="نمای نزدیک عینک آفتابی از عکس استایل" loading="lazy"><span aria-hidden="true">+</span></button><a class="look-link" href="product.html?item=sunglasses"><strong>عینک آفتابی</strong><small>جزئیات محصول ←</small></a></article>
-            <article id="look-card-scarf" class="look-card" data-look-card="1"><button type="button" class="look-select look-crop" data-look-select="1" aria-label="انتخاب شال و روسری" aria-pressed="false" style="--zoom:290%;--tx:-48%;--ty:-35%"><img src="https://images.unsplash.com/photo-1539109136881-3be0616acf4b?auto=format&amp;fit=crop&amp;w=800&amp;h=1000&amp;q=85" alt="نمای نزدیک شال و روسری از عکس استایل" loading="lazy"><span aria-hidden="true">+</span></button><a class="look-link" href="product.html?item=scarf"><strong>شال و روسری</strong><small>جزئیات محصول ←</small></a></article>
-            <article id="look-card-coat" class="look-card" data-look-card="2"><button type="button" class="look-select look-crop" data-look-select="2" aria-label="انتخاب رویه بلند زنانه" aria-pressed="false" style="--zoom:180%;--tx:-54%;--ty:-49%"><img src="https://images.unsplash.com/photo-1539109136881-3be0616acf4b?auto=format&amp;fit=crop&amp;w=800&amp;h=1000&amp;q=85" alt="نمای نزدیک رویه بلند زنانه از عکس استایل" loading="lazy"><span aria-hidden="true">+</span></button><a class="look-link" href="product.html?item=coat"><strong>رویه بلند زنانه</strong><small>جزئیات محصول ←</small></a></article>
-            <article id="look-card-bag" class="look-card" data-look-card="3"><button type="button" class="look-select look-crop" data-look-select="3" aria-label="انتخاب کیف زنانه" aria-pressed="false" style="--zoom:300%;--tx:-41%;--ty:-69%"><img src="https://images.unsplash.com/photo-1539109136881-3be0616acf4b?auto=format&amp;fit=crop&amp;w=800&amp;h=1000&amp;q=85" alt="نمای نزدیک کیف زنانه از عکس استایل" loading="lazy"><span aria-hidden="true">+</span></button><a class="look-link" href="product.html?item=bag"><strong>کیف زنانه</strong><small>جزئیات محصول ←</small></a></article>
+            <article id="look-card-coat" class="look-card is-active" data-look-card="0"><button type="button" class="look-select look-crop" data-look-select="0" aria-label="انتخاب کت طرح‌دار زغالی" aria-pressed="true" style="--zoom:275%;--tx:-51%;--ty:-33%"><img src="romero_shoplook.jpg" alt="نمای نزدیک کت طرح‌دار زغالی از عکس استایل" loading="lazy"><span aria-hidden="true">+</span></button><a class="look-link" href="product.html?item=coat"><strong>کت طرح‌دار زغالی</strong><small>جزئیات محصول ←</small></a></article>
+            <article id="look-card-sunglasses" class="look-card" data-look-card="1"><button type="button" class="look-select look-crop" data-look-select="1" aria-label="انتخاب عینک آفتابی زرد" aria-pressed="false" style="--zoom:580%;--tx:-47.5%;--ty:-14.7%"><img src="romero_shoplook.jpg" alt="نمای نزدیک عینک آفتابی زرد از عکس استایل" loading="lazy"><span aria-hidden="true">+</span></button><a class="look-link" href="product.html?item=sunglasses"><strong>عینک آفتابی زرد</strong><small>جزئیات محصول ←</small></a></article>
+            <article id="look-card-bag" class="look-card" data-look-card="2"><button type="button" class="look-select look-crop" data-look-select="2" aria-label="انتخاب کیف طرح‌دار مشکی" aria-pressed="false" style="--zoom:380%;--tx:-64.5%;--ty:-53.5%"><img src="romero_shoplook.jpg" alt="نمای نزدیک کیف طرح‌دار مشکی از عکس استایل" loading="lazy"><span aria-hidden="true">+</span></button><a class="look-link" href="product.html?item=bag"><strong>کیف طرح‌دار مشکی</strong><small>جزئیات محصول ←</small></a></article>
           </div>
-          <div class="look-active"><span aria-live="polite">انتخاب شما: <strong data-look-name>عینک آفتابی</strong></span><a data-look-link href="product.html?item=sunglasses">مشاهده محصول ←</a></div>
-          <p class="look-note">کارت‌ها نمای نزدیک همان عکس استایل هستند. تصاویر مستقل و اطلاعات واقعی محصول از ووکامرس جایگزین می‌شوند.</p>
+          <div class="look-active"><span aria-live="polite">انتخاب شما: <strong data-look-name>کت طرح‌دار زغالی</strong></span><a data-look-link href="product.html?item=coat">مشاهده محصول ←</a></div>
+          <p class="look-note">تصاویر، نمای نزدیک همین استایل اختصاصی هستند؛ اطلاعات نهایی محصولات از ووکامرس دریافت می‌شود.</p>
         </div>
       </div>
     </section>
@@ -138,7 +150,7 @@
  const points=Array.from(root.querySelectorAll("[data-look-index]")),cards=Array.from(root.querySelectorAll("[data-look-card]")),selects=Array.from(root.querySelectorAll("[data-look-select]")),list=root.querySelector(".look-cards"),name=root.querySelector("[data-look-name]"),link=root.querySelector("[data-look-link]");let active=0;
  function choose(i,scroll){if(!cards.length)return;active=(i+cards.length)%cards.length;points.forEach((p,j)=>p.setAttribute("aria-pressed",String(j===active)));selects.forEach((p,j)=>p.setAttribute("aria-pressed",String(j===active)));cards.forEach((c,j)=>c.classList.toggle("is-active",j===active));const selected=cards[active],target=selected.querySelector(".look-link");name.textContent=target.querySelector("strong").textContent;link.href=target.getAttribute("href");if(scroll){const l=list.getBoundingClientRect(),c=selected.getBoundingClientRect();list.scrollBy({left:(c.left+c.right-l.left-l.right)/2,behavior:window.matchMedia("(prefers-reduced-motion: reduce)").matches?"auto":"smooth"});}}
  points.forEach((p,i)=>p.addEventListener("click",()=>choose(i,true)));selects.forEach((p,i)=>p.addEventListener("click",()=>choose(i,true)));root.querySelectorAll("[data-look-step]").forEach(b=>b.addEventListener("click",()=>choose(active+Number(b.dataset.lookStep),true)));
- choose(0,false);
+ const stagePhoto=root.querySelector(".look-stage > img"),missing=root.querySelector(".look-image-unavailable");function showMissing(){root.classList.add("image-unavailable");missing.hidden=false;}stagePhoto.addEventListener("error",showMissing);if(stagePhoto.complete&&!stagePhoto.naturalWidth)showMissing();choose(0,false);
 })();
 </script>
 </body>
