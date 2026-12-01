@@ -48,3 +48,6 @@ if (menu && triggers.length) {
 
 // Shared category mobile navigation points to the prototype cart.
 document.querySelectorAll('.mobile-bottom a').forEach(a=>{if(a.textContent.includes('سبد خرید')&&a.getAttribute('href')==='women.html')a.setAttribute('href','../cart.html')});
+
+// Shared order for every existing category header, preserving original link nodes.
+;(()=>{document.querySelectorAll('.main-nav,.subnav,.head-links,.menu').forEach(nav=>{const items=[...nav.children].filter(x=>x.matches('a.nav-choice'));const get=name=>items.find(a=>a.getAttribute('href')?.split('/').pop()===name+'.html');const w=get('women'),winter=get('winter-sets'),outlet=get('outlet');if(!w||!winter||!outlet)return;const label=winter.lastElementChild;if(label)label.textContent='ست زمستانی';outlet.classList.add('nav-outlet');w.after(winter);winter.after(outlet)})})();
