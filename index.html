@@ -68,6 +68,10 @@
 .romero-look.image-unavailable .look-point,.romero-look.image-unavailable .look-side{display:none}.romero-look.image-unavailable .look-layout{grid-template-columns:1fr}
 .look-cards{grid-auto-columns:minmax(105px,1fr)}
 @media(max-width:760px){.look-cards{grid-auto-columns:37%}}
+
+/* Final image geometry: measured on the uploaded 900 × 1125 JPEG. */
+.look-stage{position:relative;display:block;min-height:0;height:auto;aspect-ratio:900/1125;overflow:hidden}.look-stage>img{position:absolute;inset:0;width:100%;height:100%;object-fit:fill;max-width:none}.look-point{z-index:2;touch-action:manipulation}.look-image-unavailable:not([hidden]){z-index:3}.look-select.look-crop img{position:absolute;inset:auto;left:50%;top:50%;width:var(--zoom);height:auto;max-width:none;max-height:none;aspect-ratio:900/1125;object-fit:fill;transform:translate(var(--tx),var(--ty))}
+@media(max-width:760px){.look-cards{grid-auto-columns:minmax(0,1fr);grid-template-columns:repeat(3,minmax(0,1fr));gap:7px}.look-link strong{font-size:clamp(10px,2.8vw,13px)}}
 </style>
 </head>
 <body>
@@ -92,17 +96,17 @@
       <div class="look-layout">
         <div class="look-stage" role="group" aria-label="انتخاب آیتم‌های استایل روی تصویر">
           <img src="romero_shoplook.jpg" alt="استایل رومرو با کت طرح‌دار زغالی، عینک زرد و کیف مشکی" loading="eager" width="900" height="1125">
-          <button type="button" class="look-point" data-look-index="0" style="--x:48%;--y:34%" aria-label="انتخاب کت طرح‌دار زغالی" aria-controls="look-card-coat" aria-pressed="true"></button>
-          <button type="button" class="look-point" data-look-index="1" style="--x:47.5%;--y:14.7%" aria-label="انتخاب عینک آفتابی زرد" aria-controls="look-card-sunglasses" aria-pressed="false"></button>
-          <button type="button" class="look-point" data-look-index="2" style="--x:64.5%;--y:53.8%" aria-label="انتخاب کیف طرح‌دار مشکی" aria-controls="look-card-bag" aria-pressed="false"></button>
+          <button type="button" class="look-point" data-look-index="0" style="--x:46.1111%;--y:33.5111%" aria-label="انتخاب کت طرح‌دار زغالی" aria-controls="look-card-coat" aria-pressed="true"></button>
+          <button type="button" class="look-point" data-look-index="1" style="--x:47.3333%;--y:14.5778%" aria-label="انتخاب عینک آفتابی زرد" aria-controls="look-card-sunglasses" aria-pressed="false"></button>
+          <button type="button" class="look-point" data-look-index="2" style="--x:63.8889%;--y:53.5111%" aria-label="انتخاب کیف طرح‌دار مشکی" aria-controls="look-card-bag" aria-pressed="false"></button>
           <p class="look-image-unavailable" hidden>تصویر اختصاصی استایل هنوز بارگذاری نشده است.</p>
         </div>
         <div class="look-side">
           <div class="look-side-head"><strong>آیتم‌های این استایل</strong><div class="look-controls"><button type="button" class="look-control" data-look-step="-1" aria-label="آیتم قبلی">›</button><button type="button" class="look-control" data-look-step="1" aria-label="آیتم بعدی">‹</button></div></div>
           <div class="look-cards" aria-label="آیتم‌های مرتبط با تصویر">
-            <article id="look-card-coat" class="look-card is-active" data-look-card="0"><button type="button" class="look-select look-crop" data-look-select="0" aria-label="انتخاب کت طرح‌دار زغالی" aria-pressed="true" style="--zoom:275%;--tx:-51%;--ty:-33%"><img src="romero_shoplook.jpg" alt="نمای نزدیک کت طرح‌دار زغالی از عکس استایل" loading="lazy"><span aria-hidden="true">+</span></button><a class="look-link" href="product.html?item=coat"><strong>کت طرح‌دار زغالی</strong><small>جزئیات محصول ←</small></a></article>
-            <article id="look-card-sunglasses" class="look-card" data-look-card="1"><button type="button" class="look-select look-crop" data-look-select="1" aria-label="انتخاب عینک آفتابی زرد" aria-pressed="false" style="--zoom:580%;--tx:-47.5%;--ty:-14.7%"><img src="romero_shoplook.jpg" alt="نمای نزدیک عینک آفتابی زرد از عکس استایل" loading="lazy"><span aria-hidden="true">+</span></button><a class="look-link" href="product.html?item=sunglasses"><strong>عینک آفتابی زرد</strong><small>جزئیات محصول ←</small></a></article>
-            <article id="look-card-bag" class="look-card" data-look-card="2"><button type="button" class="look-select look-crop" data-look-select="2" aria-label="انتخاب کیف طرح‌دار مشکی" aria-pressed="false" style="--zoom:380%;--tx:-64.5%;--ty:-53.5%"><img src="romero_shoplook.jpg" alt="نمای نزدیک کیف طرح‌دار مشکی از عکس استایل" loading="lazy"><span aria-hidden="true">+</span></button><a class="look-link" href="product.html?item=bag"><strong>کیف طرح‌دار مشکی</strong><small>جزئیات محصول ←</small></a></article>
+            <article id="look-card-coat" class="look-card is-active" data-look-card="0"><button type="button" class="look-select look-crop" data-look-select="0" aria-label="انتخاب کت طرح‌دار زغالی" aria-pressed="true" style="--zoom:281.25%;--tx:-51.6667%;--ty:-32.4444%"><img src="romero_shoplook.jpg" alt="نمای نزدیک کت طرح‌دار زغالی از عکس استایل" loading="lazy"><span aria-hidden="true">+</span></button><a class="look-link" href="product.html?item=coat"><strong>کت طرح‌دار زغالی</strong><small>جزئیات محصول ←</small></a></article>
+            <article id="look-card-sunglasses" class="look-card" data-look-card="1"><button type="button" class="look-select look-crop" data-look-select="1" aria-label="انتخاب عینک آفتابی زرد" aria-pressed="false" style="--zoom:661.7647%;--tx:-47.7778%;--ty:-14.6667%"><img src="romero_shoplook.jpg" alt="نمای نزدیک عینک آفتابی زرد از عکس استایل" loading="lazy"><span aria-hidden="true">+</span></button><a class="look-link" href="product.html?item=sunglasses"><strong>عینک آفتابی زرد</strong><small>جزئیات محصول ←</small></a></article>
+            <article id="look-card-bag" class="look-card" data-look-card="2"><button type="button" class="look-select look-crop" data-look-select="2" aria-label="انتخاب کیف طرح‌دار مشکی" aria-pressed="false" style="--zoom:420.5607%;--tx:-64.4444%;--ty:-53.2444%"><img src="romero_shoplook.jpg" alt="نمای نزدیک کیف طرح‌دار مشکی از عکس استایل" loading="lazy"><span aria-hidden="true">+</span></button><a class="look-link" href="product.html?item=bag"><strong>کیف طرح‌دار مشکی</strong><small>جزئیات محصول ←</small></a></article>
           </div>
           <div class="look-active"><span aria-live="polite">انتخاب شما: <strong data-look-name>کت طرح‌دار زغالی</strong></span><a data-look-link href="product.html?item=coat">مشاهده محصول ←</a></div>
           <p class="look-note">تصاویر، نمای نزدیک همین استایل اختصاصی هستند؛ اطلاعات نهایی محصولات از ووکامرس دریافت می‌شود.</p>
