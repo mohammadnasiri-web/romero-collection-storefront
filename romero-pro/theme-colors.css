@@ -1,0 +1,135 @@
+/* ROMERO — color study, isolated preview. Single design-token source. */
+html:root{
+ --rm-wine:#8B1026;--rm-wine-hover:#6D0C1D;--rm-ink:#202124;--rm-white:#FFFFFF;
+ --rm-cream:#F6F2ED;--rm-muted:#6B6663;--rm-line:#E7E0DA;
+ --rm-pale:#F0EBE6;--rm-rose:#F7E9EC;--rm-dark:#282428;--rm-dark-line:#50474B;
+ --rm-dark-muted:#D7C8C2;--rm-dark-accent:#E7BBC4;--rm-brass:#97775E;
+ --ink:var(--rm-ink);--paper:var(--rm-white);--red:var(--rm-wine);--red2:var(--rm-wine-hover);
+ --muted:var(--rm-muted);--line:var(--rm-line);--cream:var(--rm-cream);
+ --rc-ink:var(--rm-ink);--rc-red:var(--rm-wine);--rc-border:var(--rm-line);
+ --rc-muted:var(--rm-muted);--rc-bg:var(--rm-cream);
+}
+body{color:var(--rm-ink)}
+/* Shared header; deliberate light chrome on all shop screens. */
+body .header{background:var(--rm-white)!important;color:var(--rm-ink)!important;border-bottom:1px solid var(--rm-line);box-shadow:0 2px 8px #201a1610}
+body .header :is(.logo,.main-nav,.head-links,.subnav,.menu,.tools,.icon,.mega-trigger,.menu-button){color:var(--rm-ink)!important}
+body .header :is(.subnav,.menu){background:var(--rm-white)!important;border-color:var(--rm-line)!important}
+body .header :is(.nav-choice,.main-nav a,.head-links a,.subnav a,.menu>a){color:var(--rm-ink)!important}
+body .header :is(.nav-choice.selected,.nav-choice:hover,.main-nav a:hover,.subnav a:hover,.menu>a:hover){color:var(--rm-wine)!important;border-color:var(--rm-wine)!important}
+body .header :is(.nav-symbol,.nav-symbol.outlet,.nav-symbol.winter){color:var(--rm-wine)!important}
+body .header .search,body .header .romero-search-row>.search{background:var(--rm-pale)!important;color:var(--rm-ink)!important}
+body .header .search :is(input,span:last-child){color:var(--rm-ink)!important}
+body .header .search input::placeholder{color:var(--rm-muted)!important}
+body .header .search .search-icon,body .header .romero-search-row>.search .search-icon{color:var(--rm-muted)!important}
+body .header .search:focus-within{outline:1px solid var(--rm-wine);background:var(--rm-white)!important}
+body .header .romero-contact{color:var(--rm-ink);border-color:var(--rm-line);background:var(--rm-white)}
+body .header .romero-contact-panel{border-color:var(--rm-line);color:var(--rm-ink)}
+body .header .romero-contact-panel a,body .header .count{color:var(--rm-wine)}
+body .header .count{background:var(--rm-rose)}
+body .romero-announcement.campaign-strip,body .announcement,body .top{background:var(--rm-wine);color:var(--rm-white)}
+body .mobile-bottom{background:var(--rm-white);border-color:var(--rm-line)}
+body .mobile-bottom :is(a,button){color:var(--rm-muted)}
+body .mobile-bottom :is(.current,[aria-current="page"]){color:var(--rm-wine)!important}
+body :is(.mega-menu,.mega,.menu-rail){background:var(--rm-white);color:var(--rm-ink);border-color:var(--rm-line)}
+body .menu-rail-button{color:var(--rm-ink)}
+body .menu-rail-button.active{background:var(--rm-rose);color:var(--rm-wine);box-shadow:inset -3px 0 var(--rm-wine)}
+body .menu-group-title,body .menu-tile:hover{color:var(--rm-wine)}
+body .menu-tile img{background:var(--rm-pale)}
+/* Homepage: warm neutral surfaces, red for shopping actions. */
+#romero-round-categories{background:var(--rm-white)}
+#romero-round-categories .rc-circle{background:var(--rm-pale);border-color:var(--rm-cream)}
+#romero-round-categories .rc-item{color:var(--rm-ink)}
+#romero-round-categories .rc-banner{color:var(--rm-ink);background:linear-gradient(115deg,#D2C1B0,var(--rm-cream) 56%,#E7D9C9)}
+#romero-round-categories .rc-banner-copy small{color:var(--rm-wine)}
+#romero-round-categories .rc-banner-copy b{background:var(--rm-wine);color:var(--rm-white)}
+:is(#romero-sale,#new,#romero-style-edits){background:var(--rm-cream);border-color:var(--rm-line)}
+:is(#romero-sale,#new,#romero-style-edits) :is(h2,.rs-name,.rs-price strong){color:var(--rm-ink)}
+:is(#romero-sale,#new,#romero-style-edits) :is(.rs-kicker,.rs-head>a,.rs-more){color:var(--rm-wine)}
+:is(#romero-sale,#new,#romero-style-edits) .rs-card{background:var(--rm-white);border-color:var(--rm-line)}
+:is(#romero-sale,#new,#romero-style-edits) .rs-photo{background:var(--rm-pale)}
+:is(#romero-sale,#new,#romero-style-edits) .rs-price s{color:var(--rm-muted)}
+:is(#romero-sale,#new,#romero-style-edits) .rs-more{border-color:var(--rm-line)}
+:is(#romero-sale,#new,#romero-style-edits) :is(.rs-desc,.rs-note){color:var(--rm-muted)}
+:is(#romero-sale,#new,#romero-style-edits) .rs-percent,#new .rs-fresh{background:var(--rm-wine);color:var(--rm-white)}
+body .about{background:var(--rm-cream)}body .about p,body .brand-tile span{color:var(--rm-muted)}
+body .brand-row,body .brand-tile{border-color:var(--rm-line)}
+/* The two dark fashion installations stay cinematic. */
+body .romero-rack{--rack-ink:var(--rm-white);--rack-muted:var(--rm-dark-muted);--rack-accent:var(--rm-dark-accent);background:radial-gradient(circle at 50% 20%,#3A2E35 0,var(--rm-dark) 48%,var(--rm-ink) 100%)}
+body .rack-card-copy small{color:var(--rm-dark-accent)}
+body .rack-dot[aria-current="true"]{background:var(--rm-dark-accent)}
+body .romero-look{background:var(--rm-dark);color:var(--rm-white)}
+body .look-stage,body .look-card,body .look-image-unavailable{background:var(--rm-ink)}
+body .look-card,body .look-layout,body .look-control{border-color:var(--rm-dark-line)}
+body :is(.look-kicker,.look-link small){color:var(--rm-dark-accent)}
+body :is(.look-head p,.look-note,.look-side-head,.look-active){color:var(--rm-dark-muted)}
+body .look-card.is-active{border-color:var(--rm-dark-accent);box-shadow:0 0 0 1px var(--rm-dark-accent)}
+body .look-card.is-active .look-select span,body .look-active a{background:var(--rm-wine);color:var(--rm-white)}
+body .look-point[aria-pressed=true]{background:var(--rm-wine);box-shadow:0 0 0 3px var(--rm-dark-accent),0 2px 8px #0005}
+#romero-orbit-section,#romero-orbit-frame{background:var(--rm-cream)!important;border-color:var(--rm-line)!important}
+/* Category templates: warm filters, readable hierarchy, no changes to imagery. */
+body .crumb,body .section-head span,body .card p,body .empty p{color:var(--rm-muted)}
+body .section-head,body .filters a,body .grid .card{border-color:var(--rm-line)}
+body .filters a:hover{color:var(--rm-wine);border-color:var(--rm-wine)}
+body .empty{background:var(--rm-cream)}
+/* Product and checkout. */
+body.rm-product{background:var(--rm-cream);color:var(--rm-ink)}
+body.rm-product>header{background:var(--rm-white);color:var(--rm-ink);border-bottom:1px solid var(--rm-line)}
+body.rm-product .detail{background:var(--rm-white);border-color:var(--rm-line)}
+body.rm-product .detail-crop{background:var(--rm-pale)}
+body.rm-product .copy p,body.rm-product footer{color:var(--rm-muted)}
+body.rm-product :is(.label,.back){color:var(--rm-wine)}
+body.rm-product .action{background:var(--rm-wine);color:var(--rm-white)}
+body.rm-product .notice{background:var(--rm-cream);border-color:var(--rm-wine)}
+body.rm-product select{border-color:var(--rm-line)!important}
+body.rm-product #demo-price{color:var(--rm-ink)!important}
+body.rm-product #demo-price s{color:var(--rm-muted)!important}
+body :is(.rc-back,.rc-demo,.rc-step,.rc-meta,.rc-remove,.rc-money span:first-child,.rc-option small,.rc-note,.rc-footer,.rc-mobile-action>div){color:var(--rm-muted)}
+body .rc-step.active{color:var(--rm-wine)}
+body :is(.rc-steps:before){background:var(--rm-line)}
+body :is(.rc-step i,.rc-qty,.rc-field input,.rc-field textarea,.rc-field select,.rc-input-row input){border-color:var(--rm-line)}
+body .rc-step.active i,body .rc-step.done i{border-color:var(--rm-wine)}
+body .rc-primary:hover{background:var(--rm-wine-hover)}
+body .rc-photo{background:var(--rm-pale)}
+body .rc-option:has(input:checked),body .rc-gateway,body .rc-status{background:var(--rm-rose)}
+body .rc-gateway{color:var(--rm-wine);border-color:#D6AEB8}
+body :is(.rc-field input,.rc-field textarea,.rc-field select,.rc-input-row input):focus{border-color:var(--rm-wine)}
+/* Orbit: brass stays decorative, actions and labels use brand wine. */
+html.orbit-embedded,html.orbit-embedded body,body.rm-orbit{background:var(--rm-cream)}
+body.rm-orbit{color:var(--rm-ink)}
+body.rm-orbit header,body.rm-orbit .items{border-color:var(--rm-line)}
+body.rm-orbit :is(.eyebrow,.details small){color:var(--rm-wine)}
+body.rm-orbit .intro h1{color:var(--rm-ink)}
+body.rm-orbit .intro h1 em{color:var(--rm-brass)}
+body.rm-orbit :is(.intro p,.note,.items span,.cardname,.edition,.dot){color:var(--rm-muted)}
+body.rm-orbit .arrow{background:var(--rm-white);border-color:var(--rm-line);color:var(--rm-ink)}
+body.rm-orbit .arrow:hover{background:var(--rm-pale)}
+body.rm-orbit .dot.active{background:var(--rm-wine);border-color:var(--rm-wine);color:var(--rm-white)}
+/* Footer across home and categories. */
+#romero-footer{background:var(--rm-cream);color:var(--rm-ink);border-color:var(--rm-line)}
+#romero-footer :is(.rf-top,.rf-faq,.rf-contact,details){border-color:var(--rm-line)}
+#romero-footer :is(.rf-wordmark,h3,.rf-contact-line b){color:var(--rm-ink)}
+#romero-footer :is(.rf-tagline,.rf-group>a,.rf-contact-line,.rf-contact-line small,.rf-bottom,.rf-up,details p){color:var(--rm-muted)}
+#romero-footer h3:after{background:var(--rm-wine)}
+#romero-footer :is(.rf-contact-line svg,summary:after){color:var(--rm-wine)}
+#romero-footer .rf-up svg{border-color:var(--rm-line);background:var(--rm-white)}
+#romero-footer a:hover{color:var(--rm-wine)}
+body :is(a,button,input,select,textarea):focus-visible{outline-color:var(--rm-wine)}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+/* Main navigation hierarchy and dedicated collection landings */
+body .header a.nav-choice.nav-outlet,body .header a.nav-choice.nav-outlet span:last-child{color:#B51632!important;font-weight:800!important}
+body .header a.nav-choice.nav-outlet .nav-symbol{color:#B51632!important}
+body .header a.nav-choice.nav-outlet:hover{color:var(--rm-wine-hover)!important}
+body .header a.nav-choice.nav-outlet.selected{border-color:#B51632!important}
+body .rm-collection-hero{max-width:1280px;margin:20px auto 0;display:grid;grid-template-columns:1fr 1fr;height:auto;min-height:300px;border-radius:12px;background:var(--rm-cream);overflow:hidden;isolation:isolate;align-items:stretch}
+body .rm-collection-hero:before{display:none}
+.rm-collection-copy{display:flex;flex-direction:column;align-items:flex-start;justify-content:center;gap:12px;padding:32px 8%;min-width:0;color:var(--rm-ink)}
+.rm-collection-kicker{font:600 11px/1.6 Arial,sans-serif;letter-spacing:.17em;color:var(--rm-wine);direction:ltr}
+body .rm-collection-hero h1{font-size:clamp(26px,4vw,44px);line-height:1.4;margin:0;color:inherit}
+body .rm-collection-hero p{font-size:14px;line-height:1.95;margin:0;color:var(--rm-muted)}
+.rm-collection-hero>img{width:100%;height:100%;max-height:390px;min-height:0;object-fit:cover;object-position:50% 34%;display:block}
+.rm-collection-cta{display:inline-block;background:var(--rm-wine);color:var(--rm-white);border-radius:6px;padding:10px 18px;font-size:12px;font-weight:700}
+body .rm-outlet{background:var(--rm-rose)}.rm-outlet .rm-collection-kicker{color:#B51632}
+.rm-card-link{display:block;color:var(--rm-wine);font-size:12px;padding:9px 0 0;font-weight:600}
+.rm-outlet-grid .rm-deal{border-radius:8px;overflow:hidden}.rm-deal-photo{display:block;position:relative}.rm-deal-photo>span{position:absolute;right:9px;top:9px;background:var(--rm-wine);color:white;border-radius:5px;padding:5px 9px;font-size:12px;font-weight:700}.rm-deal s{display:block;color:var(--rm-muted);font-size:11px}.rm-deal strong{display:block;font-size:14px;color:var(--rm-ink);margin-top:4px}.rm-sample-note{font-size:11px;color:var(--rm-muted);margin-top:18px}#collection-items{scroll-margin-top:135px}
+@media(max-width:760px){body .rm-collection-hero{margin:16px 16px 0;grid-template-columns:1fr 1fr;min-height:195px;grid-template-rows:minmax(0,1fr)}.rm-collection-copy{padding:13px 9%;gap:7px}.rm-collection-kicker{font-size:8px;letter-spacing:.07em}body .rm-collection-hero h1{font-size:clamp(19px,5vw,25px)}body .rm-collection-hero p{font-size:11px;line-height:1.7}.rm-collection-hero>img{max-height:260px;object-position:50% 35%}.rm-collection-cta{font-size:10px;padding:7px 9px}.rm-deal strong{font-size:12px}}
