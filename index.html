@@ -54,14 +54,14 @@
 /* Stable coordinates relative to the complete 4:5 image. */
 .look-stage{width:100%;max-width:472px;max-height:none;justify-self:center;align-self:center;aspect-ratio:4/5}.look-stage>img{object-fit:fill}.look-select.look-crop img{position:absolute;left:50%;top:50%;width:var(--zoom);height:auto;max-width:none;aspect-ratio:4/5;object-fit:fill;transform:translate(var(--tx),var(--ty))}.look-select.look-crop span{z-index:1}.look-cards{grid-auto-columns:minmax(115px,1fr)}
 @media(max-width:900px){.look-stage{max-width:none}}@media(max-width:760px){.look-cards{grid-auto-columns:37%}}
-.romero-announcement.campaign-strip{min-height:29.4px;width:100%;display:flex;align-items:center;justify-content:center;gap:8px;padding:8px 16px;background:linear-gradient(100deg,#550d1c,#811027,#550d1c);color:#fff;font-size:13px;font-weight:650;line-height:1.6;letter-spacing:0;border-bottom:1px solid #ffffff24}.romero-announcement svg{flex:none}
+.romero-announcement.campaign-strip{min-height:14.7px;width:100%;display:flex;align-items:center;justify-content:center;gap:8px;padding:0 12px;background:linear-gradient(100deg,#550d1c,#811027,#550d1c);color:#fff;font-size:10px;font-weight:650;line-height:1.6;letter-spacing:0;border-bottom:1px solid #ffffff24}.romero-announcement svg{flex:none}
 
 /* Animated announcement and original Romero editorial image. */
-.romero-announcement.campaign-strip{height:29.4px;min-height:29.4px;overflow:hidden;padding:0 12px;display:flex;justify-content:center;align-items:center}
-.romero-announcement-window{width:100%;height:29.4px;overflow:hidden;text-align:center}
+.romero-announcement.campaign-strip{height:14.7px;min-height:14.7px;overflow:hidden;padding:0 12px;display:flex;justify-content:center;align-items:center}
+.romero-announcement-window{width:100%;height:14.7px;overflow:hidden;text-align:center}
 .romero-announcement-track{display:flex;flex-direction:column;animation:romero-message-roll 12s cubic-bezier(.5,0,.2,1) infinite;will-change:transform}
-.romero-announcement-track span{height:29.4px;min-height:29.4px;display:grid;place-items:center;line-height:1.4;font-size:13px;font-weight:650}
-@keyframes romero-message-roll{0%,25%{transform:translateY(0)}33.333%,58.333%{transform:translateY(-29.4px)}66.666%,91.666%{transform:translateY(-58.8px)}100%{transform:translateY(-88.2px)}}
+.romero-announcement-track span{height:14.7px;min-height:14.7px;display:grid;place-items:center;line-height:1.15;font-size:10px;font-weight:650}
+@keyframes romero-message-roll{0%,25%{transform:translateY(0)}33.333%,58.333%{transform:translateY(-14.7px)}66.666%,91.666%{transform:translateY(-29.4px)}100%{transform:translateY(-44.1px)}}
 @media(prefers-reduced-motion:reduce){.romero-announcement-track{animation:none}}
 .look-stage{aspect-ratio:4/5}.look-stage>img{object-fit:fill}
 .look-image-unavailable{position:absolute;inset:0;display:grid;place-items:center;padding:24px;text-align:center;background:#28282a;font-size:14px}.look-image-unavailable[hidden]{display:none}
@@ -72,6 +72,10 @@
 /* Final image geometry: measured on the uploaded 900 × 1125 JPEG. */
 .look-stage{position:relative;display:block;min-height:0;height:auto;aspect-ratio:900/1125;overflow:hidden}.look-stage>img{position:absolute;inset:0;width:100%;height:100%;object-fit:fill;max-width:none}.look-point{z-index:2;touch-action:manipulation}.look-image-unavailable:not([hidden]){z-index:3}.look-select.look-crop img{position:absolute;inset:auto;left:50%;top:50%;width:var(--zoom);height:auto;max-width:none;max-height:none;aspect-ratio:900/1125;object-fit:fill;transform:translate(var(--tx),var(--ty))}
 @media(max-width:760px){.look-cards{grid-auto-columns:minmax(0,1fr);grid-template-columns:repeat(3,minmax(0,1fr));gap:7px}.look-link strong{font-size:clamp(10px,2.8vw,13px)}}
+
+/* Compact vertical spacing around the approved search row. */
+.header .header-main{min-height:0;padding-block:5px}
+@media(max-width:760px){.header .header-main{min-height:0!important;padding-top:4px!important;padding-bottom:4px!important;gap:4px}.header .header-center{margin-block:0;padding-block:0;gap:4px}.header .romero-search-row{margin-block:0;padding-block:0}}
 </style>
 </head>
 <body>
