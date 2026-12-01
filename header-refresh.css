@@ -1,3 +1,4 @@
+@import url("theme-colors.css?v=1");
 /* Refined, readable header shared across the home and category pages. */
 .main-nav,.head-links{gap:3px;align-items:center}
 .nav-choice{display:inline-flex!important;align-items:center;gap:7px;min-height:42px;padding:8px 9px!important;white-space:nowrap;font-size:14px!important;font-weight:600;line-height:1.4;color:#f3f3f3}
