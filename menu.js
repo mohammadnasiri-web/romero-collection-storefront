@@ -45,3 +45,6 @@ if (menu && triggers.length) {
     if (document.body.classList.contains('menu-open')) positionMenu();
   }, {passive:true});
 }
+
+// Shared category mobile navigation points to the prototype cart.
+document.querySelectorAll('.mobile-bottom a').forEach(a=>{if(a.textContent.includes('سبد خرید')&&a.getAttribute('href')==='women.html')a.setAttribute('href','../cart.html')});
