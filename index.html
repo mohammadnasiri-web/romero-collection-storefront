@@ -193,7 +193,7 @@
 
 <!-- ROMERO ORBIT ATELIER: independent, removable experimental section -->
 <section id="romero-orbit-section" aria-label="گالری سه‌بعدی استایل رومرو" style="width:100%;margin:28px auto 28px;background:#f6f3ed;overflow:hidden;border-block:1px solid #e8dfd3">
-  <iframe id="romero-orbit-frame" src="orbit-atelier.html?embed=1&amp;v=6" title="ROMERO ORBIT ATELIER – سه استایل تعاملی" loading="lazy" style="display:block;width:100%;height:800px;border:0;background:#f6f3ed"></iframe>
+  <iframe id="romero-orbit-frame" src="orbit-atelier.html?embed=1&amp;v=7" title="ROMERO ORBIT ATELIER – سه استایل تعاملی" loading="lazy" style="display:block;width:100%;height:800px;border:0;background:#f6f3ed"></iframe>
 </section>
 <style>@media(max-width:700px){#romero-orbit-frame{height:670px}#romero-orbit-section{margin:20px auto 24px}}</style>
 <script id="romero-orbit-integration">(()=>{const frame=document.getElementById('romero-orbit-frame');if(!frame)return;let lastY=scrollY,lastSent=0;addEventListener('message',e=>{if(e.origin!==location.origin||e.source!==frame.contentWindow||e.data?.type!=='romero-orbit-height')return;const h=Number(e.data.height);if(Number.isFinite(h)&&h>=200&&h<=2500)frame.style.height=Math.ceil(h)+'px'});addEventListener('scroll',()=>{const y=scrollY,d=y-lastY;lastY=y;const r=frame.getBoundingClientRect(),now=performance.now();if(Math.abs(d)>6&&r.bottom>0&&r.top<innerHeight&&now-lastSent>90){lastSent=now;frame.contentWindow?.postMessage({type:'romero-orbit-scroll',delta:d},location.origin)}},{passive:true})})();</script>
@@ -203,7 +203,7 @@
 <article class="rs-card"><a class="rs-photo" href="categories/casual.html"><img src="https://images.unsplash.com/photo-1544441893-675973e31985?auto=format&fit=crop&w=800&q=82" alt="کژوال روزمره" loading="lazy" width="300" height="375"></a><div class="rs-info"><a class="rs-name" href="categories/casual.html">کژوال روزمره</a><p class="rs-desc">انتخابی راحت برای هر روز</p><a class="rs-more" href="categories/casual.html">دیدن کالکشن<span>←</span></a></div></article>
 <article class="rs-card"><a class="rs-photo" href="categories/accessories.html"><img src="https://images.unsplash.com/photo-1511499767150-a48a237f0083?auto=format&fit=crop&w=800&q=82" alt="اکسسوری‌های استایل تو" loading="lazy" width="300" height="375"></a><div class="rs-info"><a class="rs-name" href="categories/accessories.html">اکسسوری‌های استایل تو</a><p class="rs-desc">عینک، دستبند و گردنبند</p><a class="rs-more" href="categories/accessories.html">دیدن اکسسوری‌ها<span>←</span></a></div></article></div></section>
     <section class="section" style="padding-top:0"><div class="brand-row"><div class="brand-tile"><strong>ROMERO</strong><span>استایل خیابانی زنانه</span></div><div class="brand-tile"><strong>CASUAL</strong><span>کژوال روزمره</span></div><div class="brand-tile"><strong>SPORT</strong><span>آزاد و پرتحرک</span></div><div class="brand-tile"><strong>ACCESSORIES</strong><span>جزئیات استایل تو</span></div></div></section>
-    <section class="section" style="padding-top:0"><div class="about" id="romero-about"><img src="https://images.unsplash.com/photo-1529139574466-a303027c1d8b?auto=format&fit=crop&w=1100&q=82" alt="استایل زنانه رومرو"><div class="about-copy"><div class="eyebrow" style="color:#8b1026">ROMERO COLLECTION</div><h2>استایل خاص، انتخاب متفاوت</h2><p>رومرو کالکشن، انتخابی برای استایل زنانه‌ی کژوال، اسپرت و خیابانی؛ برای خرید آنلاین و حضوری در اصفهان.</p><a class="button" href="https://instagram.com/romero__collection" target="_blank" rel="noreferrer">ما را در اینستاگرام ببین ←</a></div></div></section>
+    
     
     
   </main>
@@ -230,7 +230,7 @@
 </script>
 <script id="romero-contact-js">(()=>{const row=document.querySelector(".romero-search-row");if(!row)return;const button=row.querySelector(".romero-contact"),panel=row.querySelector(".romero-contact-panel");const close=()=>{panel.hidden=true;button.setAttribute("aria-expanded","false")};button.addEventListener("click",()=>{const open=panel.hidden;panel.hidden=!open;button.setAttribute("aria-expanded",String(open))});document.addEventListener("click",e=>{if(!row.contains(e.target))close()});document.addEventListener("keydown",e=>{if(e.key==="Escape"&&!panel.hidden){close();button.focus()}})})();</script>
 <script src="commerce.js?v=3"></script>
-<script src="real-products.js?v=2"></script><script src="pro.js?v=2"></script></body>
+<script src="real-products.js?v=2"></script><script src="pro.js?v=20261202-home5"></script></body>
 </html>
 
 
