@@ -1,0 +1,52 @@
+name: Verify direct add to cart
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/romero-direct-cart-test.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          node --check pro-v12.js
+          node --check category-products-v12.js
+          npm install --prefix /tmp/romero-direct playwright
+          /tmp/romero-direct/node_modules/.bin/playwright install --with-deps chromium
+      - run: |
+          python -m http.server 8765 >/tmp/http.log 2>&1 &
+          cat >/tmp/romero-direct/test.cjs <<'JS'
+          const {chromium}=require('playwright');
+          const assert=require('node:assert/strict');
+          (async()=>{
+            const b=await chromium.launch();
+            const base='http://127.0.0.1:8765/';
+            for(const mobile of [true,false]){
+              const context=await b.newContext({viewport:mobile?{width:390,height:844}:{width:1440,height:900},isMobile:mobile,hasTouch:mobile});
+              await context.route('**/*',r=>r.request().url().startsWith(base)?r.continue():r.abort());
+              const p=await context.newPage();
+              const errors=[];p.on('pageerror',e=>errors.push(e.message));
+              for(const [id,change] of [['sample-winter-sets-1',false],['brown-puffer',true],['bag',false]]){
+                await p.goto(base+'product.html?item='+id);
+                const sizes=p.locator('[data-size]');
+                assert.equal(await sizes.first().getAttribute('aria-pressed'),'true');
+                if(change)await sizes.last().click();
+                const chosen=await p.locator('[data-size][aria-pressed=true]').getAttribute('data-size');
+                await Promise.all([p.waitForURL('**/cart.html'),p.locator(mobile?'#pro-mobile-add':'#pro-add').click()]);
+                const rows=await p.evaluate(()=>RomeroCart.get());
+                assert.ok(rows.some(x=>x.id===id&&x.size===chosen&&x.qty===1));
+                assert.equal(await p.locator('#cart-items .rc-item').count(),rows.length);
+                await p.reload();
+                assert.ok(await p.evaluate(id=>RomeroCart.get().some(x=>x.id===id),id));
+              }
+              assert.deepEqual(errors,[]);
+              console.log((mobile?'MOBILE':'DESKTOP')+' PASS: direct click, default size, explicit size, redirect, saved cart, reload');
+              await context.close();
+            }
+            await b.close();
+          })().catch(e=>{console.error(e);process.exit(1)});
+          JS
+          node /tmp/romero-direct/test.cjs

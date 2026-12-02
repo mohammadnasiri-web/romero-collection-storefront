@@ -167,3 +167,5 @@ body.rm-category-page main>section.hero:not(.rm-collection-hero){height:clamp(17
 body.rm-category-page main>section.rm-collection-hero{min-height:190px!important;margin-top:12px!important}
 body.rm-category-page main>section.rm-collection-hero>img{max-height:245px}
 }
+
+.pro-story-images>a{display:flex;flex-direction:column;gap:4px;text-decoration:none;color:inherit;min-width:0}.pro-story-title{font-size:12px;line-height:1.6}.pro-story-price,.look-price{display:block;font-weight:700;font-size:13px;line-height:1.6;overflow-wrap:anywhere}.pro-story-images small{font-size:10px;color:#666}[data-look-price]{display:block;font-weight:600}
