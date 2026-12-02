@@ -31,6 +31,7 @@ jobs:
           source='https://github.com/arturayupov/womens-fashion-catalog-open-data'
           data=json.loads(download('https://raw.githubusercontent.com/arturayupov/womens-fashion-catalog-open-data/main/data/products.json'))
           products={p['handle']:p for p in data}
+          items += json.loads(r'''[["collared-sweatshirt-and-high-waist-pants-active-set","ست سویشرت یقه‌دار کرم","کرم","سویشرت یقه‌دار و شلوار فاق بلند روشن، برای استایل اسپرت روزمره پیشنهاد می‌شوند."],["v-neck-long-sleeve-top-and-pants-active-set","ست اسپرت یقه هفت مشکی","مشکی","بالاتنه آستین بلند یقه هفت و شلوار مشکی، ظاهری مینیمال ایجاد می‌کنند."],["texture-long-sleeve-top-and-pants-lounge-set","ست بافت‌دار سبز","سبز","بافت برجسته و رنگ سبز این مدل به ترکیب زمستانی جلوه متفاوتی می‌دهد."],["long-sleeve-lounge-top-and-drawstring-pants-set","ست راحتی آستین بلند سرخابی","سرخابی","رنگ شاد و شلوار بنددار برای یک ترکیب راحتی روزمره الهام‌بخش است."],["button-up-long-sleeve-top-and-pants-lounge-set","ست راحتی دکمه‌دار طوسی","طوسی","بالاتنه دکمه‌دار و شلوار هماهنگ، ترکیبی ساده برای استایل راحتی ایجاد می‌کند."]]''')
           out=Path('products/samples')
           out.mkdir(exist_ok=True)
           def prepare(pair):
@@ -58,8 +59,13 @@ jobs:
               record={'name':name+' (نمونه)','photo':photo,'color':color,'cats':['winter-sets'],'price':None,'sizes':[],'sample':True,'inquiry':False}
               provenance={'source':p.get('url'),'image_url':url,'path':photo,'preview_only':True,'source_dimensions':list(original),'output_dimensions':list(im.size)}
               return key,record,description,provenance
-          with ThreadPoolExecutor(max_workers=5) as pool:
-              result=list(pool.map(prepare,enumerate(items,1)))
+          result=[]
+          for item in items:
+              if item[0] not in products: continue
+              try: result.append(prepare((len(result)+1,item)))
+              except Exception as e: print('Skipping',item[0],str(e),flush=True)
+              if len(result)==10: break
+          if len(result)!=10: raise RuntimeError('Fewer than ten high-resolution samples')
           records={k:r for k,r,d,p in result}
           desc={k:d for k,r,d,p in result}
           for path in [Path('category-products-v12.js'),Path('pro-v12.js')]:
