@@ -1,0 +1,170 @@
+name: Romero preview prices and cart verification
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/romero-price-cart-test.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - name: Unify preview product prices and cart catalog
+        run: |
+          python - <<'PY'
+          import json,re,html
+          from pathlib import Path
+          def read(p): return Path(p).read_text()
+          def write(p,s): Path(p).write_text(s)
+          def obj(s,var): return json.loads(re.search(re.escape(var)+r'=(\{[^\n]*?\});',s).group(1))
+          def replace(s,var,o):
+              return re.sub(re.escape(var)+r'=(\{[^\n]*?\});',lambda m:var+'='+json.dumps(o,ensure_ascii=False,separators=(',',':'))+';',s,count=1)
+          commerce=read('commerce-v12.js')
+          base=obj(commerce,'const catalog')
+          real=obj(read('real-products.js'),'window.RomeroRealProducts')
+          samples=obj(read('pro-v12.js'),'const samples')
+          prices={'bags':890000,'blazers':1890000,'blouses':690000,'bracelets':290000,'dresses':1490000,'hoodies':990000,'jeans':1190000,'jumpsuits':1390000,'knitwear':1090000,'leggings':590000,'loungewear':1290000,'necklaces':390000,'pants':990000,'poloshirts':790000,'shoes':1490000,'skirts':890000,'sport-sets':1490000,'sunglasses':490000,'tops':490000,'tshirts':450000,'coats':2290000,'outerwear':1890000,'winter-sets':1790000,'accessories':390000}
+          real_prices={'burgundy-polo':890000,'flower-earrings':290000,'brown-collar-jacket':1890000,'beige-lounge-set':1490000,'cream-trench':2190000,'tan-handbag':1190000,'green-cap':390000,'olive-cap':390000,'black-tracksuit':1590000,'charcoal-jeans':1290000,'brown-puffer':2790000,'brown-winter-set':2490000,'brown-shoulder-bag':1090000,'camel-jacket':1890000,'cream-vest':1590000,'navy-bag':1090000,'pink-sweatshirt':990000,'cream-sport-set':2290000,'winter-thursday-look':2490000,'winter-saturday-look':2390000,'winter-pink-look':2190000}
+          def normalize(id,p):
+              p=dict(p); cats=p.get('cats',[])
+              cat=next((c for c in cats if c in prices),'')
+              if not isinstance(p.get('price'),(int,float)) or p['price']<=0:
+                  p['price']=real_prices.get(id,prices.get(cat,990000)+(int(id.rsplit('-',1)[-1])-1)*100000 if id.rsplit('-',1)[-1].isdigit() else prices.get(cat,990000))
+              if not p.get('sizes'):
+                  if cat in ['bags','bracelets','necklaces','sunglasses','accessories'] or id.endswith('-cap') or id.endswith('-bag') or id.endswith('-earrings') or id.endswith('-handbag'): p['sizes']=['فری‌سایز']
+                  elif cat=='shoes': p['sizes']=['36','37','38','39','40']
+                  elif cat in ['jeans','pants','skirts']: p['sizes']=['36','38','40','42','44']
+                  else: p['sizes']=['S','M','L','XL']
+              p['previewPrice']=True
+              return p
+          catalog={k:normalize(k,v) for k,v in {**base,**samples,**real}.items()}
+          assert len(catalog)>=90 and all(p['price']>0 and p['sizes'] for p in catalog.values())
+          commerce=replace(commerce,'const catalog',catalog)
+          write('commerce-v12.js',commerce)
+          for path in ['pro-v12.js','category-products-v12.js']:
+              s=read(path)
+              s=s.replace('({...p,id,demo:!p.inquiry,description:', '({...p,...R.catalog[id],id,demo:!p.inquiry,description:')
+              s=s.replace('const price=p=>p.sample?"محصول نمونه":p.inquiry?"استعلام قیمت":money(p.price);','const price=p=>money(p.price);')
+              # The inquiry flag still identifies real products for existing category membership; it no longer blocks demo purchase.
+              start=s.index('if(p?.sample){',s.index('function product(){'))
+              end=s.index('if(!p){',start)
+              s=s[:start]+s[end:]
+              start=s.index('function product(){');end=s.index('if(document.getElementById("pro-product-main"))',start)
+              part=s[start:end].replace('p.inquiry?', '(!Number.isFinite(p.price))?')
+              part=part.replace('افزودن به سبد خرید نمونه','افزودن به سبد خرید')
+              part=part.replace('محصول و قیمت‌گذاری نمونه برای تست فروشگاه.','قیمت و سایزها آزمایشی‌اند؛ خرید واقعی انجام نمی‌شود.')
+              s=s[:start]+part+s[end:]
+              s=s.replace('!p.inquiry&&!p.sample&&Number.isFinite(p.price)','Number.isFinite(p.price)')
+              s=s.replace('mode==="inquiry"?p.inquiry:!p.inquiry&&!p.sample','mode==="inquiry"?!Number.isFinite(p.price):Number.isFinite(p.price)')
+              s=s.replace('priceFilter.value==="inquiry"?p.inquiry:', 'priceFilter.value==="inquiry"?!Number.isFinite(p.price):')
+              s=s.replace('Number(!!(a.inquiry||a.sample))-Number(!!(b.inquiry||b.sample))||((a.inquiry||a.sample||b.inquiry||b.sample)?0:(sort==="low"?a.price-b.price:b.price-a.price))','(sort==="low"?a.price-b.price:b.price-a.price)')
+              s=s.replace('Number(!!(a.inquiry||a.sample))-Number(!!(b.inquiry||b.sample))||((a.inquiry||a.sample||b.inquiry||b.sample)?0:sort.value==="low"?a.price-b.price:b.price-a.price)','(sort.value==="low"?a.price-b.price:b.price-a.price)')
+              s=s.replace('p.demo&&!p.sample?', 'p.previewPrice?')
+              s=s.replace('قیمت و موجودی محصولات واقعی نیازمند استعلام است.','تمام قیمت‌ها برای پیش‌نمایش فروشگاه هستند.')
+              s=s.replace('p.sample?"پیش‌نمایش محصول":p.inquiry?"قیمت و موجودی نیازمند استعلام":"قیمت و سایز نمونه"','p.sample?"تصویر و قیمت نمونه":"قیمت و سایز نمونه"')
+              assert 'const price=p=>money(p.price);' in s and '...R.catalog[id]' in s and 'if(p?.sample)' not in s
+              write(path,s)
+          # Static cards should show the same price before JavaScript loads.
+          digits=str.maketrans('0123456789,','۰۱۲۳۴۵۶۷۸۹٬')
+          def fmt(p):return f'{p["price"]:,}'.translate(digits)+' تومان'
+          def card(m):
+              s=m.group(0); k=re.search(r'product\.html\?item=([\w-]+)',s)
+              if not k or k.group(1) not in catalog: return s
+              p=catalog[k.group(1)]
+              s,n=re.subn(r'<strong>[^<]*</strong>',lambda _: '<strong>'+fmt(p)+'</strong><p class="rm-demo-note">قیمت نمونه</p>',s,count=1)
+              return s
+          pages=[Path('index.html'),Path('product.html'),Path('catalog.html'),Path('cart.html'),Path('checkout.html'),*Path('categories').glob('*.html')]
+          for path in pages:
+              s=path.read_text()
+              s=re.sub(r'<article\b[^>]*>.*?</article>',card,s,flags=re.S) if path.name not in ['cart.html','checkout.html','product.html','catalog.html'] else s
+              s=re.sub(r'(src="(?:\.\./)?(?:commerce-v12|pro-v12|category-products-v12)\.js)(?:\?[^"]*)?"',r'\g<1>?v=price-cart-1"',s)
+              if path.parent.name=='categories':
+                  s=s.replace('href="women.html"><b>🛒</b>سبد خرید','href="../cart.html"><b>🛒</b>سبد خرید <span data-cart-count>۰</span>')
+                  s=s.replace('<option value="inquiry">استعلامی</option>','')
+              path.write_text(s)
+          print('Catalog:',len(catalog),'priced products; categories:',len(list(Path('categories').glob('*.html'))))
+          PY
+          node --check commerce-v12.js
+          node --check pro-v12.js
+          node --check category-products-v12.js
+      - name: Install browser test runner
+        run: |
+          npm install --prefix /tmp/romero-browser playwright
+          /tmp/romero-browser/node_modules/.bin/playwright install --with-deps chromium
+      - name: Test actual mobile and desktop purchase flow
+        run: |
+          python -m http.server 8765 > /tmp/romero-http.log 2>&1 &
+          cat > /tmp/romero-browser/test.cjs <<'JS'
+          const {chromium}=require('playwright');
+          const assert=require('node:assert/strict');
+          (async()=>{
+            const b=await chromium.launch({headless:true});
+            const base='http://127.0.0.1:8765/';
+            for(const mobile of [false,true]){
+              const page=await b.newPage({viewport:mobile?{width:390,height:844}:{width:1440,height:900},isMobile:mobile,hasTouch:mobile});
+              const errors=[];page.on('pageerror',e=>errors.push(e.message));
+              await page.goto(base+'categories/winter-sets.html');
+              await page.waitForFunction(()=>window.RomeroCart);
+              assert.equal(await page.locator('#pro-results article.pro-card').count(),10);
+              assert.match(await page.locator('#pro-results article strong').first().innerText(),/تومان/);
+              await page.locator('#pro-results article .rm-product-image').first().click();
+              await page.locator('[data-size]').first().click();
+              const id=new URL(page.url()).searchParams.get('item');
+              const price=await page.evaluate(id=>RomeroCart.catalog[id].price,id);
+              await page.locator(mobile?'#pro-mobile-add':'#pro-add').click();
+              await page.waitForFunction(()=>RomeroCart.get().length===1);
+              await page.goto(base+'cart.html');
+              assert.equal(await page.locator('#cart-items .rc-item').count(),1);
+              await page.locator('[data-act=plus]').click();
+              assert.equal(await page.evaluate(()=>RomeroCart.totals(RomeroCart.get()).subtotal),price*2);
+              await page.reload();
+              assert.equal(await page.evaluate(()=>RomeroCart.get()[0].qty),2);
+              await page.locator('[data-act=minus]').click();
+              assert.equal(await page.evaluate(()=>RomeroCart.get()[0].qty),1);
+              await page.locator('#coupon').fill('ROMERO10');
+              await page.locator('#coupon-form button').click();
+              assert.equal(await page.evaluate(()=>RomeroCart.totals(RomeroCart.get()).total),price-Math.floor(price*.1));
+              await page.goto(base+'product.html?item=brown-puffer');
+              await page.locator('[data-size]').first().click();
+              await page.locator(mobile?'#pro-mobile-add':'#pro-add').click();
+              assert.equal(await page.evaluate(()=>RomeroCart.get().length),2);
+              await page.goto(base+'cart.html');
+              assert.equal(await page.locator('#cart-items .rc-item').count(),2);
+              await page.goto(base+'checkout.html');
+              assert.equal(await page.locator('#checkout-layout').isVisible(),true);
+              await page.locator('#sample').click();
+              await page.locator('#shipping-form button[type=submit]').click();
+              await page.locator('#payment').waitFor({state:'visible'});
+              assert.equal(await page.locator('#review-items .rc-item').count(),2);
+              await page.locator('#confirm').check();
+              await page.locator('#pay-button').click();
+              await page.locator('#ready').waitFor({state:'visible'});
+              await page.goto(base+'cart.html');
+              await page.locator('[data-act=remove]').first().click();
+              await page.locator('[data-act=remove]').first().click();
+              await page.locator('#empty').waitFor({state:'visible'});
+              assert.equal(await page.evaluate(()=>RomeroCart.get().length),0);
+              assert.deepEqual(errors,[]);
+              console.log((mobile?'MOBILE':'DESKTOP')+' PASS: category price, product size, add, qty, reload, coupon, mixed cart, checkout preview, remove');
+              await page.close();
+            }
+            const p=await b.newPage();
+            await p.goto(base+'cart.html');
+            const check=await p.evaluate(()=>{const R=RomeroCart;let count=0;for(const [id,x] of Object.entries(R.catalog)){R.save([]);if(!R.add(id,x.sizes[0])||R.get()[0]?.id!==id||R.totals(R.get()).subtotal!==x.price)throw Error(id);count++}R.save([]);return count});
+            console.log('ALL CATALOG ITEMS PASS:',check);
+            await b.close();
+          })().catch(e=>{console.error(e);process.exit(1)});
+          JS
+          node /tmp/romero-browser/test.cjs
+      - name: Commit only after all tests pass
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add commerce-v12.js pro-v12.js category-products-v12.js index.html product.html catalog.html cart.html checkout.html categories/*.html
+          if ! git diff --cached --quiet; then
+            git commit -m "Price all preview products and verify cart on mobile and desktop"
+            git push origin HEAD:main
+          fi
