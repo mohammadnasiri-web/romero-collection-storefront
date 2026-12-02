@@ -341,6 +341,146 @@
       "source": "thumbnails/flower-print-wide-leg-jeans.jpg",
       "sha": "d5872c4c7b99cc8faabbf5544932d6c67264ec79",
       "path": "products/samples/sample-jeans-3.jpg"
+    },
+    "sample-winter-sets-1": {
+      "source": "https://livostyle.com/products/double-take-full-size-cable-knit-long-sleeve-top-and-pants-set",
+      "image_url": "https://cdn.shopify.com/s/files/1/0681/1041/8059/files/33dd13f3-75a8-4e06-ad71-c99c8076cc4c-Max.webp?v=1767962713",
+      "path": "products/samples/sample-winter-sets-1.webp",
+      "preview_only": true,
+      "source_dimensions": [
+        1000,
+        1500
+      ],
+      "output_dimensions": [
+        900,
+        1350
+      ]
+    },
+    "sample-winter-sets-2": {
+      "source": "https://livostyle.com/products/checkered-drawstring-hoodie-and-pants-set",
+      "image_url": "https://cdn.shopify.com/s/files/1/0681/1041/8059/files/6afb4d59-c18e-42e2-8355-94d12332e3c7-Max-Origin.webp?v=1777351342",
+      "path": "products/samples/sample-winter-sets-2.webp",
+      "preview_only": true,
+      "source_dimensions": [
+        1350,
+        1800
+      ],
+      "output_dimensions": [
+        1000,
+        1333
+      ]
+    },
+    "sample-winter-sets-3": {
+      "source": "https://livostyle.com/products/dropped-shoulder-hoodie-and-drawstring-pants-active-set",
+      "image_url": "https://cdn.shopify.com/s/files/1/0681/1041/8059/files/e5c33296-780a-45c1-a500-749b8910d7dd-Max.webp?v=1767957354",
+      "path": "products/samples/sample-winter-sets-3.webp",
+      "preview_only": true,
+      "source_dimensions": [
+        1000,
+        1499
+      ],
+      "output_dimensions": [
+        901,
+        1350
+      ]
+    },
+    "sample-winter-sets-4": {
+      "source": "https://livostyle.com/products/velvet-zip-up-hoodie-and-pants-set-with-pockets",
+      "image_url": "https://cdn.shopify.com/s/files/1/0681/1041/8059/files/ba0b749773d34f22a96232e0c37df44e-Max-Origin.webp?v=1767965210",
+      "path": "products/samples/sample-winter-sets-4.webp",
+      "preview_only": true,
+      "source_dimensions": [
+        800,
+        1200
+      ],
+      "output_dimensions": [
+        800,
+        1200
+      ]
+    },
+    "sample-winter-sets-5": {
+      "source": "https://livostyle.com/products/open-front-long-sleeve-cardigan-and-pants-lounge-set",
+      "image_url": "https://cdn.shopify.com/s/files/1/0681/1041/8059/files/e4b83f97-869f-4333-80e4-53d546c6cbc0-Max.webp?v=1767960631",
+      "path": "products/samples/sample-winter-sets-5.webp",
+      "preview_only": true,
+      "source_dimensions": [
+        1001,
+        1500
+      ],
+      "output_dimensions": [
+        901,
+        1350
+      ]
+    },
+    "sample-winter-sets-6": {
+      "source": "https://livostyle.com/products/ribbed-long-sleeve-top-and-pants-lounge-set",
+      "image_url": "https://cdn.shopify.com/s/files/1/0681/1041/8059/files/3cac4e29dd4e4c9a8054e7e773ed0024-Max-Origin.webp?v=1767954603",
+      "path": "products/samples/sample-winter-sets-6.webp",
+      "preview_only": true,
+      "source_dimensions": [
+        1350,
+        1800
+      ],
+      "output_dimensions": [
+        1000,
+        1333
+      ]
+    },
+    "sample-winter-sets-7": {
+      "source": "https://livostyle.com/products/teddy-long-sleeve-top-and-pants-lounge-set",
+      "image_url": "https://cdn.shopify.com/s/files/1/0681/1041/8059/files/a16e566e7f684e5f9c605a552f699b42-Max.jpg?v=1767953361",
+      "path": "products/samples/sample-winter-sets-7.webp",
+      "preview_only": true,
+      "source_dimensions": [
+        1000,
+        1332
+      ],
+      "output_dimensions": [
+        1000,
+        1332
+      ]
+    },
+    "sample-winter-sets-8": {
+      "source": "https://livostyle.com/products/dropped-shoulder-long-sleeve-hoodie-and-pants-active-set",
+      "image_url": "https://cdn.shopify.com/s/files/1/0681/1041/8059/files/c8878f87-d251-487e-9df9-4fd91586d141-Max.webp?v=1767962224",
+      "path": "products/samples/sample-winter-sets-8.webp",
+      "preview_only": true,
+      "source_dimensions": [
+        1000,
+        1499
+      ],
+      "output_dimensions": [
+        901,
+        1350
+      ]
+    },
+    "sample-winter-sets-9": {
+      "source": "https://livostyle.com/products/zip-up-hoodie-and-pants-active-set",
+      "image_url": "https://cdn.shopify.com/s/files/1/0681/1041/8059/files/90c65290-00dc-4106-bda6-c68d4462ddaa-Max-Origin.webp?v=1767955522",
+      "path": "products/samples/sample-winter-sets-9.webp",
+      "preview_only": true,
+      "source_dimensions": [
+        1000,
+        1500
+      ],
+      "output_dimensions": [
+        900,
+        1350
+      ]
+    },
+    "sample-winter-sets-10": {
+      "source": "https://livostyle.com/products/collared-sweatshirt-and-high-waist-pants-active-set",
+      "image_url": "https://cdn.shopify.com/s/files/1/0681/1041/8059/files/621a6d36-6955-487b-8fd3-4b01cbd252d5-Max-Origin.webp?v=1767962956",
+      "path": "products/samples/sample-winter-sets-10.webp",
+      "preview_only": true,
+      "source_dimensions": [
+        1350,
+        1800
+      ],
+      "output_dimensions": [
+        1000,
+        1333
+      ]
     }
   }
 }
