@@ -1,0 +1,49 @@
+name: Romero winter photo refresh
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/romero-winter-photo-refresh.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install Pillow==11.3.0
+      - name: Restore winter photos without changing garments
+        run: |
+          python - <<'PY'
+          from PIL import Image, ImageOps, ImageFilter
+          from pathlib import Path
+          names = ['beige-lounge-set','cream-trench','black-tracksuit','brown-puffer','brown-winter-set','cream-vest','cream-sport-set','winter-thursday-look','winter-saturday-look','winter-pink-look']
+          for name in names:
+              p = Path('products') / (name + '.webp')
+              with Image.open(p) as original:
+                  im = ImageOps.exif_transpose(original).convert('RGB')
+              old = im.size
+              if im.width >= 700:
+                  print(f'{p}: already sufficient {old}')
+                  continue
+              im = im.resize((800, round(800 * im.height / im.width)), Image.Resampling.LANCZOS)
+              im = im.filter(ImageFilter.UnsharpMask(radius=1.5, percent=75, threshold=4))
+              tmp = p.with_suffix('.tmp.webp')
+              im.save(tmp, 'WEBP', quality=88, method=6)
+              with Image.open(tmp) as check:
+                  check.verify()
+              tmp.replace(p)
+              print(f'{p}: {old} -> {im.size}, {p.stat().st_size} bytes')
+          PY
+      - name: Commit only the restored product photos
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add products/beige-lounge-set.webp products/cream-trench.webp products/black-tracksuit.webp products/brown-puffer.webp products/brown-winter-set.webp products/cream-vest.webp products/cream-sport-set.webp products/winter-thursday-look.webp products/winter-saturday-look.webp products/winter-pink-look.webp
+          if ! git diff --cached --quiet; then
+            git commit -m "Restore winter collection product photo clarity"
+            git push origin HEAD:main
+          fi
