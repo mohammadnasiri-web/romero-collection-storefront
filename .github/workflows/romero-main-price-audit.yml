@@ -1,0 +1,120 @@
+name: Romero main storefront complete price audit
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/romero-main-price-audit.yml']
+permissions:
+  contents: write
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - name: Complete all main storefront price displays
+        run: |
+          python - <<'PY'
+          import json,re,html
+          from pathlib import Path
+          def read(p):return Path(p).read_text()
+          def write(p,s):Path(p).write_text(s)
+          catalog=json.loads(re.search(r'const catalog=(\{[^\n]*?\});',read('commerce-v12.js')).group(1))
+          assert len(catalog)==102 and all(isinstance(p['price'],int) and p['price']>0 for p in catalog.values())
+          for path in ['pro-v12.js','category-products-v12.js']:
+              s=read(path)
+              # All category cards, including initial load, come from the authoritative priced catalog.
+              old='count.textContent=N(root.querySelectorAll("article.pro-card").length)+" کالا"+(base.some(p=>p.sample||p.demo)?" (شامل نمونه)":"")+" در "+heading;root.querySelectorAll("[data-pro-save]").forEach(b=>{const yes=saved().includes(b.dataset.proSave);b.setAttribute("aria-pressed",String(yes));b.textContent=yes?"♥":"♡"});'
+              if old in s:s=s.replace(old,'render();')
+              # The three editorial product links previously lacked prices.
+              old="""width="180" height="240"></a>').join("")+'</div>';footer.before(story);"""
+              new="""width="180" height="240"><span class="pro-story-title">'+E(R.catalog[id].name)+'</span><strong class="pro-story-price">'+money(R.catalog[id].price)+'</strong><small>قیمت نمونه</small></a>').join("")+'</div>';footer.before(story);"""
+              assert old in s,path
+              s=s.replace(old,new,1)
+              write(path,s)
+          # Repair the lookbook titles overwritten by the prior generic price substitution.
+          path=Path('index.html');s=read(path)
+          for key in ['coat','sunglasses','bag']:
+              pat=r'(<a class="look-link" href="product.html\?item='+key+r'">)<strong>([^<]*)</strong>'
+              s,n=re.subn(pat,lambda m:m.group(1)+'<strong>'+html.escape(catalog[key]['name'])+'</strong><span class="look-price">'+m.group(2)+'</span>',s,count=1)
+              assert n==1,key
+          s=s.replace('انتخاب شما: <strong data-look-name>کت طرح‌دار زغالی</strong>','انتخاب شما: <strong data-look-name>کت طرح‌دار زغالی</strong> <span data-look-price>۱٬۸۹۰٬۰۰۰ تومان</span>')
+          s=s.replace('name.textContent=target.querySelector("strong").textContent;link.href=', 'name.textContent=target.querySelector("strong").textContent;root.querySelector("[data-look-price]").textContent=target.querySelector(".look-price").textContent;link.href=')
+          write(path,s)
+          style='.pro-story-images>a{display:flex;flex-direction:column;gap:4px;text-decoration:none;color:inherit;min-width:0}.pro-story-title{font-size:12px;line-height:1.6}.pro-story-price,.look-price{display:block;font-weight:700;font-size:13px;line-height:1.6;overflow-wrap:anywhere}.pro-story-images small{font-size:10px;color:#666}[data-look-price]{display:block;font-weight:600}'
+          write('pro.css',read('pro.css')+'\n'+style+'\n')
+          # Invalidate old script and CSS caches on every main shop page, without touching PRO or color preview.
+          pages=[Path(x) for x in ['index.html','product.html','catalog.html','cart.html','checkout.html']]+list(Path('categories').glob('*.html'))
+          for path in pages:
+              s=read(path)
+              s=re.sub(r'((?:src|href)="(?:\.\./)?(?:commerce-v12\.js|pro-v12\.js|category-products-v12\.js|pro\.css))(?:\?[^"]*)?"',r'\g<1>?v=all-prices-2"',s)
+              write(path,s)
+          print('Main storefront pages updated:',len(pages))
+          PY
+          node --check category-products-v12.js
+          node --check pro-v12.js
+      - name: Install browser
+        run: |
+          npm install --prefix /tmp/romero-audit playwright
+          /tmp/romero-audit/node_modules/.bin/playwright install --with-deps chromium
+      - name: Verify every card and every product price
+        run: |
+          python -m http.server 8765 >/tmp/romero-http.log 2>&1 &
+          cat >/tmp/romero-audit/audit.cjs <<'JS'
+          const {chromium}=require('playwright');
+          const assert=require('node:assert/strict');
+          const fs=require('node:fs');
+          const root='http://127.0.0.1:8765/';
+          const categories=fs.readdirSync('categories').filter(x=>x.endsWith('.html'));
+          (async()=>{
+            const b=await chromium.launch();
+            for(const mobile of [true,false]){
+              const context=await b.newContext({viewport:mobile?{width:390,height:844}:{width:1440,height:900},isMobile:mobile,hasTouch:mobile});
+              await context.route('**/*',r=>r.request().url().startsWith(root)?r.continue():r.abort());
+              const page=await context.newPage();
+              const errs=[];page.on('pageerror',e=>errs.push(e.message));
+              const goto=async path=>{await page.goto(root+path,{waitUntil:'domcontentloaded'});await page.waitForFunction(()=>window.RomeroCart)};
+              const inspect=async selector=>page.evaluate(sel=>Array.from(document.querySelectorAll(sel)).map(el=>{
+                const a=el.matches('a')?el:el.querySelector('a[href*="product.html?item="]');
+                const id=a&&new URL(a.href).searchParams.get('item');
+                const p=RomeroCart.catalog[id];const price=el.querySelector('.pro-card-info strong,.rs-price strong,.look-price,.pro-story-price');
+                const visible=price&&price.getClientRects().length>0&&getComputedStyle(price).visibility!=='hidden'&&getComputedStyle(price).display!=='none';
+                const digits=t=>Number(RomeroCart.digits(t).replace(/[^\d]/g,''));
+                return {id,valid:!!(p&&visible&&digits(price.textContent)===p.price),text:price?.textContent};
+              }),selector);
+              await goto('index.html');
+              let h=await inspect('article.pro-card,article.rs-card,article.look-card,.pro-story-images>a');
+              assert.ok(h.length>=14);assert.deepEqual(h.filter(x=>!x.valid),[]);
+              let cards=0;
+              for(const file of categories){
+                await goto('categories/'+file);
+                const r=await inspect('#pro-results article.pro-card');
+                assert.ok(r.length>0,file+' empty');assert.deepEqual(r.filter(x=>!x.valid),[],file);
+                cards+=r.length;
+              }
+              await goto('catalog.html');
+              let r=await inspect('#pro-results article.pro-card');
+              assert.equal(r.length,102);assert.deepEqual(r.filter(x=>!x.valid),[]);
+              const ids=await page.evaluate(()=>Object.keys(RomeroCart.catalog));
+              let n=0;
+              for(const id of ids){
+                await goto('product.html?item='+id);
+                const info=await page.evaluate(id=>{let p=RomeroCart.catalog[id],el=document.querySelector('.pro-price'),sticky=document.querySelector('.pro-sticky>span');let digits=t=>Number(RomeroCart.digits(t).replace(/[^\d]/g,''));return {expected:p.price,shown:el?digits(el.childNodes[el.childNodes.length-1].textContent):0,sticky:sticky?digits(sticky.textContent):0,visible:!!(el&&el.getClientRects().length),add:!!document.querySelector('#pro-add')};},id);
+                assert.equal(info.shown,info.expected,id);assert.equal(info.sticky,info.expected,id);assert.ok(info.visible&&info.add,id);n++;
+              }
+              assert.deepEqual(errs,[]);
+              console.log((mobile?'MOBILE':'DESKTOP')+' PASS: '+categories.length+' categories, '+cards+' visible priced cards, '+n+' product pages, '+h.length+' homepage cards, 102 catalog cards');
+              await context.close();
+            }
+            await b.close();
+          })().catch(e=>{console.error(e);process.exit(1)});
+          JS
+          node /tmp/romero-audit/audit.cjs
+      - name: Commit only audited main storefront changes
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add index.html product.html catalog.html cart.html checkout.html categories/*.html pro.css pro-v12.js category-products-v12.js
+          if ! git diff --cached --quiet; then
+            git commit -m "Complete and audit prices throughout main Romero storefront"
+            git push origin HEAD:main
+          fi
