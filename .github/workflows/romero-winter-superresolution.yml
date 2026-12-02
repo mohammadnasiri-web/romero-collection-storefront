@@ -1,0 +1,57 @@
+name: Romero winter neural photo restoration
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/romero-winter-superresolution.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  restore:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: |
+          python -m pip install 'numpy<2' opencv-contrib-python-headless==4.10.0.84 Pillow==11.3.0
+          curl --fail --location --retry 3 'https://raw.githubusercontent.com/Saafke/EDSR_Tensorflow/master/models/EDSR_x4.pb' -o /tmp/EDSR_x4.pb
+      - name: Restore directly from original low-resolution photos
+        run: |
+          python - <<'PY'
+          import cv2
+          from pathlib import Path
+          from PIL import Image
+          import numpy as np
+          cv2.setNumThreads(2)
+          model=cv2.dnn_superres.DnnSuperResImpl_create()
+          model.readModel('/tmp/EDSR_x4.pb')
+          model.setModel('edsr',4)
+          names=['beige-lounge-set','cream-trench','black-tracksuit','brown-puffer','brown-winter-set','cream-vest','cream-sport-set','winter-thursday-look','winter-saturday-look','winter-pink-look']
+          for name in names:
+              src=Path('romero-pro/products')/(name+'.webp')
+              dst=Path('products')/(name+'.webp')
+              original=cv2.imread(str(src))
+              if original is None:
+                  raise RuntimeError(f'Missing original: {src}')
+              # Mild artifact suppression, then learned super-resolution.
+              clean=cv2.bilateralFilter(original,5,12,12)
+              enhanced=model.upsample(clean)
+              im=Image.fromarray(cv2.cvtColor(enhanced,cv2.COLOR_BGR2RGB))
+              tmp=dst.with_suffix('.restored.webp')
+              im.save(tmp,'WEBP',quality=92,method=6)
+              with Image.open(tmp) as check: check.verify()
+              tmp.replace(dst)
+              print(f'{name}: {original.shape[1]}x{original.shape[0]} -> {im.width}x{im.height}',flush=True)
+          PY
+      - name: Commit restored images
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add products/beige-lounge-set.webp products/cream-trench.webp products/black-tracksuit.webp products/brown-puffer.webp products/brown-winter-set.webp products/cream-vest.webp products/cream-sport-set.webp products/winter-thursday-look.webp products/winter-saturday-look.webp products/winter-pink-look.webp
+          if ! git diff --cached --quiet; then
+            git commit -m "Neural super-resolution of ten winter collection originals"
+            git push origin HEAD:main
+          fi
