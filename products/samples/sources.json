@@ -1,0 +1,346 @@
+{
+  "source": "https://github.com/arturayupov/womens-fashion-catalog-open-data",
+  "license": "MIT — see included source license; images are preview samples, not Romero stock",
+  "images": {
+    "sample-bags-1": {
+      "source": "thumbnails/justin-taylor-beach-date-straw-rattan-handbag-in-black.jpg",
+      "sha": "734ff080714ce62d5c50ff19dd9b871e98cb6491",
+      "path": "products/samples/sample-bags-1.jpg"
+    },
+    "sample-blazers-1": {
+      "source": "thumbnails/and-the-why-stretch-non-wrinkled-basic-open-front-blazer.jpg",
+      "sha": "63279fe002955972ad450e812b4709e26ef558ad",
+      "path": "products/samples/sample-blazers-1.jpg"
+    },
+    "sample-blazers-2": {
+      "source": "thumbnails/devine-shawl-collar-long-sleeve-blazer.jpg",
+      "sha": "dc39b32d89895bda00b03b5125ebf68ef20c709b",
+      "path": "products/samples/sample-blazers-2.jpg"
+    },
+    "sample-blouses-1": {
+      "source": "thumbnails/active-basic-ruffle-short-sleeve-crochet-blouse.jpg",
+      "sha": "dedf1629e771a9058c21d0823fd8e10d0b1d3fc1",
+      "path": "products/samples/sample-blouses-1.jpg"
+    },
+    "sample-blouses-2": {
+      "source": "thumbnails/davi-dani-solid-elastic-peplum-puffed-sleeves-blouse.jpg",
+      "sha": "8cc48c2829648071b2b51c4df2b012c59774ccb8",
+      "path": "products/samples/sample-blouses-2.jpg"
+    },
+    "sample-blouses-3": {
+      "source": "thumbnails/lace-detail-v-neck-ribbed-blouse.jpg",
+      "sha": "afa57377f66d8565846c6a846c54f62e262c7cef",
+      "path": "products/samples/sample-blouses-3.jpg"
+    },
+    "sample-blouses-4": {
+      "source": "thumbnails/plus-size-ribbed-collared-neck-long-sleeve-blouse.jpg",
+      "sha": "9b80266ed5a2b2076ccb5ebc2732179bc206c550",
+      "path": "products/samples/sample-blouses-4.jpg"
+    },
+    "sample-bracelets-1": {
+      "source": "thumbnails/18k-gold-plated-titanium-steel-bracelet.jpg",
+      "sha": "763cc68ca0004e687b3f12401450b2d4fe2f6b2d",
+      "path": "products/samples/sample-bracelets-1.jpg"
+    },
+    "sample-bracelets-2": {
+      "source": "thumbnails/18k-gold-plated-titanium-steel-charm-bracelet.jpg",
+      "sha": "b869a55710ce776ce4c42daa77bbf1bede934985",
+      "path": "products/samples/sample-bracelets-2.jpg"
+    },
+    "sample-bracelets-3": {
+      "source": "thumbnails/5-piece-plastic-beaded-bracelet.jpg",
+      "sha": "260370f89c767d45fae334f67048e4de9dcb5e6b",
+      "path": "products/samples/sample-bracelets-3.jpg"
+    },
+    "sample-bracelets-4": {
+      "source": "thumbnails/6-piece-ceramic-beaded-shell-bracelet.jpg",
+      "sha": "ed9180359714df92978df334d1f9802f0d4d7db9",
+      "path": "products/samples/sample-bracelets-4.jpg"
+    },
+    "sample-dresses-1": {
+      "source": "thumbnails/and-the-why-printed-open-back-puff-sleeve-casual-dress.jpg",
+      "sha": "3455b09385878215827a46067d6259352e73c6c5",
+      "path": "products/samples/sample-dresses-1.jpg"
+    },
+    "sample-dresses-2": {
+      "source": "thumbnails/basic-style-ribbed-knit-long-sleeve-midi-dress.jpg",
+      "sha": "fd101c9b3ee812ee61a30d9c6a64c49bdeab503e",
+      "path": "products/samples/sample-dresses-2.jpg"
+    },
+    "sample-dresses-3": {
+      "source": "thumbnails/casual-linen-shirt-dress-with-button-down-front.jpg",
+      "sha": "bed7255083c40b4b7fa5d993479bb0cfafccc5dc",
+      "path": "products/samples/sample-dresses-3.jpg"
+    },
+    "sample-dresses-4": {
+      "source": "thumbnails/casual-long-sleeve-midi-dress.jpg",
+      "sha": "fd7e0ad9422e076d9cf03f815b461ba73a4afc77",
+      "path": "products/samples/sample-dresses-4.jpg"
+    },
+    "sample-hoodies-1": {
+      "source": "thumbnails/mono-b-ribbed-long-sleeve-hoodie.jpg",
+      "sha": "723b77c59ca676b2a97b493518dc49bd9b81ac0f",
+      "path": "products/samples/sample-hoodies-1.jpg"
+    },
+    "sample-hoodies-2": {
+      "source": "thumbnails/hoodie-relaxed-fit-ribbed-cuffs-sweater-cardigan-1.jpg",
+      "sha": "2b724060491b416e668d11c8a62d1ccadf4f2d72",
+      "path": "products/samples/sample-hoodies-2.jpg"
+    },
+    "sample-hoodies-3": {
+      "source": "thumbnails/acid-wash-fleece-kangaroo-hoodie.jpg",
+      "sha": "bc3b9c7cdc35425844b4784044b62109620d1246",
+      "path": "products/samples/sample-hoodies-3.jpg"
+    },
+    "sample-jeans-1": {
+      "source": "thumbnails/flower-print-wide-leg-jeans.jpg",
+      "sha": "d5872c4c7b99cc8faabbf5544932d6c67264ec79",
+      "path": "products/samples/sample-jeans-1.jpg"
+    },
+    "sample-jumpsuits-1": {
+      "source": "thumbnails/basic-bae-full-size-spaghetti-strap-v-neck-jumpsuit.jpg",
+      "sha": "e664a6ff8289695f286dc2881ca4f36047eea432",
+      "path": "products/samples/sample-jumpsuits-1.jpg"
+    },
+    "sample-jumpsuits-2": {
+      "source": "thumbnails/casual-spaghetti-strap-wide-leg-jumpsuit-with-pockets.jpg",
+      "sha": "1b69764ea5df0c1fec0da528f904223110c7cf28",
+      "path": "products/samples/sample-jumpsuits-2.jpg"
+    },
+    "sample-jumpsuits-3": {
+      "source": "thumbnails/casual-wide-leg-cami-jumpsuit-with-pockets.jpg",
+      "sha": "1836237c93d0c3adf3b772e62cc288d3ed9a13d4",
+      "path": "products/samples/sample-jumpsuits-3.jpg"
+    },
+    "sample-jumpsuits-4": {
+      "source": "thumbnails/double-take-full-size-sleeveless-straight-jumpsuit.jpg",
+      "sha": "dffaf4f086503e9a6cc2516d04d13cd5ba35ab8b",
+      "path": "products/samples/sample-jumpsuits-4.jpg"
+    },
+    "sample-knitwear-1": {
+      "source": "thumbnails/check-plaid-oversized-sweater-top-with-ribbed-detail.jpg",
+      "sha": "f6846b9e08631581749ccf0aa5e12932c5c5dfa7",
+      "path": "products/samples/sample-knitwear-1.jpg"
+    },
+    "sample-knitwear-2": {
+      "source": "thumbnails/check-plaid-oversized-sweater-with-ribbed-cuffs-and-hem.jpg",
+      "sha": "a1e4f95999785e8c056f436eb8ccab67c68516b6",
+      "path": "products/samples/sample-knitwear-2.jpg"
+    },
+    "sample-knitwear-3": {
+      "source": "thumbnails/horizontal-ribbed-fringe-trim-hooded-sweater.jpg",
+      "sha": "461db965fb50a84ddc1e0b91a6a93241539b8ca3",
+      "path": "products/samples/sample-knitwear-3.jpg"
+    },
+    "sample-leggings-1": {
+      "source": "thumbnails/basic-bae-wide-waistband-sports-leggings.jpg",
+      "sha": "d81784afcf2d4dce734084f8ee2c3947e8c20c44",
+      "path": "products/samples/sample-leggings-1.jpg"
+    },
+    "sample-leggings-2": {
+      "source": "thumbnails/double-take-full-size-round-neck-dropped-shoulder-t-shirt-and-leggings-set.jpg",
+      "sha": "c308ea5dca28a56d4780c2998ae8bcb3c6ecd864",
+      "path": "products/samples/sample-leggings-2.jpg"
+    },
+    "sample-leggings-3": {
+      "source": "thumbnails/double-take-wide-waistband-sports-leggings.jpg",
+      "sha": "0ad6b7c5546a54c88a04af6df8a75066f8852bf5",
+      "path": "products/samples/sample-leggings-3.jpg"
+    },
+    "sample-leggings-4": {
+      "source": "thumbnails/faith-apparel-high-waist-wide-waistband-leggings.jpg",
+      "sha": "f6743e3580963a269e4cc2d83d85d4e519916c96",
+      "path": "products/samples/sample-leggings-4.jpg"
+    },
+    "sample-loungewear-1": {
+      "source": "thumbnails/basic-bae-full-size-v-neck-soft-rayon-long-sleeve-top-and-pants-lounge-set.jpg",
+      "sha": "bd1ea10e87cafe28937f7daf434ff9cf959ae419",
+      "path": "products/samples/sample-loungewear-1.jpg"
+    },
+    "sample-loungewear-2": {
+      "source": "thumbnails/lace-trimmed-ribbed-cami-and-shorts-lounge-set.jpg",
+      "sha": "c7b6df2b1e97ff72250455f4f7315468afb844a5",
+      "path": "products/samples/sample-loungewear-2.jpg"
+    },
+    "sample-necklaces-1": {
+      "source": "thumbnails/18k-gold-plated-cartoon-character-pendant-necklace.jpg",
+      "sha": "a0d86027d07e8bcb028a976623ecc88b3ddf54dd",
+      "path": "products/samples/sample-necklaces-1.jpg"
+    },
+    "sample-necklaces-2": {
+      "source": "thumbnails/18k-gold-plated-engraved-pendant-necklace.jpg",
+      "sha": "d3251742bd386256d5a8733c45dde4f5e7d952c0",
+      "path": "products/samples/sample-necklaces-2.jpg"
+    },
+    "sample-necklaces-3": {
+      "source": "thumbnails/18k-gold-plated-ocean-theme-necklace-with-starfish-pendant.jpg",
+      "sha": "28afbe075bf48447770ee0483b225ea74bda7435",
+      "path": "products/samples/sample-necklaces-3.jpg"
+    },
+    "sample-necklaces-4": {
+      "source": "thumbnails/18k-gold-plated-stainless-steel-charm-necklace.jpg",
+      "sha": "9046447d9e1c0ee7e1d7edf7b9a51ff30a817fd1",
+      "path": "products/samples/sample-necklaces-4.jpg"
+    },
+    "sample-pants-1": {
+      "source": "thumbnails/mittoshop-twill-high-waisted-button-fly-wide-leg-pants.jpg",
+      "sha": "e9c86b7997fc0497cd6040fbe850428116c3b7c6",
+      "path": "products/samples/sample-pants-1.jpg"
+    },
+    "sample-pants-2": {
+      "source": "thumbnails/basic-bae-full-size-smocked-wide-waistband-wide-leg-pants.jpg",
+      "sha": "10e212176557db0de792017d2e51a67e55b7c43e",
+      "path": "products/samples/sample-pants-2.jpg"
+    },
+    "sample-pants-3": {
+      "source": "thumbnails/plaid-high-waisted-wide-leg-pants.jpg",
+      "sha": "919c77259054a17ba8386c259cfe538ccc44badf",
+      "path": "products/samples/sample-pants-3.jpg"
+    },
+    "sample-poloshirts-1": {
+      "source": "thumbnails/so-me-open-knit-polo-sweater-top.jpg",
+      "sha": "1d1433a029d61eac84c6eb92e4b79a204b635871",
+      "path": "products/samples/sample-poloshirts-1.jpg"
+    },
+    "sample-poloshirts-2": {
+      "source": "thumbnails/checkered-print-polo-collar-cropped-long-sleeve-top-and-drawstring-mini-skirt-set.jpg",
+      "sha": "94af66ad5aa0f31a919f6a90c4f53088573a07ea",
+      "path": "products/samples/sample-poloshirts-2.jpg"
+    },
+    "sample-poloshirts-3": {
+      "source": "thumbnails/mable-oversized-stripe-polo-collar-sweater.jpg",
+      "sha": "154d868e7579a5355967a8566040673675febe2d",
+      "path": "products/samples/sample-poloshirts-3.jpg"
+    },
+    "sample-shoes-1": {
+      "source": "thumbnails/beast-fashion-multi-buckle-straps-studded-platform-sneakers.jpg",
+      "sha": "16deffbc6f0a69d8e28d2dfdc9d37341083f50e0",
+      "path": "products/samples/sample-shoes-1.jpg"
+    },
+    "sample-shoes-2": {
+      "source": "thumbnails/bow-contrast-trim-point-toe-loafers.jpg",
+      "sha": "41cc3eacead730e87260e14a1821767f37078216",
+      "path": "products/samples/sample-shoes-2.jpg"
+    },
+    "sample-shoes-3": {
+      "source": "thumbnails/breathable-mesh-round-toe-sneakers.jpg",
+      "sha": "c54329d149abcf1819c18b42bb130bc116290921",
+      "path": "products/samples/sample-shoes-3.jpg"
+    },
+    "sample-shoes-4": {
+      "source": "thumbnails/buckled-platform-lug-sole-loafers.jpg",
+      "sha": "d5679ab420f7a71022d155ca3bbdb4086dd2ffe8",
+      "path": "products/samples/sample-shoes-4.jpg"
+    },
+    "sample-skirts-1": {
+      "source": "thumbnails/annie-wear-comfort-stretch-cotton-slit-detailed-mini-skirt.jpg",
+      "sha": "552f1c23351d7d52ceb6b2a72b87b10fd5367439",
+      "path": "products/samples/sample-skirts-1.jpg"
+    },
+    "sample-skirts-2": {
+      "source": "thumbnails/annie-wear-ethic-woven-jacquard-wrap-mini-skirt.jpg",
+      "sha": "e4d03c2b8d10d6110401a95a175ad117c639fa15",
+      "path": "products/samples/sample-skirts-2.jpg"
+    },
+    "sample-skirts-3": {
+      "source": "thumbnails/elastic-waistband-tiered-midi-skirt.jpg",
+      "sha": "7a2444766bc88704376036eb1e5e7bc08971ada0",
+      "path": "products/samples/sample-skirts-3.jpg"
+    },
+    "sample-skirts-4": {
+      "source": "thumbnails/high-rise-slit-denim-skirt.jpg",
+      "sha": "7dab7149de55d03345f678b7cf4cf8cb2468ad83",
+      "path": "products/samples/sample-skirts-4.jpg"
+    },
+    "sample-sport-sets-1": {
+      "source": "thumbnails/collared-sweatshirt-and-high-waist-pants-active-set.jpg",
+      "sha": "b9be21871dde7dca1248bf984a419ae6ba19f0c3",
+      "path": "products/samples/sample-sport-sets-1.jpg"
+    },
+    "sample-sunglasses-1": {
+      "source": "thumbnails/3-piece-round-polycarbonate-full-rim-sunglasses.jpg",
+      "sha": "1781289e306cbc8ec4c851e2a69948ae86528413",
+      "path": "products/samples/sample-sunglasses-1.jpg"
+    },
+    "sample-sunglasses-2": {
+      "source": "thumbnails/acetate-lens-cat-eye-sunglasses.jpg",
+      "sha": "a501c05c060b23d89ed4ab1eed855cde168b6acb",
+      "path": "products/samples/sample-sunglasses-2.jpg"
+    },
+    "sample-sunglasses-3": {
+      "source": "thumbnails/acetate-lens-square-sunglasses.jpg",
+      "sha": "36904cb2c383d917dfac939eece582ddd85902e2",
+      "path": "products/samples/sample-sunglasses-3.jpg"
+    },
+    "sample-sunglasses-4": {
+      "source": "thumbnails/cat-eye-acetate-frame-sunglasses.jpg",
+      "sha": "d813fe7bad85873bbbb1e8502280b8b6aeaf81c9",
+      "path": "products/samples/sample-sunglasses-4.jpg"
+    },
+    "sample-tops-1": {
+      "source": "thumbnails/and-the-why-basic-rib-cross-halter-neck-tank-top.jpg",
+      "sha": "653b59ae82e578c03daf2af097375e31e2b3d443",
+      "path": "products/samples/sample-tops-1.jpg"
+    },
+    "sample-tops-2": {
+      "source": "thumbnails/and-the-why-sleeveless-basic-cami-top.jpg",
+      "sha": "9cbc956d492e58d73ccb54279958a07a569dca98",
+      "path": "products/samples/sample-tops-2.jpg"
+    },
+    "sample-tshirts-1": {
+      "source": "thumbnails/french-terry-round-neck-cap-sleeve-pocket-t-shirt.jpg",
+      "sha": "b96e8aedaf6f2bf203d87f4b449f812e8da241c8",
+      "path": "products/samples/sample-tshirts-1.jpg"
+    },
+    "sample-tshirts-2": {
+      "source": "thumbnails/millennia-half-button-short-sleeve-active-t-shirt.jpg",
+      "sha": "75a90fe3a5fe7ba55a6399d719edd8de36497f8c",
+      "path": "products/samples/sample-tshirts-2.jpg"
+    },
+    "sample-tshirts-3": {
+      "source": "thumbnails/mono-b-essential-micro-ribbed-cropped-athleisure-tee.jpg",
+      "sha": "21d5b62c985513ef587b344c7c2561473a3b9951",
+      "path": "products/samples/sample-tshirts-3.jpg"
+    },
+    "sample-tshirts-4": {
+      "source": "thumbnails/french-terry-round-neck-cap-sleeve-t-shirt.jpg",
+      "sha": "09ac35bd06519d8537408728ab1d03962c75f864",
+      "path": "products/samples/sample-tshirts-4.jpg"
+    },
+    "bomber": {
+      "source": "thumbnails/culture-code-full-size-ribbed-zip-up-drawstring-hooded-jacket.jpg",
+      "sha": "4183f69a188dda87c6b9cd1129164aba5188a32f",
+      "path": "products/samples/bomber.jpg"
+    },
+    "tshirt": {
+      "source": "thumbnails/millennia-round-neck-short-sleeve-active-t-shirt.jpg",
+      "sha": "130f2ea8b160e272a482b0f32d6fa24b6f63548e",
+      "path": "products/samples/tshirt.jpg"
+    },
+    "pants": {
+      "source": "thumbnails/mittoshop-twill-patch-pocket-high-rise-wide-leg-pants.jpg",
+      "sha": "751d6b6febe6bc46b94c6ca8b1527c758b742f40",
+      "path": "products/samples/pants.jpg"
+    },
+    "glasses": {
+      "source": "thumbnails/cat-eye-polycarbonate-frame-sunglasses-with-uv400-protection.jpg",
+      "sha": "b42f3e43f0379335e8af59e0a38a8cb682566c86",
+      "path": "products/samples/glasses.jpg"
+    },
+    "bracelet": {
+      "source": "thumbnails/925-sterling-silver-10-4-carat-moissanite-bracelet.jpg",
+      "sha": "110e3b5eb7d71305f9c4158d02b718be3dcf3c57",
+      "path": "products/samples/bracelet.jpg"
+    },
+    "sample-jeans-2": {
+      "source": "thumbnails/ymi-jeanswear-full-size-hyperstretch-mid-rise-skinny-pants.jpg",
+      "sha": "4d0d55cf307c05d14ea0b3bf29da270bde13d99a",
+      "path": "products/samples/sample-jeans-2.jpg"
+    },
+    "sample-jeans-3": {
+      "source": "thumbnails/flower-print-wide-leg-jeans.jpg",
+      "sha": "d5872c4c7b99cc8faabbf5544932d6c67264ec79",
+      "path": "products/samples/sample-jeans-3.jpg"
+    }
+  }
+}
