@@ -1,0 +1,1902 @@
+{
+  "version": "0.4",
+  "title": "رومرو — پیش‌نویس بدنه اصلی (غیرقابل انتشار تا تکمیل)",
+  "type": "page",
+  "page_settings": {
+    "hide_title": "yes"
+  },
+  "content": [
+    {
+      "id": "000005c",
+      "elType": "container",
+      "isInner": false,
+      "settings": {
+        "content_width": "boxed",
+        "boxed_width": {
+          "unit": "px",
+          "size": 1320,
+          "sizes": []
+        },
+        "flex_direction": "column",
+        "padding": {
+          "unit": "px",
+          "top": "18",
+          "right": "18",
+          "bottom": "18",
+          "left": "18",
+          "isLinked": true
+        },
+        "_css_classes": "romero-home-section"
+      },
+      "elements": [
+        {
+          "id": "0000008",
+          "elType": "container",
+          "isInner": false,
+          "settings": {
+            "content_width": "full",
+            "flex_direction": "row",
+            "flex_wrap": "nowrap",
+            "flex_direction_mobile": "column",
+            "background_background": "classic",
+            "background_color": "#eee6d9",
+            "_css_classes": "romero-winter-banner",
+            "padding": {
+              "unit": "px",
+              "top": "12",
+              "right": "12",
+              "bottom": "12",
+              "left": "12",
+              "isLinked": true
+            }
+          },
+          "elements": [
+            {
+              "id": "0000005",
+              "elType": "container",
+              "isInner": false,
+              "settings": {
+                "flex_direction": "column",
+                "width": {
+                  "unit": "%",
+                  "size": 53,
+                  "sizes": []
+                },
+                "width_mobile": {
+                  "unit": "%",
+                  "size": 100,
+                  "sizes": []
+                }
+              },
+              "elements": [
+                {
+                  "id": "0000001",
+                  "elType": "widget",
+                  "widgetType": "heading",
+                  "settings": {
+                    "title": "ROMERO COLLECTION",
+                    "header_size": "div",
+                    "title_color": "#795c47",
+                    "typography_typography": "custom",
+                    "typography_font_size": {
+                      "unit": "px",
+                      "size": 12,
+                      "sizes": []
+                    },
+                    "typography_font_size_mobile": {
+                      "unit": "px",
+                      "size": 12,
+                      "sizes": []
+                    }
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "0000002",
+                  "elType": "widget",
+                  "widgetType": "heading",
+                  "settings": {
+                    "title": "زمستان، به سبک تو",
+                    "header_size": "h2",
+                    "title_color": "#322b27",
+                    "typography_typography": "custom",
+                    "typography_font_size": {
+                      "unit": "px",
+                      "size": 42,
+                      "sizes": []
+                    },
+                    "typography_font_size_mobile": {
+                      "unit": "px",
+                      "size": 24,
+                      "sizes": []
+                    }
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "0000003",
+                  "elType": "widget",
+                  "widgetType": "text-editor",
+                  "settings": {
+                    "editor": "<p>کالکشن جدید زنانه</p>",
+                    "text_color": "#322b27"
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "0000004",
+                  "elType": "widget",
+                  "widgetType": "button",
+                  "settings": {
+                    "text": "مشاهده کالکشن",
+                    "link": {
+                      "url": "/p-c/winter-sets/"
+                    },
+                    "background_color": "#795c47",
+                    "button_text_color": "#ffffff",
+                    "size": "sm"
+                  },
+                  "elements": []
+                }
+              ]
+            },
+            {
+              "id": "0000007",
+              "elType": "container",
+              "isInner": false,
+              "settings": {
+                "flex_direction": "column",
+                "width": {
+                  "unit": "%",
+                  "size": 47,
+                  "sizes": []
+                },
+                "width_mobile": {
+                  "unit": "%",
+                  "size": 100,
+                  "sizes": []
+                }
+              },
+              "elements": [
+                {
+                  "id": "0000006",
+                  "elType": "widget",
+                  "widgetType": "image",
+                  "settings": {
+                    "image": {
+                      "id": "",
+                      "url": ""
+                    },
+                    "image_size": "full",
+                    "_css_classes": "romero-media-winter-banner",
+                    "link_to": "custom",
+                    "link": {
+                      "url": "/p-c/winter-sets/"
+                    }
+                  },
+                  "elements": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "000002d",
+          "elType": "container",
+          "isInner": false,
+          "settings": {
+            "content_width": "full",
+            "flex_direction": "row",
+            "flex_wrap": "wrap",
+            "_css_classes": "romero-round-categories"
+          },
+          "elements": [
+            {
+              "id": "000000b",
+              "elType": "container",
+              "isInner": false,
+              "settings": {
+                "flex_direction": "column",
+                "align_items": "center",
+                "width": {
+                  "unit": "%",
+                  "size": 15,
+                  "sizes": []
+                },
+                "width_mobile": {
+                  "unit": "%",
+                  "size": 30,
+                  "sizes": []
+                },
+                "_css_classes": "romero-round-category"
+              },
+              "elements": [
+                {
+                  "id": "0000009",
+                  "elType": "widget",
+                  "widgetType": "image",
+                  "settings": {
+                    "image": {
+                      "id": "",
+                      "url": ""
+                    },
+                    "image_size": "full",
+                    "_css_classes": "romero-media-category-coats",
+                    "link_to": "custom",
+                    "link": {
+                      "url": "/p-c/coats/"
+                    }
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "000000a",
+                  "elType": "widget",
+                  "widgetType": "button",
+                  "settings": {
+                    "text": "کت و پالتو",
+                    "link": {
+                      "url": "/p-c/coats/"
+                    },
+                    "background_color": "#202124",
+                    "button_text_color": "#ffffff",
+                    "size": "sm"
+                  },
+                  "elements": []
+                }
+              ]
+            },
+            {
+              "id": "000000e",
+              "elType": "container",
+              "isInner": false,
+              "settings": {
+                "flex_direction": "column",
+                "align_items": "center",
+                "width": {
+                  "unit": "%",
+                  "size": 15,
+                  "sizes": []
+                },
+                "width_mobile": {
+                  "unit": "%",
+                  "size": 30,
+                  "sizes": []
+                },
+                "_css_classes": "romero-round-category"
+              },
+              "elements": [
+                {
+                  "id": "000000c",
+                  "elType": "widget",
+                  "widgetType": "image",
+                  "settings": {
+                    "image": {
+                      "id": "",
+                      "url": ""
+                    },
+                    "image_size": "full",
+                    "_css_classes": "romero-media-category-jeans",
+                    "link_to": "custom",
+                    "link": {
+                      "url": "/p-c/jeans/"
+                    }
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "000000d",
+                  "elType": "widget",
+                  "widgetType": "button",
+                  "settings": {
+                    "text": "شلوار و جین",
+                    "link": {
+                      "url": "/p-c/jeans/"
+                    },
+                    "background_color": "#202124",
+                    "button_text_color": "#ffffff",
+                    "size": "sm"
+                  },
+                  "elements": []
+                }
+              ]
+            },
+            {
+              "id": "0000011",
+              "elType": "container",
+              "isInner": false,
+              "settings": {
+                "flex_direction": "column",
+                "align_items": "center",
+                "width": {
+                  "unit": "%",
+                  "size": 15,
+                  "sizes": []
+                },
+                "width_mobile": {
+                  "unit": "%",
+                  "size": 30,
+                  "sizes": []
+                },
+                "_css_classes": "romero-round-category"
+              },
+              "elements": [
+                {
+                  "id": "000000f",
+                  "elType": "widget",
+                  "widgetType": "image",
+                  "settings": {
+                    "image": {
+                      "id": "",
+                      "url": ""
+                    },
+                    "image_size": "full",
+                    "_css_classes": "romero-media-category-blouses",
+                    "link_to": "custom",
+                    "link": {
+                      "url": "/p-c/blouses/"
+                    }
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "0000010",
+                  "elType": "widget",
+                  "widgetType": "button",
+                  "settings": {
+                    "text": "شومیز",
+                    "link": {
+                      "url": "/p-c/blouses/"
+                    },
+                    "background_color": "#202124",
+                    "button_text_color": "#ffffff",
+                    "size": "sm"
+                  },
+                  "elements": []
+                }
+              ]
+            },
+            {
+              "id": "0000014",
+              "elType": "container",
+              "isInner": false,
+              "settings": {
+                "flex_direction": "column",
+                "align_items": "center",
+                "width": {
+                  "unit": "%",
+                  "size": 15,
+                  "sizes": []
+                },
+                "width_mobile": {
+                  "unit": "%",
+                  "size": 30,
+                  "sizes": []
+                },
+                "_css_classes": "romero-round-category"
+              },
+              "elements": [
+                {
+                  "id": "0000012",
+                  "elType": "widget",
+                  "widgetType": "image",
+                  "settings": {
+                    "image": {
+                      "id": "",
+                      "url": ""
+                    },
+                    "image_size": "full",
+                    "_css_classes": "romero-media-category-tshirts",
+                    "link_to": "custom",
+                    "link": {
+                      "url": "/p-c/tshirts/"
+                    }
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "0000013",
+                  "elType": "widget",
+                  "widgetType": "button",
+                  "settings": {
+                    "text": "تیشرت",
+                    "link": {
+                      "url": "/p-c/tshirts/"
+                    },
+                    "background_color": "#202124",
+                    "button_text_color": "#ffffff",
+                    "size": "sm"
+                  },
+                  "elements": []
+                }
+              ]
+            },
+            {
+              "id": "0000017",
+              "elType": "container",
+              "isInner": false,
+              "settings": {
+                "flex_direction": "column",
+                "align_items": "center",
+                "width": {
+                  "unit": "%",
+                  "size": 15,
+                  "sizes": []
+                },
+                "width_mobile": {
+                  "unit": "%",
+                  "size": 30,
+                  "sizes": []
+                },
+                "_css_classes": "romero-round-category"
+              },
+              "elements": [
+                {
+                  "id": "0000015",
+                  "elType": "widget",
+                  "widgetType": "image",
+                  "settings": {
+                    "image": {
+                      "id": "",
+                      "url": ""
+                    },
+                    "image_size": "full",
+                    "_css_classes": "romero-media-category-hoodies",
+                    "link_to": "custom",
+                    "link": {
+                      "url": "/p-c/hoodies/"
+                    }
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "0000016",
+                  "elType": "widget",
+                  "widgetType": "button",
+                  "settings": {
+                    "text": "هودی و سویشرت",
+                    "link": {
+                      "url": "/p-c/hoodies/"
+                    },
+                    "background_color": "#202124",
+                    "button_text_color": "#ffffff",
+                    "size": "sm"
+                  },
+                  "elements": []
+                }
+              ]
+            },
+            {
+              "id": "000001a",
+              "elType": "container",
+              "isInner": false,
+              "settings": {
+                "flex_direction": "column",
+                "align_items": "center",
+                "width": {
+                  "unit": "%",
+                  "size": 15,
+                  "sizes": []
+                },
+                "width_mobile": {
+                  "unit": "%",
+                  "size": 30,
+                  "sizes": []
+                },
+                "_css_classes": "romero-round-category"
+              },
+              "elements": [
+                {
+                  "id": "0000018",
+                  "elType": "widget",
+                  "widgetType": "image",
+                  "settings": {
+                    "image": {
+                      "id": "",
+                      "url": ""
+                    },
+                    "image_size": "full",
+                    "_css_classes": "romero-media-category-dresses",
+                    "link_to": "custom",
+                    "link": {
+                      "url": "/p-c/dresses/"
+                    }
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "0000019",
+                  "elType": "widget",
+                  "widgetType": "button",
+                  "settings": {
+                    "text": "پیراهن زنانه",
+                    "link": {
+                      "url": "/p-c/dresses/"
+                    },
+                    "background_color": "#202124",
+                    "button_text_color": "#ffffff",
+                    "size": "sm"
+                  },
+                  "elements": []
+                }
+              ]
+            },
+            {
+              "id": "000001d",
+              "elType": "container",
+              "isInner": false,
+              "settings": {
+                "flex_direction": "column",
+                "align_items": "center",
+                "width": {
+                  "unit": "%",
+                  "size": 15,
+                  "sizes": []
+                },
+                "width_mobile": {
+                  "unit": "%",
+                  "size": 30,
+                  "sizes": []
+                },
+                "_css_classes": "romero-round-category"
+              },
+              "elements": [
+                {
+                  "id": "000001b",
+                  "elType": "widget",
+                  "widgetType": "image",
+                  "settings": {
+                    "image": {
+                      "id": "",
+                      "url": ""
+                    },
+                    "image_size": "full",
+                    "_css_classes": "romero-media-category-bags",
+                    "link_to": "custom",
+                    "link": {
+                      "url": "/p-c/bags/"
+                    }
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "000001c",
+                  "elType": "widget",
+                  "widgetType": "button",
+                  "settings": {
+                    "text": "کیف زنانه",
+                    "link": {
+                      "url": "/p-c/bags/"
+                    },
+                    "background_color": "#202124",
+                    "button_text_color": "#ffffff",
+                    "size": "sm"
+                  },
+                  "elements": []
+                }
+              ]
+            },
+            {
+              "id": "0000020",
+              "elType": "container",
+              "isInner": false,
+              "settings": {
+                "flex_direction": "column",
+                "align_items": "center",
+                "width": {
+                  "unit": "%",
+                  "size": 15,
+                  "sizes": []
+                },
+                "width_mobile": {
+                  "unit": "%",
+                  "size": 30,
+                  "sizes": []
+                },
+                "_css_classes": "romero-round-category"
+              },
+              "elements": [
+                {
+                  "id": "000001e",
+                  "elType": "widget",
+                  "widgetType": "image",
+                  "settings": {
+                    "image": {
+                      "id": "",
+                      "url": ""
+                    },
+                    "image_size": "full",
+                    "_css_classes": "romero-media-category-sunglasses",
+                    "link_to": "custom",
+                    "link": {
+                      "url": "/p-c/sunglasses/"
+                    }
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "000001f",
+                  "elType": "widget",
+                  "widgetType": "button",
+                  "settings": {
+                    "text": "عینک آفتابی",
+                    "link": {
+                      "url": "/p-c/sunglasses/"
+                    },
+                    "background_color": "#202124",
+                    "button_text_color": "#ffffff",
+                    "size": "sm"
+                  },
+                  "elements": []
+                }
+              ]
+            },
+            {
+              "id": "0000023",
+              "elType": "container",
+              "isInner": false,
+              "settings": {
+                "flex_direction": "column",
+                "align_items": "center",
+                "width": {
+                  "unit": "%",
+                  "size": 15,
+                  "sizes": []
+                },
+                "width_mobile": {
+                  "unit": "%",
+                  "size": 30,
+                  "sizes": []
+                },
+                "_css_classes": "romero-round-category"
+              },
+              "elements": [
+                {
+                  "id": "0000021",
+                  "elType": "widget",
+                  "widgetType": "image",
+                  "settings": {
+                    "image": {
+                      "id": "",
+                      "url": ""
+                    },
+                    "image_size": "full",
+                    "_css_classes": "romero-media-category-shoes",
+                    "link_to": "custom",
+                    "link": {
+                      "url": "/p-c/shoes/"
+                    }
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "0000022",
+                  "elType": "widget",
+                  "widgetType": "button",
+                  "settings": {
+                    "text": "کفش",
+                    "link": {
+                      "url": "/p-c/shoes/"
+                    },
+                    "background_color": "#202124",
+                    "button_text_color": "#ffffff",
+                    "size": "sm"
+                  },
+                  "elements": []
+                }
+              ]
+            },
+            {
+              "id": "0000026",
+              "elType": "container",
+              "isInner": false,
+              "settings": {
+                "flex_direction": "column",
+                "align_items": "center",
+                "width": {
+                  "unit": "%",
+                  "size": 15,
+                  "sizes": []
+                },
+                "width_mobile": {
+                  "unit": "%",
+                  "size": 30,
+                  "sizes": []
+                },
+                "_css_classes": "romero-round-category"
+              },
+              "elements": [
+                {
+                  "id": "0000024",
+                  "elType": "widget",
+                  "widgetType": "image",
+                  "settings": {
+                    "image": {
+                      "id": "",
+                      "url": ""
+                    },
+                    "image_size": "full",
+                    "_css_classes": "romero-media-category-necklaces",
+                    "link_to": "custom",
+                    "link": {
+                      "url": "/p-c/necklaces/"
+                    }
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "0000025",
+                  "elType": "widget",
+                  "widgetType": "button",
+                  "settings": {
+                    "text": "زیورآلات",
+                    "link": {
+                      "url": "/p-c/necklaces/"
+                    },
+                    "background_color": "#202124",
+                    "button_text_color": "#ffffff",
+                    "size": "sm"
+                  },
+                  "elements": []
+                }
+              ]
+            },
+            {
+              "id": "0000029",
+              "elType": "container",
+              "isInner": false,
+              "settings": {
+                "flex_direction": "column",
+                "align_items": "center",
+                "width": {
+                  "unit": "%",
+                  "size": 15,
+                  "sizes": []
+                },
+                "width_mobile": {
+                  "unit": "%",
+                  "size": 30,
+                  "sizes": []
+                },
+                "_css_classes": "romero-round-category"
+              },
+              "elements": [
+                {
+                  "id": "0000027",
+                  "elType": "widget",
+                  "widgetType": "image",
+                  "settings": {
+                    "image": {
+                      "id": "",
+                      "url": ""
+                    },
+                    "image_size": "full",
+                    "_css_classes": "romero-media-category-knitwear",
+                    "link_to": "custom",
+                    "link": {
+                      "url": "/p-c/knitwear/"
+                    }
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "0000028",
+                  "elType": "widget",
+                  "widgetType": "button",
+                  "settings": {
+                    "text": "لباس بافت",
+                    "link": {
+                      "url": "/p-c/knitwear/"
+                    },
+                    "background_color": "#202124",
+                    "button_text_color": "#ffffff",
+                    "size": "sm"
+                  },
+                  "elements": []
+                }
+              ]
+            },
+            {
+              "id": "000002c",
+              "elType": "container",
+              "isInner": false,
+              "settings": {
+                "flex_direction": "column",
+                "align_items": "center",
+                "width": {
+                  "unit": "%",
+                  "size": 15,
+                  "sizes": []
+                },
+                "width_mobile": {
+                  "unit": "%",
+                  "size": 30,
+                  "sizes": []
+                },
+                "_css_classes": "romero-round-category"
+              },
+              "elements": [
+                {
+                  "id": "000002a",
+                  "elType": "widget",
+                  "widgetType": "image",
+                  "settings": {
+                    "image": {
+                      "id": "",
+                      "url": ""
+                    },
+                    "image_size": "full",
+                    "_css_classes": "romero-media-category-sport-sets",
+                    "link_to": "custom",
+                    "link": {
+                      "url": "/p-c/sport-sets/"
+                    }
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "000002b",
+                  "elType": "widget",
+                  "widgetType": "button",
+                  "settings": {
+                    "text": "ست اسپرت",
+                    "link": {
+                      "url": "/p-c/sport-sets/"
+                    },
+                    "background_color": "#202124",
+                    "button_text_color": "#ffffff",
+                    "size": "sm"
+                  },
+                  "elements": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "0000061",
+      "elType": "container",
+      "isInner": false,
+      "settings": {
+        "content_width": "boxed",
+        "boxed_width": {
+          "unit": "px",
+          "size": 1320,
+          "sizes": []
+        },
+        "flex_direction": "column",
+        "padding": {
+          "unit": "px",
+          "top": "18",
+          "right": "18",
+          "bottom": "18",
+          "left": "18",
+          "isLinked": true
+        },
+        "_css_classes": "romero-dynamic-product-section"
+      },
+      "elements": [
+        {
+          "id": "000005d",
+          "elType": "widget",
+          "widgetType": "heading",
+          "settings": {
+            "title": "ROMERO · REAL PRODUCTS",
+            "header_size": "div",
+            "title_color": "#8b1026",
+            "typography_typography": "custom",
+            "typography_font_size": {
+              "unit": "px",
+              "size": 12,
+              "sizes": []
+            },
+            "typography_font_size_mobile": {
+              "unit": "px",
+              "size": 12,
+              "sizes": []
+            }
+          },
+          "elements": []
+        },
+        {
+          "id": "000005e",
+          "elType": "widget",
+          "widgetType": "heading",
+          "settings": {
+            "title": "تازه‌های رومرو",
+            "header_size": "h2",
+            "title_color": "#202124",
+            "typography_typography": "custom",
+            "typography_font_size": {
+              "unit": "px",
+              "size": 24,
+              "sizes": []
+            },
+            "typography_font_size_mobile": {
+              "unit": "px",
+              "size": 19,
+              "sizes": []
+            }
+          },
+          "elements": []
+        },
+        {
+          "id": "000005f",
+          "elType": "widget",
+          "widgetType": "shortcode",
+          "settings": {
+            "shortcode": "[products limit=\"8\" columns=\"4\" orderby=\"date\" order=\"DESC\" visibility=\"visible\"]"
+          },
+          "elements": []
+        },
+        {
+          "id": "0000060",
+          "elType": "widget",
+          "widgetType": "button",
+          "settings": {
+            "text": "مشاهده همه",
+            "link": {
+              "url": "/shop/?orderby=date"
+            },
+            "background_color": "#8b1026",
+            "button_text_color": "#ffffff",
+            "size": "sm"
+          },
+          "elements": []
+        }
+      ]
+    },
+    {
+      "id": "0000037",
+      "elType": "container",
+      "isInner": false,
+      "settings": {
+        "content_width": "boxed",
+        "boxed_width": {
+          "unit": "px",
+          "size": 1320,
+          "sizes": []
+        },
+        "flex_direction": "column",
+        "padding": {
+          "unit": "px",
+          "top": "18",
+          "right": "18",
+          "bottom": "18",
+          "left": "18",
+          "isLinked": true
+        },
+        "_css_classes": "romero-shop-the-look-draft"
+      },
+      "elements": [
+        {
+          "id": "000002e",
+          "elType": "widget",
+          "widgetType": "heading",
+          "settings": {
+            "title": "ROMERO · SHOP THE LOOK",
+            "header_size": "div",
+            "title_color": "#8b1026",
+            "typography_typography": "custom",
+            "typography_font_size": {
+              "unit": "px",
+              "size": 12,
+              "sizes": []
+            },
+            "typography_font_size_mobile": {
+              "unit": "px",
+              "size": 12,
+              "sizes": []
+            }
+          },
+          "elements": []
+        },
+        {
+          "id": "000002f",
+          "elType": "widget",
+          "widgetType": "heading",
+          "settings": {
+            "title": "استایلت را با رومرو بساز",
+            "header_size": "h2",
+            "title_color": "#202124",
+            "typography_typography": "custom",
+            "typography_font_size": {
+              "unit": "px",
+              "size": 24,
+              "sizes": []
+            },
+            "typography_font_size_mobile": {
+              "unit": "px",
+              "size": 19,
+              "sizes": []
+            }
+          },
+          "elements": []
+        },
+        {
+          "id": "0000030",
+          "elType": "widget",
+          "widgetType": "text-editor",
+          "settings": {
+            "editor": "<p>روی هر قسمت عکس بزن و آیتم‌های این استایل را کشف کن.</p>",
+            "text_color": "#202124"
+          },
+          "elements": []
+        },
+        {
+          "id": "0000036",
+          "elType": "container",
+          "isInner": false,
+          "settings": {
+            "content_width": "full",
+            "flex_direction": "row",
+            "flex_wrap": "wrap",
+            "flex_direction_mobile": "column"
+          },
+          "elements": [
+            {
+              "id": "0000032",
+              "elType": "container",
+              "isInner": false,
+              "settings": {
+                "width": {
+                  "unit": "%",
+                  "size": 50,
+                  "sizes": []
+                },
+                "width_mobile": {
+                  "unit": "%",
+                  "size": 100,
+                  "sizes": []
+                }
+              },
+              "elements": [
+                {
+                  "id": "0000031",
+                  "elType": "widget",
+                  "widgetType": "image",
+                  "settings": {
+                    "image": {
+                      "id": "",
+                      "url": ""
+                    },
+                    "image_size": "full",
+                    "_css_classes": "romero-media-shop-look"
+                  },
+                  "elements": []
+                }
+              ]
+            },
+            {
+              "id": "0000035",
+              "elType": "container",
+              "isInner": false,
+              "settings": {
+                "width": {
+                  "unit": "%",
+                  "size": 48,
+                  "sizes": []
+                },
+                "width_mobile": {
+                  "unit": "%",
+                  "size": 100,
+                  "sizes": []
+                }
+              },
+              "elements": [
+                {
+                  "id": "0000033",
+                  "elType": "widget",
+                  "widgetType": "heading",
+                  "settings": {
+                    "title": "آیتم‌های این استایل",
+                    "header_size": "h3",
+                    "title_color": "#202124",
+                    "typography_typography": "custom",
+                    "typography_font_size": {
+                      "unit": "px",
+                      "size": 20,
+                      "sizes": []
+                    },
+                    "typography_font_size_mobile": {
+                      "unit": "px",
+                      "size": 19,
+                      "sizes": []
+                    }
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "0000034",
+                  "elType": "widget",
+                  "widgetType": "text-editor",
+                  "settings": {
+                    "editor": "<p>پیش‌نویس فنی: ویجت نقاط تعاملی ووکامرس باید جایگزین این بخش شود؛ هنوز آماده انتشار نیست.</p>",
+                    "text_color": "#202124"
+                  },
+                  "elements": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "0000066",
+      "elType": "container",
+      "isInner": false,
+      "settings": {
+        "content_width": "boxed",
+        "boxed_width": {
+          "unit": "px",
+          "size": 1320,
+          "sizes": []
+        },
+        "flex_direction": "column",
+        "padding": {
+          "unit": "px",
+          "top": "18",
+          "right": "18",
+          "bottom": "18",
+          "left": "18",
+          "isLinked": true
+        },
+        "_css_classes": "romero-dynamic-product-section"
+      },
+      "elements": [
+        {
+          "id": "0000062",
+          "elType": "widget",
+          "widgetType": "heading",
+          "settings": {
+            "title": "ROMERO · SALE EDIT",
+            "header_size": "div",
+            "title_color": "#8b1026",
+            "typography_typography": "custom",
+            "typography_font_size": {
+              "unit": "px",
+              "size": 12,
+              "sizes": []
+            },
+            "typography_font_size_mobile": {
+              "unit": "px",
+              "size": 12,
+              "sizes": []
+            }
+          },
+          "elements": []
+        },
+        {
+          "id": "0000063",
+          "elType": "widget",
+          "widgetType": "heading",
+          "settings": {
+            "title": "تخفیف‌دارها",
+            "header_size": "h2",
+            "title_color": "#202124",
+            "typography_typography": "custom",
+            "typography_font_size": {
+              "unit": "px",
+              "size": 24,
+              "sizes": []
+            },
+            "typography_font_size_mobile": {
+              "unit": "px",
+              "size": 19,
+              "sizes": []
+            }
+          },
+          "elements": []
+        },
+        {
+          "id": "0000064",
+          "elType": "widget",
+          "widgetType": "shortcode",
+          "settings": {
+            "shortcode": "[products limit=\"8\" columns=\"4\" on_sale=\"true\" visibility=\"visible\"]"
+          },
+          "elements": []
+        },
+        {
+          "id": "0000065",
+          "elType": "widget",
+          "widgetType": "button",
+          "settings": {
+            "text": "مشاهده همه",
+            "link": {
+              "url": "/shop/?on_sale=1"
+            },
+            "background_color": "#8b1026",
+            "button_text_color": "#ffffff",
+            "size": "sm"
+          },
+          "elements": []
+        }
+      ]
+    },
+    {
+      "id": "000003a",
+      "elType": "container",
+      "isInner": false,
+      "settings": {
+        "content_width": "boxed",
+        "boxed_width": {
+          "unit": "px",
+          "size": 1320,
+          "sizes": []
+        },
+        "flex_direction": "column",
+        "padding": {
+          "unit": "px",
+          "top": "18",
+          "right": "18",
+          "bottom": "18",
+          "left": "18",
+          "isLinked": true
+        },
+        "_css_classes": "romero-orbit-draft",
+        "background_background": "classic",
+        "background_color": "#f6f3ed"
+      },
+      "elements": [
+        {
+          "id": "0000038",
+          "elType": "widget",
+          "widgetType": "heading",
+          "settings": {
+            "title": "ROMERO STYLE RACK",
+            "header_size": "h2",
+            "title_color": "#202124",
+            "typography_typography": "custom",
+            "typography_font_size": {
+              "unit": "px",
+              "size": 24,
+              "sizes": []
+            },
+            "typography_font_size_mobile": {
+              "unit": "px",
+              "size": 19,
+              "sizes": []
+            }
+          },
+          "elements": []
+        },
+        {
+          "id": "0000039",
+          "elType": "widget",
+          "widgetType": "text-editor",
+          "settings": {
+            "editor": "<p>پیش‌نویس فنی: ویجت سه‌بعدی قابل ویرایش Elementor هنوز باید از orbit-atelier نسخه اصلی بازسازی شود. این جای‌نگهدار نباید منتشر شود.</p>",
+            "text_color": "#202124"
+          },
+          "elements": []
+        }
+      ]
+    },
+    {
+      "id": "000004e",
+      "elType": "container",
+      "isInner": false,
+      "settings": {
+        "content_width": "boxed",
+        "boxed_width": {
+          "unit": "px",
+          "size": 1320,
+          "sizes": []
+        },
+        "flex_direction": "column",
+        "padding": {
+          "unit": "px",
+          "top": "18",
+          "right": "18",
+          "bottom": "18",
+          "left": "18",
+          "isLinked": true
+        },
+        "_css_classes": "romero-home-section"
+      },
+      "elements": [
+        {
+          "id": "000003b",
+          "elType": "widget",
+          "widgetType": "heading",
+          "settings": {
+            "title": "ROMERO · STYLE EDITS",
+            "header_size": "div",
+            "title_color": "#8b1026",
+            "typography_typography": "custom",
+            "typography_font_size": {
+              "unit": "px",
+              "size": 12,
+              "sizes": []
+            },
+            "typography_font_size_mobile": {
+              "unit": "px",
+              "size": 12,
+              "sizes": []
+            }
+          },
+          "elements": []
+        },
+        {
+          "id": "000003c",
+          "elType": "widget",
+          "widgetType": "heading",
+          "settings": {
+            "title": "از رومرو، برای استایل تو",
+            "header_size": "h2",
+            "title_color": "#202124",
+            "typography_typography": "custom",
+            "typography_font_size": {
+              "unit": "px",
+              "size": 24,
+              "sizes": []
+            },
+            "typography_font_size_mobile": {
+              "unit": "px",
+              "size": 19,
+              "sizes": []
+            }
+          },
+          "elements": []
+        },
+        {
+          "id": "000004c",
+          "elType": "container",
+          "isInner": false,
+          "settings": {
+            "content_width": "full",
+            "flex_direction": "row",
+            "flex_wrap": "wrap",
+            "flex_direction_mobile": "column"
+          },
+          "elements": [
+            {
+              "id": "0000041",
+              "elType": "container",
+              "isInner": false,
+              "settings": {
+                "flex_direction": "column",
+                "width": {
+                  "unit": "%",
+                  "size": 32,
+                  "sizes": []
+                },
+                "width_mobile": {
+                  "unit": "%",
+                  "size": 100,
+                  "sizes": []
+                }
+              },
+              "elements": [
+                {
+                  "id": "000003d",
+                  "elType": "widget",
+                  "widgetType": "image",
+                  "settings": {
+                    "image": {
+                      "id": "",
+                      "url": ""
+                    },
+                    "image_size": "full",
+                    "_css_classes": "romero-media-style-streetwear",
+                    "link_to": "custom",
+                    "link": {
+                      "url": "/p-c/streetwear/"
+                    }
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "000003e",
+                  "elType": "widget",
+                  "widgetType": "heading",
+                  "settings": {
+                    "title": "استایل خیابانی",
+                    "header_size": "h3",
+                    "title_color": "#202124",
+                    "typography_typography": "custom",
+                    "typography_font_size": {
+                      "unit": "px",
+                      "size": 19,
+                      "sizes": []
+                    },
+                    "typography_font_size_mobile": {
+                      "unit": "px",
+                      "size": 19,
+                      "sizes": []
+                    }
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "000003f",
+                  "elType": "widget",
+                  "widgetType": "text-editor",
+                  "settings": {
+                    "editor": "<p>ترکیب‌های راحت و جسورانه</p>",
+                    "text_color": "#202124"
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "0000040",
+                  "elType": "widget",
+                  "widgetType": "button",
+                  "settings": {
+                    "text": "دیدن کالکشن",
+                    "link": {
+                      "url": "/p-c/streetwear/"
+                    },
+                    "background_color": "#8b1026",
+                    "button_text_color": "#ffffff",
+                    "size": "sm"
+                  },
+                  "elements": []
+                }
+              ]
+            },
+            {
+              "id": "0000046",
+              "elType": "container",
+              "isInner": false,
+              "settings": {
+                "flex_direction": "column",
+                "width": {
+                  "unit": "%",
+                  "size": 32,
+                  "sizes": []
+                },
+                "width_mobile": {
+                  "unit": "%",
+                  "size": 100,
+                  "sizes": []
+                }
+              },
+              "elements": [
+                {
+                  "id": "0000042",
+                  "elType": "widget",
+                  "widgetType": "image",
+                  "settings": {
+                    "image": {
+                      "id": "",
+                      "url": ""
+                    },
+                    "image_size": "full",
+                    "_css_classes": "romero-media-style-casual",
+                    "link_to": "custom",
+                    "link": {
+                      "url": "/p-c/casual/"
+                    }
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "0000043",
+                  "elType": "widget",
+                  "widgetType": "heading",
+                  "settings": {
+                    "title": "کژوال روزمره",
+                    "header_size": "h3",
+                    "title_color": "#202124",
+                    "typography_typography": "custom",
+                    "typography_font_size": {
+                      "unit": "px",
+                      "size": 19,
+                      "sizes": []
+                    },
+                    "typography_font_size_mobile": {
+                      "unit": "px",
+                      "size": 19,
+                      "sizes": []
+                    }
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "0000044",
+                  "elType": "widget",
+                  "widgetType": "text-editor",
+                  "settings": {
+                    "editor": "<p>انتخابی راحت برای هر روز</p>",
+                    "text_color": "#202124"
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "0000045",
+                  "elType": "widget",
+                  "widgetType": "button",
+                  "settings": {
+                    "text": "دیدن کالکشن",
+                    "link": {
+                      "url": "/p-c/casual/"
+                    },
+                    "background_color": "#8b1026",
+                    "button_text_color": "#ffffff",
+                    "size": "sm"
+                  },
+                  "elements": []
+                }
+              ]
+            },
+            {
+              "id": "000004b",
+              "elType": "container",
+              "isInner": false,
+              "settings": {
+                "flex_direction": "column",
+                "width": {
+                  "unit": "%",
+                  "size": 32,
+                  "sizes": []
+                },
+                "width_mobile": {
+                  "unit": "%",
+                  "size": 100,
+                  "sizes": []
+                }
+              },
+              "elements": [
+                {
+                  "id": "0000047",
+                  "elType": "widget",
+                  "widgetType": "image",
+                  "settings": {
+                    "image": {
+                      "id": "",
+                      "url": ""
+                    },
+                    "image_size": "full",
+                    "_css_classes": "romero-media-style-accessories",
+                    "link_to": "custom",
+                    "link": {
+                      "url": "/p-c/accessories/"
+                    }
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "0000048",
+                  "elType": "widget",
+                  "widgetType": "heading",
+                  "settings": {
+                    "title": "اکسسوری‌های استایل تو",
+                    "header_size": "h3",
+                    "title_color": "#202124",
+                    "typography_typography": "custom",
+                    "typography_font_size": {
+                      "unit": "px",
+                      "size": 19,
+                      "sizes": []
+                    },
+                    "typography_font_size_mobile": {
+                      "unit": "px",
+                      "size": 19,
+                      "sizes": []
+                    }
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "0000049",
+                  "elType": "widget",
+                  "widgetType": "text-editor",
+                  "settings": {
+                    "editor": "<p>عینک، دستبند و گردنبند</p>",
+                    "text_color": "#202124"
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "000004a",
+                  "elType": "widget",
+                  "widgetType": "button",
+                  "settings": {
+                    "text": "دیدن کالکشن",
+                    "link": {
+                      "url": "/p-c/accessories/"
+                    },
+                    "background_color": "#8b1026",
+                    "button_text_color": "#ffffff",
+                    "size": "sm"
+                  },
+                  "elements": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "000004d",
+          "elType": "widget",
+          "widgetType": "button",
+          "settings": {
+            "text": "مشاهده همه",
+            "link": {
+              "url": "/p-c/women/"
+            },
+            "background_color": "#8b1026",
+            "button_text_color": "#ffffff",
+            "size": "sm"
+          },
+          "elements": []
+        }
+      ]
+    },
+    {
+      "id": "000005b",
+      "elType": "container",
+      "isInner": false,
+      "settings": {
+        "content_width": "boxed",
+        "boxed_width": {
+          "unit": "px",
+          "size": 1320,
+          "sizes": []
+        },
+        "flex_direction": "row",
+        "padding": {
+          "unit": "px",
+          "top": "18",
+          "right": "18",
+          "bottom": "18",
+          "left": "18",
+          "isLinked": true
+        },
+        "_css_classes": "romero-home-section",
+        "flex_wrap": "wrap"
+      },
+      "elements": [
+        {
+          "id": "0000051",
+          "elType": "container",
+          "isInner": false,
+          "settings": {
+            "width": {
+              "unit": "%",
+              "size": 24,
+              "sizes": []
+            },
+            "width_mobile": {
+              "unit": "%",
+              "size": 48,
+              "sizes": []
+            },
+            "background_background": "classic",
+            "background_color": "#f6f2ed",
+            "padding": {
+              "unit": "px",
+              "top": "12",
+              "right": "12",
+              "bottom": "12",
+              "left": "12",
+              "isLinked": true
+            }
+          },
+          "elements": [
+            {
+              "id": "000004f",
+              "elType": "widget",
+              "widgetType": "heading",
+              "settings": {
+                "title": "ROMERO",
+                "header_size": "h3",
+                "title_color": "#202124",
+                "typography_typography": "custom",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 18,
+                  "sizes": []
+                },
+                "typography_font_size_mobile": {
+                  "unit": "px",
+                  "size": 18,
+                  "sizes": []
+                }
+              },
+              "elements": []
+            },
+            {
+              "id": "0000050",
+              "elType": "widget",
+              "widgetType": "text-editor",
+              "settings": {
+                "editor": "<p>استایل خیابانی زنانه</p>",
+                "text_color": "#202124"
+              },
+              "elements": []
+            }
+          ]
+        },
+        {
+          "id": "0000054",
+          "elType": "container",
+          "isInner": false,
+          "settings": {
+            "width": {
+              "unit": "%",
+              "size": 24,
+              "sizes": []
+            },
+            "width_mobile": {
+              "unit": "%",
+              "size": 48,
+              "sizes": []
+            },
+            "background_background": "classic",
+            "background_color": "#f6f2ed",
+            "padding": {
+              "unit": "px",
+              "top": "12",
+              "right": "12",
+              "bottom": "12",
+              "left": "12",
+              "isLinked": true
+            }
+          },
+          "elements": [
+            {
+              "id": "0000052",
+              "elType": "widget",
+              "widgetType": "heading",
+              "settings": {
+                "title": "CASUAL",
+                "header_size": "h3",
+                "title_color": "#202124",
+                "typography_typography": "custom",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 18,
+                  "sizes": []
+                },
+                "typography_font_size_mobile": {
+                  "unit": "px",
+                  "size": 18,
+                  "sizes": []
+                }
+              },
+              "elements": []
+            },
+            {
+              "id": "0000053",
+              "elType": "widget",
+              "widgetType": "text-editor",
+              "settings": {
+                "editor": "<p>کژوال روزمره</p>",
+                "text_color": "#202124"
+              },
+              "elements": []
+            }
+          ]
+        },
+        {
+          "id": "0000057",
+          "elType": "container",
+          "isInner": false,
+          "settings": {
+            "width": {
+              "unit": "%",
+              "size": 24,
+              "sizes": []
+            },
+            "width_mobile": {
+              "unit": "%",
+              "size": 48,
+              "sizes": []
+            },
+            "background_background": "classic",
+            "background_color": "#f6f2ed",
+            "padding": {
+              "unit": "px",
+              "top": "12",
+              "right": "12",
+              "bottom": "12",
+              "left": "12",
+              "isLinked": true
+            }
+          },
+          "elements": [
+            {
+              "id": "0000055",
+              "elType": "widget",
+              "widgetType": "heading",
+              "settings": {
+                "title": "SPORT",
+                "header_size": "h3",
+                "title_color": "#202124",
+                "typography_typography": "custom",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 18,
+                  "sizes": []
+                },
+                "typography_font_size_mobile": {
+                  "unit": "px",
+                  "size": 18,
+                  "sizes": []
+                }
+              },
+              "elements": []
+            },
+            {
+              "id": "0000056",
+              "elType": "widget",
+              "widgetType": "text-editor",
+              "settings": {
+                "editor": "<p>آزاد و پرتحرک</p>",
+                "text_color": "#202124"
+              },
+              "elements": []
+            }
+          ]
+        },
+        {
+          "id": "000005a",
+          "elType": "container",
+          "isInner": false,
+          "settings": {
+            "width": {
+              "unit": "%",
+              "size": 24,
+              "sizes": []
+            },
+            "width_mobile": {
+              "unit": "%",
+              "size": 48,
+              "sizes": []
+            },
+            "background_background": "classic",
+            "background_color": "#f6f2ed",
+            "padding": {
+              "unit": "px",
+              "top": "12",
+              "right": "12",
+              "bottom": "12",
+              "left": "12",
+              "isLinked": true
+            }
+          },
+          "elements": [
+            {
+              "id": "0000058",
+              "elType": "widget",
+              "widgetType": "heading",
+              "settings": {
+                "title": "ACCESSORIES",
+                "header_size": "h3",
+                "title_color": "#202124",
+                "typography_typography": "custom",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 18,
+                  "sizes": []
+                },
+                "typography_font_size_mobile": {
+                  "unit": "px",
+                  "size": 18,
+                  "sizes": []
+                }
+              },
+              "elements": []
+            },
+            {
+              "id": "0000059",
+              "elType": "widget",
+              "widgetType": "text-editor",
+              "settings": {
+                "editor": "<p>جزئیات استایل تو</p>",
+                "text_color": "#202124"
+              },
+              "elements": []
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
