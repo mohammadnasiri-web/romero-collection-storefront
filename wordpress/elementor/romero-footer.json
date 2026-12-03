@@ -1,0 +1,429 @@
+{
+  "version": "0.4",
+  "title": "فوتر رومرو — نسخه آماده نصب",
+  "type": "container",
+  "page_settings": {},
+  "content": [
+    {
+      "id": "0000001",
+      "elType": "container",
+      "isInner": false,
+      "settings": {
+        "content_width": "boxed",
+        "boxed_width": {
+          "unit": "px",
+          "size": 1320
+        },
+        "background_background": "classic",
+        "background_color": "#202124",
+        "flex_direction": "column",
+        "padding": {
+          "unit": "px",
+          "top": "40",
+          "right": "24",
+          "bottom": "24",
+          "left": "24",
+          "isLinked": false
+        }
+      },
+      "elements": [
+        {
+          "id": "0000002",
+          "elType": "widget",
+          "widgetType": "heading",
+          "settings": {
+            "title": "ROMERO COLLECTION",
+            "header_size": "h3",
+            "title_color": "#FFFFFF",
+            "typography_typography": "custom",
+            "typography_font_size": {
+              "unit": "px",
+              "size": 18,
+              "sizes": []
+            }
+          },
+          "elements": []
+        },
+        {
+          "id": "0000003",
+          "elType": "widget",
+          "widgetType": "text-editor",
+          "settings": {
+            "editor": "<p>استایل خودت را زندگی کن.</p>",
+            "text_color": "#DDDDDD"
+          },
+          "elements": []
+        },
+        {
+          "id": "0000004",
+          "elType": "container",
+          "isInner": true,
+          "settings": {
+            "flex_direction": "row",
+            "flex_direction_mobile": "column",
+            "flex_wrap": "wrap"
+          },
+          "elements": [
+            {
+              "id": "0000005",
+              "elType": "container",
+              "isInner": true,
+              "settings": {
+                "flex_direction": "column",
+                "width": {
+                  "unit": "%",
+                  "size": 33.33
+                },
+                "width_mobile": {
+                  "unit": "%",
+                  "size": 100
+                }
+              },
+              "elements": [
+                {
+                  "id": "0000006",
+                  "elType": "widget",
+                  "widgetType": "heading",
+                  "settings": {
+                    "title": "خرید از رومرو",
+                    "header_size": "h3",
+                    "title_color": "#FFFFFF",
+                    "typography_typography": "custom",
+                    "typography_font_size": {
+                      "unit": "px",
+                      "size": 18,
+                      "sizes": []
+                    }
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "0000007",
+                  "elType": "widget",
+                  "widgetType": "button",
+                  "settings": {
+                    "text": "پوشاک زنانه",
+                    "link": {
+                      "url": "/p-c/women/"
+                    },
+                    "button_text_color": "#DDDDDD",
+                    "background_color": "#202124",
+                    "align": "right",
+                    "typography_typography": "custom",
+                    "typography_font_size": {
+                      "unit": "px",
+                      "size": 14,
+                      "sizes": []
+                    }
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "0000008",
+                  "elType": "widget",
+                  "widgetType": "button",
+                  "settings": {
+                    "text": "تازه‌های رومرو",
+                    "link": {
+                      "url": "/shop/?orderby=date"
+                    },
+                    "button_text_color": "#DDDDDD",
+                    "background_color": "#202124",
+                    "align": "right",
+                    "typography_typography": "custom",
+                    "typography_font_size": {
+                      "unit": "px",
+                      "size": 14,
+                      "sizes": []
+                    }
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "0000009",
+                  "elType": "widget",
+                  "widgetType": "button",
+                  "settings": {
+                    "text": "کالکشن زمستانی",
+                    "link": {
+                      "url": "/p-c/winter-sets/"
+                    },
+                    "button_text_color": "#DDDDDD",
+                    "background_color": "#202124",
+                    "align": "right",
+                    "typography_typography": "custom",
+                    "typography_font_size": {
+                      "unit": "px",
+                      "size": 14,
+                      "sizes": []
+                    }
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "000000a",
+                  "elType": "widget",
+                  "widgetType": "button",
+                  "settings": {
+                    "text": "اکسسوری زنانه",
+                    "link": {
+                      "url": "/p-c/accessories/"
+                    },
+                    "button_text_color": "#DDDDDD",
+                    "background_color": "#202124",
+                    "align": "right",
+                    "typography_typography": "custom",
+                    "typography_font_size": {
+                      "unit": "px",
+                      "size": 14,
+                      "sizes": []
+                    }
+                  },
+                  "elements": []
+                }
+              ]
+            },
+            {
+              "id": "000000b",
+              "elType": "container",
+              "isInner": true,
+              "settings": {
+                "flex_direction": "column",
+                "width": {
+                  "unit": "%",
+                  "size": 33.33
+                },
+                "width_mobile": {
+                  "unit": "%",
+                  "size": 100
+                }
+              },
+              "elements": [
+                {
+                  "id": "000000c",
+                  "elType": "widget",
+                  "widgetType": "heading",
+                  "settings": {
+                    "title": "راهنمای خرید",
+                    "header_size": "h3",
+                    "title_color": "#FFFFFF",
+                    "typography_typography": "custom",
+                    "typography_font_size": {
+                      "unit": "px",
+                      "size": 18,
+                      "sizes": []
+                    }
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "000000d",
+                  "elType": "widget",
+                  "widgetType": "button",
+                  "settings": {
+                    "text": "سبد خرید",
+                    "link": {
+                      "url": "/cart/"
+                    },
+                    "button_text_color": "#DDDDDD",
+                    "background_color": "#202124",
+                    "align": "right",
+                    "typography_typography": "custom",
+                    "typography_font_size": {
+                      "unit": "px",
+                      "size": 14,
+                      "sizes": []
+                    }
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "000000e",
+                  "elType": "widget",
+                  "widgetType": "button",
+                  "settings": {
+                    "text": "پرسش‌های متداول",
+                    "link": {
+                      "url": "/faq/"
+                    },
+                    "button_text_color": "#DDDDDD",
+                    "background_color": "#202124",
+                    "align": "right",
+                    "typography_typography": "custom",
+                    "typography_font_size": {
+                      "unit": "px",
+                      "size": 14,
+                      "sizes": []
+                    }
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "000000f",
+                  "elType": "widget",
+                  "widgetType": "button",
+                  "settings": {
+                    "text": "ارسال کالا",
+                    "link": {
+                      "url": "/shipping/"
+                    },
+                    "button_text_color": "#DDDDDD",
+                    "background_color": "#202124",
+                    "align": "right",
+                    "typography_typography": "custom",
+                    "typography_font_size": {
+                      "unit": "px",
+                      "size": 14,
+                      "sizes": []
+                    }
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "0000010",
+                  "elType": "widget",
+                  "widgetType": "button",
+                  "settings": {
+                    "text": "تعویض و مرجوعی",
+                    "link": {
+                      "url": "/returns/"
+                    },
+                    "button_text_color": "#DDDDDD",
+                    "background_color": "#202124",
+                    "align": "right",
+                    "typography_typography": "custom",
+                    "typography_font_size": {
+                      "unit": "px",
+                      "size": 14,
+                      "sizes": []
+                    }
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "0000011",
+                  "elType": "widget",
+                  "widgetType": "button",
+                  "settings": {
+                    "text": "درباره رومرو",
+                    "link": {
+                      "url": "/about-us/"
+                    },
+                    "button_text_color": "#DDDDDD",
+                    "background_color": "#202124",
+                    "align": "right",
+                    "typography_typography": "custom",
+                    "typography_font_size": {
+                      "unit": "px",
+                      "size": 14,
+                      "sizes": []
+                    }
+                  },
+                  "elements": []
+                }
+              ]
+            },
+            {
+              "id": "0000012",
+              "elType": "container",
+              "isInner": true,
+              "settings": {
+                "flex_direction": "column",
+                "width": {
+                  "unit": "%",
+                  "size": 33.33
+                },
+                "width_mobile": {
+                  "unit": "%",
+                  "size": 100
+                }
+              },
+              "elements": [
+                {
+                  "id": "0000013",
+                  "elType": "widget",
+                  "widgetType": "heading",
+                  "settings": {
+                    "title": "ارتباط با رومرو",
+                    "header_size": "h3",
+                    "title_color": "#FFFFFF",
+                    "typography_typography": "custom",
+                    "typography_font_size": {
+                      "unit": "px",
+                      "size": 18,
+                      "sizes": []
+                    }
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "0000014",
+                  "elType": "widget",
+                  "widgetType": "button",
+                  "settings": {
+                    "text": "09381113867",
+                    "link": {
+                      "url": "tel:+989381113867"
+                    },
+                    "button_text_color": "#DDDDDD",
+                    "background_color": "#202124",
+                    "align": "right",
+                    "typography_typography": "custom",
+                    "typography_font_size": {
+                      "unit": "px",
+                      "size": 14,
+                      "sizes": []
+                    }
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "0000015",
+                  "elType": "widget",
+                  "widgetType": "button",
+                  "settings": {
+                    "text": "اینستاگرام رومرو",
+                    "link": {
+                      "url": "https://instagram.com/romero__collection"
+                    },
+                    "button_text_color": "#DDDDDD",
+                    "background_color": "#202124",
+                    "align": "right",
+                    "typography_typography": "custom",
+                    "typography_font_size": {
+                      "unit": "px",
+                      "size": 14,
+                      "sizes": []
+                    }
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "0000016",
+                  "elType": "widget",
+                  "widgetType": "button",
+                  "settings": {
+                    "text": "تماس با ما",
+                    "link": {
+                      "url": "/contact-us/"
+                    },
+                    "button_text_color": "#DDDDDD",
+                    "background_color": "#202124",
+                    "align": "right",
+                    "typography_typography": "custom",
+                    "typography_font_size": {
+                      "unit": "px",
+                      "size": 14,
+                      "sizes": []
+                    }
+                  },
+                  "elements": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
