@@ -1,0 +1,116 @@
+{
+  "version": "0.4",
+  "title": "romero-footer",
+  "type": "page",
+  "page_settings": {
+    "template": "elementor_canvas"
+  },
+  "content": [
+    {
+      "id": "0000039",
+      "elType": "container",
+      "isInner": false,
+      "settings": {
+        "_title": "فوتر رومرو",
+        "content_width": "boxed",
+        "boxed_width": {
+          "unit": "px",
+          "size": 1320
+        },
+        "flex_direction": "column"
+      },
+      "elements": [
+        {
+          "id": "0000032",
+          "elType": "widget",
+          "widgetType": "heading",
+          "settings": {
+            "title": "ROMERO COLLECTION",
+            "header_size": "h2",
+            "title_color": "#202124"
+          },
+          "elements": []
+        },
+        {
+          "id": "0000033",
+          "elType": "widget",
+          "widgetType": "text-editor",
+          "settings": {
+            "editor": "<p>استایل خودت را زندگی کن.</p>"
+          },
+          "elements": []
+        },
+        {
+          "id": "0000034",
+          "elType": "widget",
+          "widgetType": "button",
+          "settings": {
+            "text": "تماس با رومرو",
+            "link": {
+              "url": "tel:+989381113867"
+            },
+            "background_color": "#8B1026",
+            "button_text_color": "#FFFFFF"
+          },
+          "elements": []
+        },
+        {
+          "id": "0000035",
+          "elType": "widget",
+          "widgetType": "button",
+          "settings": {
+            "text": "اینستاگرام رومرو",
+            "link": {
+              "url": "https://instagram.com/romero__collection"
+            },
+            "background_color": "#8B1026",
+            "button_text_color": "#FFFFFF"
+          },
+          "elements": []
+        },
+        {
+          "id": "0000036",
+          "elType": "widget",
+          "widgetType": "button",
+          "settings": {
+            "text": "فروشگاه",
+            "link": {
+              "url": "/shop/"
+            },
+            "background_color": "#8B1026",
+            "button_text_color": "#FFFFFF"
+          },
+          "elements": []
+        },
+        {
+          "id": "0000037",
+          "elType": "widget",
+          "widgetType": "button",
+          "settings": {
+            "text": "درباره رومرو",
+            "link": {
+              "url": "/about-us/"
+            },
+            "background_color": "#8B1026",
+            "button_text_color": "#FFFFFF"
+          },
+          "elements": []
+        },
+        {
+          "id": "0000038",
+          "elType": "widget",
+          "widgetType": "button",
+          "settings": {
+            "text": "ارتباط با ما",
+            "link": {
+              "url": "/contact-us/"
+            },
+            "background_color": "#8B1026",
+            "button_text_color": "#FFFFFF"
+          },
+          "elements": []
+        }
+      ]
+    }
+  ]
+}
