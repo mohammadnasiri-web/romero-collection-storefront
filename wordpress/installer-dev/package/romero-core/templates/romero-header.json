@@ -1,0 +1,127 @@
+{
+  "version": "0.4",
+  "title": "romero-header",
+  "type": "page",
+  "page_settings": {
+    "template": "elementor_canvas"
+  },
+  "content": [
+    {
+      "id": "0000008",
+      "elType": "container",
+      "isInner": false,
+      "settings": {
+        "_title": "هدر رومرو",
+        "content_width": "boxed",
+        "boxed_width": {
+          "unit": "px",
+          "size": 1320
+        },
+        "flex_direction": "column",
+        "background_background": "classic",
+        "background_color": "#202124"
+      },
+      "elements": [
+        {
+          "id": "0000001",
+          "elType": "widget",
+          "widgetType": "heading",
+          "settings": {
+            "title": "ROMERO COLLECTION",
+            "header_size": "h2",
+            "title_color": "#FFFFFF"
+          },
+          "elements": []
+        },
+        {
+          "id": "0000007",
+          "elType": "container",
+          "isInner": false,
+          "settings": {
+            "_title": "منوی اصلی",
+            "content_width": "boxed",
+            "boxed_width": {
+              "unit": "px",
+              "size": 1320
+            },
+            "flex_direction": "column",
+            "flex_direction_mobile": "column",
+            "flex_wrap": "wrap"
+          },
+          "elements": [
+            {
+              "id": "0000002",
+              "elType": "widget",
+              "widgetType": "button",
+              "settings": {
+                "text": "لباس زنانه",
+                "link": {
+                  "url": "/p-c/women-clothing/"
+                },
+                "background_color": "#8B1026",
+                "button_text_color": "#FFFFFF"
+              },
+              "elements": []
+            },
+            {
+              "id": "0000003",
+              "elType": "widget",
+              "widgetType": "button",
+              "settings": {
+                "text": "ست زمستانی",
+                "link": {
+                  "url": "/p-c/women-winter-sets/"
+                },
+                "background_color": "#8B1026",
+                "button_text_color": "#FFFFFF"
+              },
+              "elements": []
+            },
+            {
+              "id": "0000004",
+              "elType": "widget",
+              "widgetType": "button",
+              "settings": {
+                "text": "اوتلت",
+                "link": {
+                  "url": "/outlet/"
+                },
+                "background_color": "#8B1026",
+                "button_text_color": "#FFFFFF"
+              },
+              "elements": []
+            },
+            {
+              "id": "0000005",
+              "elType": "widget",
+              "widgetType": "button",
+              "settings": {
+                "text": "حساب کاربری",
+                "link": {
+                  "url": "/my-account/"
+                },
+                "background_color": "#8B1026",
+                "button_text_color": "#FFFFFF"
+              },
+              "elements": []
+            },
+            {
+              "id": "0000006",
+              "elType": "widget",
+              "widgetType": "button",
+              "settings": {
+                "text": "سبد خرید",
+                "link": {
+                  "url": "/cart/"
+                },
+                "background_color": "#8B1026",
+                "button_text_color": "#FFFFFF"
+              },
+              "elements": []
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
