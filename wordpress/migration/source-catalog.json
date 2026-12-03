@@ -1,0 +1,2064 @@
+{
+  "sourceCommit": "a6f8cae98bb6cedff79169853a6f091df4f5e1a9",
+  "categories": [
+    {
+      "slug": "accessories",
+      "name": "اکسسوری زنانه",
+      "description": "عینک، دستبند و گردنبند برای کامل‌کردن استایل",
+      "legacyPath": "categories/accessories.html",
+      "usage": "product-category"
+    },
+    {
+      "slug": "bags",
+      "name": "انواع کیف زنانه",
+      "description": "",
+      "legacyPath": "categories/bags.html",
+      "usage": "product-category"
+    },
+    {
+      "slug": "blazers",
+      "name": "کت، جلیقه و ست رسمی زنانه",
+      "description": "",
+      "legacyPath": "categories/blazers.html",
+      "usage": "product-category"
+    },
+    {
+      "slug": "blouses",
+      "name": "شومیز و بلوز",
+      "description": "",
+      "legacyPath": "categories/blouses.html",
+      "usage": "product-category"
+    },
+    {
+      "slug": "bracelets",
+      "name": "دستبند",
+      "description": "",
+      "legacyPath": "categories/bracelets.html",
+      "usage": "product-category"
+    },
+    {
+      "slug": "casual",
+      "name": "کژوال روزمره",
+      "description": "انتخاب‌های راحت برای هر روز",
+      "legacyPath": "categories/casual.html",
+      "usage": "product-category"
+    },
+    {
+      "slug": "coats",
+      "name": "پالتو، بارانی و کاپشن",
+      "description": "",
+      "legacyPath": "categories/coats.html",
+      "usage": "product-category"
+    },
+    {
+      "slug": "dresses",
+      "name": "پیراهن و لباس مجلسی",
+      "description": "",
+      "legacyPath": "categories/dresses.html",
+      "usage": "product-category"
+    },
+    {
+      "slug": "featured",
+      "name": "منتخب‌های رومرو",
+      "description": "کالکشن‌های منتخب زنانه",
+      "legacyPath": "categories/featured.html",
+      "usage": "collection"
+    },
+    {
+      "slug": "hoodies",
+      "name": "هودی و سویشرت",
+      "description": "",
+      "legacyPath": "categories/hoodies.html",
+      "usage": "product-category"
+    },
+    {
+      "slug": "jeans",
+      "name": "شلوار جین زنانه",
+      "description": "",
+      "legacyPath": "categories/jeans.html",
+      "usage": "product-category"
+    },
+    {
+      "slug": "jumpsuits",
+      "name": "سرهمی",
+      "description": "",
+      "legacyPath": "categories/jumpsuits.html",
+      "usage": "product-category"
+    },
+    {
+      "slug": "knitwear",
+      "name": "بافت و پلیور",
+      "description": "",
+      "legacyPath": "categories/knitwear.html",
+      "usage": "product-category"
+    },
+    {
+      "slug": "leggings",
+      "name": "لگ ورزشی",
+      "description": "",
+      "legacyPath": "categories/leggings.html",
+      "usage": "product-category"
+    },
+    {
+      "slug": "loungewear",
+      "name": "لباس راحتی",
+      "description": "",
+      "legacyPath": "categories/loungewear.html",
+      "usage": "product-category"
+    },
+    {
+      "slug": "necklaces",
+      "name": "گردنبند",
+      "description": "",
+      "legacyPath": "categories/necklaces.html",
+      "usage": "product-category"
+    },
+    {
+      "slug": "new",
+      "name": "تازه‌های رومرو",
+      "description": "انتخاب‌های تازه برای استایل زنانه",
+      "legacyPath": "categories/new.html",
+      "usage": "collection"
+    },
+    {
+      "slug": "outerwear",
+      "name": "مانتو و رویه",
+      "description": "",
+      "legacyPath": "categories/outerwear.html",
+      "usage": "product-category"
+    },
+    {
+      "slug": "outlet",
+      "name": "اوتلت رومرو",
+      "description": "کالکشن‌های منتخب زنانه",
+      "legacyPath": "categories/outlet.html",
+      "usage": "collection"
+    },
+    {
+      "slug": "pants",
+      "name": "شلوار زنانه",
+      "description": "",
+      "legacyPath": "categories/pants.html",
+      "usage": "product-category"
+    },
+    {
+      "slug": "poloshirts",
+      "name": "پولوشرت",
+      "description": "",
+      "legacyPath": "categories/poloshirts.html",
+      "usage": "product-category"
+    },
+    {
+      "slug": "shoes",
+      "name": "کفش زنانه",
+      "description": "کالکشن کفش رومرو به‌زودی",
+      "legacyPath": "categories/shoes.html",
+      "usage": "product-category"
+    },
+    {
+      "slug": "skirts",
+      "name": "دامن",
+      "description": "",
+      "legacyPath": "categories/skirts.html",
+      "usage": "product-category"
+    },
+    {
+      "slug": "sport-sets",
+      "name": "ست ورزشی",
+      "description": "",
+      "legacyPath": "categories/sport-sets.html",
+      "usage": "product-category"
+    },
+    {
+      "slug": "sport",
+      "name": "استایل اسپرت",
+      "description": "استایل آزاد و پرتحرک",
+      "legacyPath": "categories/sport.html",
+      "usage": "product-category"
+    },
+    {
+      "slug": "streetwear",
+      "name": "استایل خیابانی",
+      "description": "ترکیب‌های راحت و متفاوت برای شهر",
+      "legacyPath": "categories/streetwear.html",
+      "usage": "product-category"
+    },
+    {
+      "slug": "sunglasses",
+      "name": "عینک آفتابی",
+      "description": "",
+      "legacyPath": "categories/sunglasses.html",
+      "usage": "product-category"
+    },
+    {
+      "slug": "tops",
+      "name": "تاپ و نیم‌تنه",
+      "description": "",
+      "legacyPath": "categories/tops.html",
+      "usage": "product-category"
+    },
+    {
+      "slug": "tshirts",
+      "name": "تی‌شرت",
+      "description": "",
+      "legacyPath": "categories/tshirts.html",
+      "usage": "product-category"
+    },
+    {
+      "slug": "winter-sets",
+      "name": "ست زمستانی",
+      "description": "کالکشن‌های منتخب زنانه",
+      "legacyPath": "categories/winter-sets.html",
+      "usage": "product-category"
+    },
+    {
+      "slug": "women",
+      "name": "لباس زنانه",
+      "description": "استایل‌های زنانه رومرو",
+      "legacyPath": "categories/women.html",
+      "usage": "product-category"
+    }
+  ],
+  "products": [
+    {
+      "slug": "coat",
+      "sku": "ROMERO-COAT",
+      "name": "کت طرح‌دار زغالی",
+      "categories": [
+        "coats"
+      ],
+      "classification": "preview-sample",
+      "imagePath": "romero_shoplook.jpg",
+      "color": "زغالی",
+      "previewSizes": [
+        "36",
+        "38",
+        "40",
+        "42"
+      ],
+      "previewPriceToman": 1890000
+    },
+    {
+      "slug": "sunglasses",
+      "sku": "ROMERO-SUNGLASSES",
+      "name": "عینک آفتابی زرد",
+      "categories": [
+        "sunglasses"
+      ],
+      "classification": "preview-sample",
+      "imagePath": "romero_shoplook.jpg",
+      "color": "زرد",
+      "previewSizes": [
+        "فری‌سایز"
+      ],
+      "previewPriceToman": 490000
+    },
+    {
+      "slug": "bag",
+      "sku": "ROMERO-BAG",
+      "name": "کیف طرح‌دار مشکی",
+      "categories": [
+        "bags"
+      ],
+      "classification": "preview-sample",
+      "imagePath": "romero_shoplook.jpg",
+      "color": "مشکی",
+      "previewSizes": [
+        "فری‌سایز"
+      ],
+      "previewPriceToman": 1290000
+    },
+    {
+      "slug": "bomber",
+      "sku": "ROMERO-BOMBER",
+      "name": "کت بامبر خیابانی",
+      "categories": [
+        "outerwear",
+        "streetwear"
+      ],
+      "classification": "preview-sample",
+      "imagePath": "products/samples/bomber.jpg",
+      "color": "مشکی",
+      "previewSizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "previewPriceToman": 1272000
+    },
+    {
+      "slug": "tshirt",
+      "sku": "ROMERO-TSHIRT",
+      "name": "تیشرت زنانه",
+      "categories": [
+        "tshirts"
+      ],
+      "classification": "preview-sample",
+      "imagePath": "products/samples/tshirt.jpg",
+      "color": "نمونه",
+      "previewSizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "previewPriceToman": 442500
+    },
+    {
+      "slug": "pants",
+      "sku": "ROMERO-PANTS",
+      "name": "شلوار کژوال",
+      "categories": [
+        "pants"
+      ],
+      "classification": "preview-sample",
+      "imagePath": "products/samples/pants.jpg",
+      "color": "نمونه",
+      "previewSizes": [
+        "36",
+        "38",
+        "40",
+        "42"
+      ],
+      "previewPriceToman": 841500
+    },
+    {
+      "slug": "glasses",
+      "sku": "ROMERO-GLASSES",
+      "name": "عینک آفتابی",
+      "categories": [
+        "sunglasses"
+      ],
+      "classification": "preview-sample",
+      "imagePath": "products/samples/glasses.jpg",
+      "color": "نمونه",
+      "previewSizes": [
+        "فری‌سایز"
+      ],
+      "previewPriceToman": 315000
+    },
+    {
+      "slug": "bracelet",
+      "sku": "ROMERO-BRACELET",
+      "name": "دستبند زنانه",
+      "categories": [
+        "bracelets"
+      ],
+      "classification": "preview-sample",
+      "imagePath": "products/samples/bracelet.jpg",
+      "color": "نمونه",
+      "previewSizes": [
+        "فری‌سایز"
+      ],
+      "previewPriceToman": 312000
+    },
+    {
+      "slug": "sample-bags-1",
+      "sku": "ROMERO-SAMPLE-BAGS-1",
+      "name": "کیف دستی مدل 1 (نمونه)",
+      "categories": [
+        "bags"
+      ],
+      "classification": "preview-sample",
+      "imagePath": "products/samples/sample-bags-1.jpg",
+      "color": "اعلام نشده",
+      "previewSizes": [
+        "فری‌سایز"
+      ],
+      "previewPriceToman": 890000
+    },
+    {
+      "slug": "sample-blazers-1",
+      "sku": "ROMERO-SAMPLE-BLAZERS-1",
+      "name": "کت زنانه مدل 1 (نمونه)",
+      "categories": [
+        "blazers"
+      ],
+      "classification": "preview-sample",
+      "imagePath": "products/samples/sample-blazers-1.jpg",
+      "color": "اعلام نشده",
+      "previewSizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "previewPriceToman": 1890000
+    },
+    {
+      "slug": "sample-blazers-2",
+      "sku": "ROMERO-SAMPLE-BLAZERS-2",
+      "name": "کت زنانه مدل 2 (نمونه)",
+      "categories": [
+        "blazers"
+      ],
+      "classification": "preview-sample",
+      "imagePath": "products/samples/sample-blazers-2.jpg",
+      "color": "اعلام نشده",
+      "previewSizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "previewPriceToman": 1990000
+    },
+    {
+      "slug": "sample-blouses-1",
+      "sku": "ROMERO-SAMPLE-BLOUSES-1",
+      "name": "بلوز زنانه مدل 1 (نمونه)",
+      "categories": [
+        "blouses"
+      ],
+      "classification": "preview-sample",
+      "imagePath": "products/samples/sample-blouses-1.jpg",
+      "color": "اعلام نشده",
+      "previewSizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "previewPriceToman": 690000
+    },
+    {
+      "slug": "sample-blouses-2",
+      "sku": "ROMERO-SAMPLE-BLOUSES-2",
+      "name": "بلوز زنانه مدل 2 (نمونه)",
+      "categories": [
+        "blouses"
+      ],
+      "classification": "preview-sample",
+      "imagePath": "products/samples/sample-blouses-2.jpg",
+      "color": "اعلام نشده",
+      "previewSizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "previewPriceToman": 790000
+    },
+    {
+      "slug": "sample-blouses-3",
+      "sku": "ROMERO-SAMPLE-BLOUSES-3",
+      "name": "بلوز زنانه مدل 3 (نمونه)",
+      "categories": [
+        "blouses"
+      ],
+      "classification": "preview-sample",
+      "imagePath": "products/samples/sample-blouses-3.jpg",
+      "color": "اعلام نشده",
+      "previewSizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "previewPriceToman": 890000
+    },
+    {
+      "slug": "sample-blouses-4",
+      "sku": "ROMERO-SAMPLE-BLOUSES-4",
+      "name": "بلوز زنانه مدل 4 (نمونه)",
+      "categories": [
+        "blouses"
+      ],
+      "classification": "preview-sample",
+      "imagePath": "products/samples/sample-blouses-4.jpg",
+      "color": "اعلام نشده",
+      "previewSizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "previewPriceToman": 990000
+    },
+    {
+      "slug": "sample-bracelets-1",
+      "sku": "ROMERO-SAMPLE-BRACELETS-1",
+      "name": "دستبند زنانه مدل 1 (نمونه)",
+      "categories": [
+        "bracelets"
+      ],
+      "classification": "preview-sample",
+      "imagePath": "products/samples/sample-bracelets-1.jpg",
+      "color": "اعلام نشده",
+      "previewSizes": [
+        "فری‌سایز"
+      ],
+      "previewPriceToman": 290000
+    },
+    {
+      "slug": "sample-bracelets-2",
+      "sku": "ROMERO-SAMPLE-BRACELETS-2",
+      "name": "دستبند زنانه مدل 2 (نمونه)",
+      "categories": [
+        "bracelets"
+      ],
+      "classification": "preview-sample",
+      "imagePath": "products/samples/sample-bracelets-2.jpg",
+      "color": "اعلام نشده",
+      "previewSizes": [
+        "فری‌سایز"
+      ],
+      "previewPriceToman": 390000
+    },
+    {
+      "slug": "sample-bracelets-3",
+      "sku": "ROMERO-SAMPLE-BRACELETS-3",
+      "name": "دستبند زنانه مدل 3 (نمونه)",
+      "categories": [
+        "bracelets"
+      ],
+      "classification": "preview-sample",
+      "imagePath": "products/samples/sample-bracelets-3.jpg",
+      "color": "اعلام نشده",
+      "previewSizes": [
+        "فری‌سایز"
+      ],
+      "previewPriceToman": 490000
+    },
+    {
+      "slug": "sample-bracelets-4",
+      "sku": "ROMERO-SAMPLE-BRACELETS-4",
+      "name": "دستبند زنانه مدل 4 (نمونه)",
+      "categories": [
+        "bracelets"
+      ],
+      "classification": "preview-sample",
+      "imagePath": "products/samples/sample-bracelets-4.jpg",
+      "color": "اعلام نشده",
+      "previewSizes": [
+        "فری‌سایز"
+      ],
+      "previewPriceToman": 590000
+    },
+    {
+      "slug": "sample-dresses-1",
+      "sku": "ROMERO-SAMPLE-DRESSES-1",
+      "name": "پیراهن زنانه مدل 1 (نمونه)",
+      "categories": [
+        "dresses"
+      ],
+      "classification": "preview-sample",
+      "imagePath": "products/samples/sample-dresses-1.jpg",
+      "color": "اعلام نشده",
+      "previewSizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "previewPriceToman": 1490000
+    },
+    {
+      "slug": "sample-dresses-2",
+      "sku": "ROMERO-SAMPLE-DRESSES-2",
+      "name": "پیراهن زنانه مدل 2 (نمونه)",
+      "categories": [
+        "dresses"
+      ],
+      "classification": "preview-sample",
+      "imagePath": "products/samples/sample-dresses-2.jpg",
+      "color": "اعلام نشده",
+      "previewSizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "previewPriceToman": 1590000
+    },
+    {
+      "slug": "sample-dresses-3",
+      "sku": "ROMERO-SAMPLE-DRESSES-3",
+      "name": "پیراهن زنانه مدل 3 (نمونه)",
+      "categories": [
+        "dresses"
+      ],
+      "classification": "preview-sample",
+      "imagePath": "products/samples/sample-dresses-3.jpg",
+      "color": "اعلام نشده",
+      "previewSizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "previewPriceToman": 1690000
+    },
+    {
+      "slug": "sample-dresses-4",
+      "sku": "ROMERO-SAMPLE-DRESSES-4",
+      "name": "پیراهن زنانه مدل 4 (نمونه)",
+      "categories": [
+        "dresses"
+      ],
+      "classification": "preview-sample",
+      "imagePath": "products/samples/sample-dresses-4.jpg",
+      "color": "اعلام نشده",
+      "previewSizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "previewPriceToman": 1790000
+    },
+    {
+      "slug": "sample-hoodies-1",
+      "sku": "ROMERO-SAMPLE-HOODIES-1",
+      "name": "هودی زنانه مدل 1 (نمونه)",
+      "categories": [
+        "hoodies"
+      ],
+      "classification": "preview-sample",
+      "imagePath": "products/samples/sample-hoodies-1.jpg",
+      "color": "اعلام نشده",
+      "previewSizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "previewPriceToman": 990000
+    },
+    {
+      "slug": "sample-hoodies-2",
+      "sku": "ROMERO-SAMPLE-HOODIES-2",
+      "name": "هودی زنانه مدل 2 (نمونه)",
+      "categories": [
+        "hoodies"
+      ],
+      "classification": "preview-sample",
+      "imagePath": "products/samples/sample-hoodies-2.jpg",
+      "color": "اعلام نشده",
+      "previewSizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "previewPriceToman": 1090000
+    },
+    {
+      "slug": "sample-hoodies-3",
+      "sku": "ROMERO-SAMPLE-HOODIES-3",
+      "name": "هودی زنانه مدل 3 (نمونه)",
+      "categories": [
+        "hoodies"
+      ],
+      "classification": "preview-sample",
+      "imagePath": "products/samples/sample-hoodies-3.jpg",
+      "color": "اعلام نشده",
+      "previewSizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "previewPriceToman": 1190000
+    },
+    {
+      "slug": "sample-jeans-1",
+      "sku": "ROMERO-SAMPLE-JEANS-1",
+      "name": "شلوار جین زنانه مدل 1 (نمونه)",
+      "categories": [
+        "jeans"
+      ],
+      "classification": "preview-sample",
+      "imagePath": "products/samples/sample-jeans-1.jpg",
+      "color": "اعلام نشده",
+      "previewSizes": [
+        "36",
+        "38",
+        "40",
+        "42",
+        "44"
+      ],
+      "previewPriceToman": 1190000
+    },
+    {
+      "slug": "sample-jeans-2",
+      "sku": "ROMERO-SAMPLE-JEANS-2",
+      "name": "شلوار جین زنانه مدل 2 (نمونه)",
+      "categories": [
+        "jeans"
+      ],
+      "classification": "preview-sample",
+      "imagePath": "products/samples/sample-jeans-2.jpg",
+      "color": "اعلام نشده",
+      "previewSizes": [
+        "36",
+        "38",
+        "40",
+        "42",
+        "44"
+      ],
+      "previewPriceToman": 1290000
+    },
+    {
+      "slug": "sample-jeans-3",
+      "sku": "ROMERO-SAMPLE-JEANS-3",
+      "name": "شلوار جین زنانه مدل 3 (نمونه)",
+      "categories": [
+        "jeans"
+      ],
+      "classification": "preview-sample",
+      "imagePath": "products/samples/sample-jeans-3.jpg",
+      "color": "اعلام نشده",
+      "previewSizes": [
+        "36",
+        "38",
+        "40",
+        "42",
+        "44"
+      ],
+      "previewPriceToman": 1390000
+    },
+    {
+      "slug": "sample-jumpsuits-1",
+      "sku": "ROMERO-SAMPLE-JUMPSUITS-1",
+      "name": "سرهمی زنانه مدل 1 (نمونه)",
+      "categories": [
+        "jumpsuits"
+      ],
+      "classification": "preview-sample",
+      "imagePath": "products/samples/sample-jumpsuits-1.jpg",
+      "color": "اعلام نشده",
+      "previewSizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "previewPriceToman": 1390000
+    },
+    {
+      "slug": "sample-jumpsuits-2",
+      "sku": "ROMERO-SAMPLE-JUMPSUITS-2",
+      "name": "سرهمی زنانه مدل 2 (نمونه)",
+      "categories": [
+        "jumpsuits"
+      ],
+      "classification": "preview-sample",
+      "imagePath": "products/samples/sample-jumpsuits-2.jpg",
+      "color": "اعلام نشده",
+      "previewSizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "previewPriceToman": 1490000
+    },
+    {
+      "slug": "sample-jumpsuits-3",
+      "sku": "ROMERO-SAMPLE-JUMPSUITS-3",
+      "name": "سرهمی زنانه مدل 3 (نمونه)",
+      "categories": [
+        "jumpsuits"
+      ],
+      "classification": "preview-sample",
+      "imagePath": "products/samples/sample-jumpsuits-3.jpg",
+      "color": "اعلام نشده",
+      "previewSizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "previewPriceToman": 1590000
+    },
+    {
+      "slug": "sample-jumpsuits-4",
+      "sku": "ROMERO-SAMPLE-JUMPSUITS-4",
+      "name": "سرهمی زنانه مدل 4 (نمونه)",
+      "categories": [
+        "jumpsuits"
+      ],
+      "classification": "preview-sample",
+      "imagePath": "products/samples/sample-jumpsuits-4.jpg",
+      "color": "اعلام نشده",
+      "previewSizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "previewPriceToman": 1690000
+    },
+    {
+      "slug": "sample-knitwear-1",
+      "sku": "ROMERO-SAMPLE-KNITWEAR-1",
+      "name": "بافت زنانه مدل 1 (نمونه)",
+      "categories": [
+        "knitwear"
+      ],
+      "classification": "preview-sample",
+      "imagePath": "products/samples/sample-knitwear-1.jpg",
+      "color": "اعلام نشده",
+      "previewSizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "previewPriceToman": 1090000
+    },
+    {
+      "slug": "sample-knitwear-2",
+      "sku": "ROMERO-SAMPLE-KNITWEAR-2",
+      "name": "بافت زنانه مدل 2 (نمونه)",
+      "categories": [
+        "knitwear"
+      ],
+      "classification": "preview-sample",
+      "imagePath": "products/samples/sample-knitwear-2.jpg",
+      "color": "اعلام نشده",
+      "previewSizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "previewPriceToman": 1190000
+    },
+    {
+      "slug": "sample-knitwear-3",
+      "sku": "ROMERO-SAMPLE-KNITWEAR-3",
+      "name": "بافت زنانه مدل 3 (نمونه)",
+      "categories": [
+        "knitwear"
+      ],
+      "classification": "preview-sample",
+      "imagePath": "products/samples/sample-knitwear-3.jpg",
+      "color": "اعلام نشده",
+      "previewSizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "previewPriceToman": 1290000
+    },
+    {
+      "slug": "sample-leggings-1",
+      "sku": "ROMERO-SAMPLE-LEGGINGS-1",
+      "name": "لگ ورزشی زنانه مدل 1 (نمونه)",
+      "categories": [
+        "leggings"
+      ],
+      "classification": "preview-sample",
+      "imagePath": "products/samples/sample-leggings-1.jpg",
+      "color": "اعلام نشده",
+      "previewSizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "previewPriceToman": 590000
+    },
+    {
+      "slug": "sample-leggings-2",
+      "sku": "ROMERO-SAMPLE-LEGGINGS-2",
+      "name": "لگ ورزشی زنانه مدل 2 (نمونه)",
+      "categories": [
+        "leggings"
+      ],
+      "classification": "preview-sample",
+      "imagePath": "products/samples/sample-leggings-2.jpg",
+      "color": "اعلام نشده",
+      "previewSizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "previewPriceToman": 690000
+    },
+    {
+      "slug": "sample-leggings-3",
+      "sku": "ROMERO-SAMPLE-LEGGINGS-3",
+      "name": "لگ ورزشی زنانه مدل 3 (نمونه)",
+      "categories": [
+        "leggings"
+      ],
+      "classification": "preview-sample",
+      "imagePath": "products/samples/sample-leggings-3.jpg",
+      "color": "اعلام نشده",
+      "previewSizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "previewPriceToman": 790000
+    },
+    {
+      "slug": "sample-leggings-4",
+      "sku": "ROMERO-SAMPLE-LEGGINGS-4",
+      "name": "لگ ورزشی زنانه مدل 4 (نمونه)",
+      "categories": [
+        "leggings"
+      ],
+      "classification": "preview-sample",
+      "imagePath": "products/samples/sample-leggings-4.jpg",
+      "color": "اعلام نشده",
+      "previewSizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "previewPriceToman": 890000
+    },
+    {
+      "slug": "sample-loungewear-1",
+      "sku": "ROMERO-SAMPLE-LOUNGEWEAR-1",
+      "name": "ست راحتی زنانه مدل 1 (نمونه)",
+      "categories": [
+        "loungewear"
+      ],
+      "classification": "preview-sample",
+      "imagePath": "products/samples/sample-loungewear-1.jpg",
+      "color": "اعلام نشده",
+      "previewSizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "previewPriceToman": 1290000
+    },
+    {
+      "slug": "sample-loungewear-2",
+      "sku": "ROMERO-SAMPLE-LOUNGEWEAR-2",
+      "name": "ست راحتی زنانه مدل 2 (نمونه)",
+      "categories": [
+        "loungewear"
+      ],
+      "classification": "preview-sample",
+      "imagePath": "products/samples/sample-loungewear-2.jpg",
+      "color": "اعلام نشده",
+      "previewSizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "previewPriceToman": 1390000
+    },
+    {
+      "slug": "sample-necklaces-1",
+      "sku": "ROMERO-SAMPLE-NECKLACES-1",
+      "name": "گردنبند زنانه مدل 1 (نمونه)",
+      "categories": [
+        "necklaces"
+      ],
+      "classification": "preview-sample",
+      "imagePath": "products/samples/sample-necklaces-1.jpg",
+      "color": "اعلام نشده",
+      "previewSizes": [
+        "فری‌سایز"
+      ],
+      "previewPriceToman": 390000
+    },
+    {
+      "slug": "sample-necklaces-2",
+      "sku": "ROMERO-SAMPLE-NECKLACES-2",
+      "name": "گردنبند زنانه مدل 2 (نمونه)",
+      "categories": [
+        "necklaces"
+      ],
+      "classification": "preview-sample",
+      "imagePath": "products/samples/sample-necklaces-2.jpg",
+      "color": "اعلام نشده",
+      "previewSizes": [
+        "فری‌سایز"
+      ],
+      "previewPriceToman": 490000
+    },
+    {
+      "slug": "sample-necklaces-3",
+      "sku": "ROMERO-SAMPLE-NECKLACES-3",
+      "name": "گردنبند زنانه مدل 3 (نمونه)",
+      "categories": [
+        "necklaces"
+      ],
+      "classification": "preview-sample",
+      "imagePath": "products/samples/sample-necklaces-3.jpg",
+      "color": "اعلام نشده",
+      "previewSizes": [
+        "فری‌سایز"
+      ],
+      "previewPriceToman": 590000
+    },
+    {
+      "slug": "sample-necklaces-4",
+      "sku": "ROMERO-SAMPLE-NECKLACES-4",
+      "name": "گردنبند زنانه مدل 4 (نمونه)",
+      "categories": [
+        "necklaces"
+      ],
+      "classification": "preview-sample",
+      "imagePath": "products/samples/sample-necklaces-4.jpg",
+      "color": "اعلام نشده",
+      "previewSizes": [
+        "فری‌سایز"
+      ],
+      "previewPriceToman": 690000
+    },
+    {
+      "slug": "sample-pants-1",
+      "sku": "ROMERO-SAMPLE-PANTS-1",
+      "name": "شلوار زنانه مدل 1 (نمونه)",
+      "categories": [
+        "pants"
+      ],
+      "classification": "preview-sample",
+      "imagePath": "products/samples/sample-pants-1.jpg",
+      "color": "اعلام نشده",
+      "previewSizes": [
+        "36",
+        "38",
+        "40",
+        "42",
+        "44"
+      ],
+      "previewPriceToman": 990000
+    },
+    {
+      "slug": "sample-pants-2",
+      "sku": "ROMERO-SAMPLE-PANTS-2",
+      "name": "شلوار زنانه مدل 2 (نمونه)",
+      "categories": [
+        "pants"
+      ],
+      "classification": "preview-sample",
+      "imagePath": "products/samples/sample-pants-2.jpg",
+      "color": "اعلام نشده",
+      "previewSizes": [
+        "36",
+        "38",
+        "40",
+        "42",
+        "44"
+      ],
+      "previewPriceToman": 1090000
+    },
+    {
+      "slug": "sample-pants-3",
+      "sku": "ROMERO-SAMPLE-PANTS-3",
+      "name": "شلوار زنانه مدل 3 (نمونه)",
+      "categories": [
+        "pants"
+      ],
+      "classification": "preview-sample",
+      "imagePath": "products/samples/sample-pants-3.jpg",
+      "color": "اعلام نشده",
+      "previewSizes": [
+        "36",
+        "38",
+        "40",
+        "42",
+        "44"
+      ],
+      "previewPriceToman": 1190000
+    },
+    {
+      "slug": "sample-poloshirts-1",
+      "sku": "ROMERO-SAMPLE-POLOSHIRTS-1",
+      "name": "پولوشرت زنانه مدل 1 (نمونه)",
+      "categories": [
+        "poloshirts"
+      ],
+      "classification": "preview-sample",
+      "imagePath": "products/samples/sample-poloshirts-1.jpg",
+      "color": "اعلام نشده",
+      "previewSizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "previewPriceToman": 790000
+    },
+    {
+      "slug": "sample-poloshirts-2",
+      "sku": "ROMERO-SAMPLE-POLOSHIRTS-2",
+      "name": "پولوشرت زنانه مدل 2 (نمونه)",
+      "categories": [
+        "poloshirts"
+      ],
+      "classification": "preview-sample",
+      "imagePath": "products/samples/sample-poloshirts-2.jpg",
+      "color": "اعلام نشده",
+      "previewSizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "previewPriceToman": 890000
+    },
+    {
+      "slug": "sample-poloshirts-3",
+      "sku": "ROMERO-SAMPLE-POLOSHIRTS-3",
+      "name": "پولوشرت زنانه مدل 3 (نمونه)",
+      "categories": [
+        "poloshirts"
+      ],
+      "classification": "preview-sample",
+      "imagePath": "products/samples/sample-poloshirts-3.jpg",
+      "color": "اعلام نشده",
+      "previewSizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "previewPriceToman": 990000
+    },
+    {
+      "slug": "sample-shoes-1",
+      "sku": "ROMERO-SAMPLE-SHOES-1",
+      "name": "کفش زنانه مدل 1 (نمونه)",
+      "categories": [
+        "shoes"
+      ],
+      "classification": "preview-sample",
+      "imagePath": "products/samples/sample-shoes-1.jpg",
+      "color": "اعلام نشده",
+      "previewSizes": [
+        "36",
+        "37",
+        "38",
+        "39",
+        "40"
+      ],
+      "previewPriceToman": 1490000
+    },
+    {
+      "slug": "sample-shoes-2",
+      "sku": "ROMERO-SAMPLE-SHOES-2",
+      "name": "کفش زنانه مدل 2 (نمونه)",
+      "categories": [
+        "shoes"
+      ],
+      "classification": "preview-sample",
+      "imagePath": "products/samples/sample-shoes-2.jpg",
+      "color": "اعلام نشده",
+      "previewSizes": [
+        "36",
+        "37",
+        "38",
+        "39",
+        "40"
+      ],
+      "previewPriceToman": 1590000
+    },
+    {
+      "slug": "sample-shoes-3",
+      "sku": "ROMERO-SAMPLE-SHOES-3",
+      "name": "کفش زنانه مدل 3 (نمونه)",
+      "categories": [
+        "shoes"
+      ],
+      "classification": "preview-sample",
+      "imagePath": "products/samples/sample-shoes-3.jpg",
+      "color": "اعلام نشده",
+      "previewSizes": [
+        "36",
+        "37",
+        "38",
+        "39",
+        "40"
+      ],
+      "previewPriceToman": 1690000
+    },
+    {
+      "slug": "sample-shoes-4",
+      "sku": "ROMERO-SAMPLE-SHOES-4",
+      "name": "کفش زنانه مدل 4 (نمونه)",
+      "categories": [
+        "shoes"
+      ],
+      "classification": "preview-sample",
+      "imagePath": "products/samples/sample-shoes-4.jpg",
+      "color": "اعلام نشده",
+      "previewSizes": [
+        "36",
+        "37",
+        "38",
+        "39",
+        "40"
+      ],
+      "previewPriceToman": 1790000
+    },
+    {
+      "slug": "sample-skirts-1",
+      "sku": "ROMERO-SAMPLE-SKIRTS-1",
+      "name": "دامن زنانه مدل 1 (نمونه)",
+      "categories": [
+        "skirts"
+      ],
+      "classification": "preview-sample",
+      "imagePath": "products/samples/sample-skirts-1.jpg",
+      "color": "اعلام نشده",
+      "previewSizes": [
+        "36",
+        "38",
+        "40",
+        "42",
+        "44"
+      ],
+      "previewPriceToman": 890000
+    },
+    {
+      "slug": "sample-skirts-2",
+      "sku": "ROMERO-SAMPLE-SKIRTS-2",
+      "name": "دامن زنانه مدل 2 (نمونه)",
+      "categories": [
+        "skirts"
+      ],
+      "classification": "preview-sample",
+      "imagePath": "products/samples/sample-skirts-2.jpg",
+      "color": "اعلام نشده",
+      "previewSizes": [
+        "36",
+        "38",
+        "40",
+        "42",
+        "44"
+      ],
+      "previewPriceToman": 990000
+    },
+    {
+      "slug": "sample-skirts-3",
+      "sku": "ROMERO-SAMPLE-SKIRTS-3",
+      "name": "دامن زنانه مدل 3 (نمونه)",
+      "categories": [
+        "skirts"
+      ],
+      "classification": "preview-sample",
+      "imagePath": "products/samples/sample-skirts-3.jpg",
+      "color": "اعلام نشده",
+      "previewSizes": [
+        "36",
+        "38",
+        "40",
+        "42",
+        "44"
+      ],
+      "previewPriceToman": 1090000
+    },
+    {
+      "slug": "sample-skirts-4",
+      "sku": "ROMERO-SAMPLE-SKIRTS-4",
+      "name": "دامن زنانه مدل 4 (نمونه)",
+      "categories": [
+        "skirts"
+      ],
+      "classification": "preview-sample",
+      "imagePath": "products/samples/sample-skirts-4.jpg",
+      "color": "اعلام نشده",
+      "previewSizes": [
+        "36",
+        "38",
+        "40",
+        "42",
+        "44"
+      ],
+      "previewPriceToman": 1190000
+    },
+    {
+      "slug": "sample-sport-sets-1",
+      "sku": "ROMERO-SAMPLE-SPORT-SETS-1",
+      "name": "ست ورزشی زنانه مدل 1 (نمونه)",
+      "categories": [
+        "sport-sets"
+      ],
+      "classification": "preview-sample",
+      "imagePath": "products/samples/sample-sport-sets-1.jpg",
+      "color": "اعلام نشده",
+      "previewSizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "previewPriceToman": 1490000
+    },
+    {
+      "slug": "sample-sunglasses-1",
+      "sku": "ROMERO-SAMPLE-SUNGLASSES-1",
+      "name": "عینک آفتابی مدل 1 (نمونه)",
+      "categories": [
+        "sunglasses"
+      ],
+      "classification": "preview-sample",
+      "imagePath": "products/samples/sample-sunglasses-1.jpg",
+      "color": "اعلام نشده",
+      "previewSizes": [
+        "فری‌سایز"
+      ],
+      "previewPriceToman": 490000
+    },
+    {
+      "slug": "sample-sunglasses-2",
+      "sku": "ROMERO-SAMPLE-SUNGLASSES-2",
+      "name": "عینک آفتابی مدل 2 (نمونه)",
+      "categories": [
+        "sunglasses"
+      ],
+      "classification": "preview-sample",
+      "imagePath": "products/samples/sample-sunglasses-2.jpg",
+      "color": "اعلام نشده",
+      "previewSizes": [
+        "فری‌سایز"
+      ],
+      "previewPriceToman": 590000
+    },
+    {
+      "slug": "sample-sunglasses-3",
+      "sku": "ROMERO-SAMPLE-SUNGLASSES-3",
+      "name": "عینک آفتابی مدل 3 (نمونه)",
+      "categories": [
+        "sunglasses"
+      ],
+      "classification": "preview-sample",
+      "imagePath": "products/samples/sample-sunglasses-3.jpg",
+      "color": "اعلام نشده",
+      "previewSizes": [
+        "فری‌سایز"
+      ],
+      "previewPriceToman": 690000
+    },
+    {
+      "slug": "sample-sunglasses-4",
+      "sku": "ROMERO-SAMPLE-SUNGLASSES-4",
+      "name": "عینک آفتابی مدل 4 (نمونه)",
+      "categories": [
+        "sunglasses"
+      ],
+      "classification": "preview-sample",
+      "imagePath": "products/samples/sample-sunglasses-4.jpg",
+      "color": "اعلام نشده",
+      "previewSizes": [
+        "فری‌سایز"
+      ],
+      "previewPriceToman": 790000
+    },
+    {
+      "slug": "sample-tops-1",
+      "sku": "ROMERO-SAMPLE-TOPS-1",
+      "name": "تاپ زنانه مدل 1 (نمونه)",
+      "categories": [
+        "tops"
+      ],
+      "classification": "preview-sample",
+      "imagePath": "products/samples/sample-tops-1.jpg",
+      "color": "اعلام نشده",
+      "previewSizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "previewPriceToman": 490000
+    },
+    {
+      "slug": "sample-tops-2",
+      "sku": "ROMERO-SAMPLE-TOPS-2",
+      "name": "تاپ زنانه مدل 2 (نمونه)",
+      "categories": [
+        "tops"
+      ],
+      "classification": "preview-sample",
+      "imagePath": "products/samples/sample-tops-2.jpg",
+      "color": "اعلام نشده",
+      "previewSizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "previewPriceToman": 590000
+    },
+    {
+      "slug": "sample-tshirts-1",
+      "sku": "ROMERO-SAMPLE-TSHIRTS-1",
+      "name": "تیشرت زنانه مدل 1 (نمونه)",
+      "categories": [
+        "tshirts"
+      ],
+      "classification": "preview-sample",
+      "imagePath": "products/samples/sample-tshirts-1.jpg",
+      "color": "اعلام نشده",
+      "previewSizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "previewPriceToman": 450000
+    },
+    {
+      "slug": "sample-tshirts-2",
+      "sku": "ROMERO-SAMPLE-TSHIRTS-2",
+      "name": "تیشرت زنانه مدل 2 (نمونه)",
+      "categories": [
+        "tshirts"
+      ],
+      "classification": "preview-sample",
+      "imagePath": "products/samples/sample-tshirts-2.jpg",
+      "color": "اعلام نشده",
+      "previewSizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "previewPriceToman": 550000
+    },
+    {
+      "slug": "sample-tshirts-3",
+      "sku": "ROMERO-SAMPLE-TSHIRTS-3",
+      "name": "تیشرت زنانه مدل 3 (نمونه)",
+      "categories": [
+        "tshirts"
+      ],
+      "classification": "preview-sample",
+      "imagePath": "products/samples/sample-tshirts-3.jpg",
+      "color": "اعلام نشده",
+      "previewSizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "previewPriceToman": 650000
+    },
+    {
+      "slug": "sample-tshirts-4",
+      "sku": "ROMERO-SAMPLE-TSHIRTS-4",
+      "name": "تیشرت زنانه مدل 4 (نمونه)",
+      "categories": [
+        "tshirts"
+      ],
+      "classification": "preview-sample",
+      "imagePath": "products/samples/sample-tshirts-4.jpg",
+      "color": "اعلام نشده",
+      "previewSizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "previewPriceToman": 750000
+    },
+    {
+      "slug": "sample-winter-sets-1",
+      "sku": "ROMERO-SAMPLE-WINTER-SETS-1",
+      "name": "ست بافت آستین بلند مشکی (نمونه)",
+      "categories": [
+        "winter-sets"
+      ],
+      "classification": "preview-sample",
+      "imagePath": "products/samples/sample-winter-sets-1.webp",
+      "color": "مشکی",
+      "previewSizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "previewPriceToman": 1790000
+    },
+    {
+      "slug": "sample-winter-sets-2",
+      "sku": "ROMERO-SAMPLE-WINTER-SETS-2",
+      "name": "ست هودی و شلوار چهارخانه (نمونه)",
+      "categories": [
+        "winter-sets"
+      ],
+      "classification": "preview-sample",
+      "imagePath": "products/samples/sample-winter-sets-2.webp",
+      "color": "قهوه‌ای و کرم",
+      "previewSizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "previewPriceToman": 1890000
+    },
+    {
+      "slug": "sample-winter-sets-3",
+      "sku": "ROMERO-SAMPLE-WINTER-SETS-3",
+      "name": "ست اسپرت هودی طوسی (نمونه)",
+      "categories": [
+        "winter-sets"
+      ],
+      "classification": "preview-sample",
+      "imagePath": "products/samples/sample-winter-sets-3.webp",
+      "color": "طوسی",
+      "previewSizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "previewPriceToman": 1990000
+    },
+    {
+      "slug": "sample-winter-sets-4",
+      "sku": "ROMERO-SAMPLE-WINTER-SETS-4",
+      "name": "ست مخمل زیپ‌دار مشکی (نمونه)",
+      "categories": [
+        "winter-sets"
+      ],
+      "classification": "preview-sample",
+      "imagePath": "products/samples/sample-winter-sets-4.webp",
+      "color": "مشکی",
+      "previewSizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "previewPriceToman": 2090000
+    },
+    {
+      "slug": "sample-winter-sets-5",
+      "sku": "ROMERO-SAMPLE-WINTER-SETS-5",
+      "name": "ست کاردیگان بلند و شلوار طوسی (نمونه)",
+      "categories": [
+        "winter-sets"
+      ],
+      "classification": "preview-sample",
+      "imagePath": "products/samples/sample-winter-sets-5.webp",
+      "color": "طوسی",
+      "previewSizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "previewPriceToman": 2190000
+    },
+    {
+      "slug": "sample-winter-sets-6",
+      "sku": "ROMERO-SAMPLE-WINTER-SETS-6",
+      "name": "ست بافت راه‌راه آبی (نمونه)",
+      "categories": [
+        "winter-sets"
+      ],
+      "classification": "preview-sample",
+      "imagePath": "products/samples/sample-winter-sets-6.webp",
+      "color": "آبی",
+      "previewSizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "previewPriceToman": 2290000
+    },
+    {
+      "slug": "sample-winter-sets-7",
+      "sku": "ROMERO-SAMPLE-WINTER-SETS-7",
+      "name": "ست راحتی تدی صورتی (نمونه)",
+      "categories": [
+        "winter-sets"
+      ],
+      "classification": "preview-sample",
+      "imagePath": "products/samples/sample-winter-sets-7.webp",
+      "color": "صورتی",
+      "previewSizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "previewPriceToman": 2390000
+    },
+    {
+      "slug": "sample-winter-sets-8",
+      "sku": "ROMERO-SAMPLE-WINTER-SETS-8",
+      "name": "ست هودی آزاد خاکستری روشن (نمونه)",
+      "categories": [
+        "winter-sets"
+      ],
+      "classification": "preview-sample",
+      "imagePath": "products/samples/sample-winter-sets-8.webp",
+      "color": "خاکستری",
+      "previewSizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "previewPriceToman": 2490000
+    },
+    {
+      "slug": "sample-winter-sets-9",
+      "sku": "ROMERO-SAMPLE-WINTER-SETS-9",
+      "name": "ست هودی زیپ‌دار زغالی (نمونه)",
+      "categories": [
+        "winter-sets"
+      ],
+      "classification": "preview-sample",
+      "imagePath": "products/samples/sample-winter-sets-9.webp",
+      "color": "زغالی",
+      "previewSizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "previewPriceToman": 2590000
+    },
+    {
+      "slug": "sample-winter-sets-10",
+      "sku": "ROMERO-SAMPLE-WINTER-SETS-10",
+      "name": "ست سویشرت یقه‌دار کرم (نمونه)",
+      "categories": [
+        "winter-sets"
+      ],
+      "classification": "preview-sample",
+      "imagePath": "products/samples/sample-winter-sets-10.webp",
+      "color": "کرم",
+      "previewSizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "previewPriceToman": 2690000
+    },
+    {
+      "slug": "burgundy-polo",
+      "sku": "ROMERO-BURGUNDY-POLO",
+      "name": "پولوشرت بافت زرشکی",
+      "categories": [
+        "poloshirts",
+        "tops",
+        "knitwear",
+        "casual",
+        "women"
+      ],
+      "classification": "romero-source",
+      "imagePath": "products/burgundy-polo.webp",
+      "color": "زرشکی",
+      "previewSizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "previewPriceToman": 890000
+    },
+    {
+      "slug": "flower-earrings",
+      "sku": "ROMERO-FLOWER-EARRINGS",
+      "name": "گوشواره گل زرشکی",
+      "categories": [
+        "accessories",
+        "women"
+      ],
+      "classification": "romero-source",
+      "imagePath": "products/flower-earrings.webp",
+      "color": "زرشکی",
+      "previewSizes": [
+        "فری‌سایز"
+      ],
+      "previewPriceToman": 290000
+    },
+    {
+      "slug": "brown-collar-jacket",
+      "sku": "ROMERO-BROWN-COLLAR-JACKET",
+      "name": "کت قهوه‌ای یقه‌دار",
+      "categories": [
+        "coats",
+        "outerwear",
+        "blazers",
+        "streetwear",
+        "women"
+      ],
+      "classification": "romero-source",
+      "imagePath": "products/brown-collar-jacket.webp",
+      "color": "قهوه‌ای",
+      "previewSizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "previewPriceToman": 1890000
+    },
+    {
+      "slug": "beige-lounge-set",
+      "sku": "ROMERO-BEIGE-LOUNGE-SET",
+      "name": "ست راحتی بژ",
+      "categories": [
+        "loungewear",
+        "sport-sets",
+        "casual",
+        "winter-sets",
+        "women"
+      ],
+      "classification": "romero-source",
+      "imagePath": "products/beige-lounge-set.webp",
+      "color": "بژ",
+      "previewSizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "previewPriceToman": 1490000
+    },
+    {
+      "slug": "cream-trench",
+      "sku": "ROMERO-CREAM-TRENCH",
+      "name": "بارانی کوتاه کرم",
+      "categories": [
+        "coats",
+        "outerwear",
+        "casual",
+        "winter-sets",
+        "women"
+      ],
+      "classification": "romero-source",
+      "imagePath": "products/cream-trench.webp",
+      "color": "کرم",
+      "previewSizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "previewPriceToman": 2190000
+    },
+    {
+      "slug": "tan-handbag",
+      "sku": "ROMERO-TAN-HANDBAG",
+      "name": "کیف دستی قهوه‌ای و بژ",
+      "categories": [
+        "bags",
+        "accessories",
+        "women"
+      ],
+      "classification": "romero-source",
+      "imagePath": "products/tan-handbag.webp",
+      "color": "قهوه‌ای و بژ",
+      "previewSizes": [
+        "فری‌سایز"
+      ],
+      "previewPriceToman": 1190000
+    },
+    {
+      "slug": "green-cap",
+      "sku": "ROMERO-GREEN-CAP",
+      "name": "کلاه کپ سبز تیره",
+      "categories": [
+        "accessories",
+        "sport",
+        "streetwear",
+        "women"
+      ],
+      "classification": "romero-source",
+      "imagePath": "products/green-cap.webp",
+      "color": "سبز تیره",
+      "previewSizes": [
+        "فری‌سایز"
+      ],
+      "previewPriceToman": 390000
+    },
+    {
+      "slug": "olive-cap",
+      "sku": "ROMERO-OLIVE-CAP",
+      "name": "کلاه کپ زیتونی",
+      "categories": [
+        "accessories",
+        "sport",
+        "streetwear",
+        "women"
+      ],
+      "classification": "romero-source",
+      "imagePath": "products/olive-cap.webp",
+      "color": "زیتونی",
+      "previewSizes": [
+        "فری‌سایز"
+      ],
+      "previewPriceToman": 390000
+    },
+    {
+      "slug": "black-tracksuit",
+      "sku": "ROMERO-BLACK-TRACKSUIT",
+      "name": "ست ورزشی مشکی",
+      "categories": [
+        "sport-sets",
+        "sport",
+        "loungewear",
+        "winter-sets",
+        "women"
+      ],
+      "classification": "romero-source",
+      "imagePath": "products/black-tracksuit.webp",
+      "color": "مشکی",
+      "previewSizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "previewPriceToman": 1590000
+    },
+    {
+      "slug": "charcoal-jeans",
+      "sku": "ROMERO-CHARCOAL-JEANS",
+      "name": "شلوار جین زغالی",
+      "categories": [
+        "jeans",
+        "pants",
+        "streetwear",
+        "casual",
+        "women"
+      ],
+      "classification": "romero-source",
+      "imagePath": "products/charcoal-jeans.webp",
+      "color": "زغالی",
+      "previewSizes": [
+        "36",
+        "38",
+        "40",
+        "42",
+        "44"
+      ],
+      "previewPriceToman": 1290000
+    },
+    {
+      "slug": "brown-puffer",
+      "sku": "ROMERO-BROWN-PUFFER",
+      "name": "کاپشن پافر قهوه‌ای",
+      "categories": [
+        "coats",
+        "outerwear",
+        "winter-sets",
+        "women"
+      ],
+      "classification": "romero-source",
+      "imagePath": "products/brown-puffer.webp",
+      "color": "قهوه‌ای",
+      "previewSizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "previewPriceToman": 2790000
+    },
+    {
+      "slug": "brown-winter-set",
+      "sku": "ROMERO-BROWN-WINTER-SET",
+      "name": "ست پیشنهادی زمستانی قهوه‌ای",
+      "categories": [
+        "winter-sets",
+        "women"
+      ],
+      "classification": "romero-source",
+      "imagePath": "products/brown-winter-set.webp",
+      "color": "قهوه‌ای",
+      "previewSizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "previewPriceToman": 2490000
+    },
+    {
+      "slug": "brown-shoulder-bag",
+      "sku": "ROMERO-BROWN-SHOULDER-BAG",
+      "name": "کیف دوشی قهوه‌ای",
+      "categories": [
+        "bags",
+        "accessories",
+        "women"
+      ],
+      "classification": "romero-source",
+      "imagePath": "products/brown-shoulder-bag.webp",
+      "color": "قهوه‌ای",
+      "previewSizes": [
+        "فری‌سایز"
+      ],
+      "previewPriceToman": 1090000
+    },
+    {
+      "slug": "camel-jacket",
+      "sku": "ROMERO-CAMEL-JACKET",
+      "name": "کت کوتاه عسلی",
+      "categories": [
+        "blazers",
+        "coats",
+        "outerwear",
+        "casual",
+        "women"
+      ],
+      "classification": "romero-source",
+      "imagePath": "products/camel-jacket.webp",
+      "color": "عسلی",
+      "previewSizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "previewPriceToman": 1890000
+    },
+    {
+      "slug": "cream-vest",
+      "sku": "ROMERO-CREAM-VEST",
+      "name": "وست پافر کرم",
+      "categories": [
+        "outerwear",
+        "coats",
+        "winter-sets",
+        "women"
+      ],
+      "classification": "romero-source",
+      "imagePath": "products/cream-vest.webp",
+      "color": "کرم",
+      "previewSizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "previewPriceToman": 1590000
+    },
+    {
+      "slug": "navy-bag",
+      "sku": "ROMERO-NAVY-BAG",
+      "name": "کیف دوشی سرمه‌ای",
+      "categories": [
+        "bags",
+        "accessories",
+        "women"
+      ],
+      "classification": "romero-source",
+      "imagePath": "products/navy-bag.webp",
+      "color": "سرمه‌ای",
+      "previewSizes": [
+        "فری‌سایز"
+      ],
+      "previewPriceToman": 1090000
+    },
+    {
+      "slug": "pink-sweatshirt",
+      "sku": "ROMERO-PINK-SWEATSHIRT",
+      "name": "دورس صورتی",
+      "categories": [
+        "hoodies",
+        "tops",
+        "casual",
+        "women"
+      ],
+      "classification": "romero-source",
+      "imagePath": "products/pink-sweatshirt.webp",
+      "color": "صورتی",
+      "previewSizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "previewPriceToman": 990000
+    },
+    {
+      "slug": "cream-sport-set",
+      "sku": "ROMERO-CREAM-SPORT-SET",
+      "name": "ست پیشنهادی اسپرت کرم و جین",
+      "categories": [
+        "sport-sets",
+        "sport",
+        "winter-sets",
+        "women"
+      ],
+      "classification": "romero-source",
+      "imagePath": "products/cream-sport-set.webp",
+      "color": "کرم و آبی",
+      "previewSizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "previewPriceToman": 2290000
+    },
+    {
+      "slug": "winter-thursday-look",
+      "sku": "ROMERO-WINTER-THURSDAY-LOOK",
+      "name": "ست زمستانی شکلاتی و کرم",
+      "categories": [
+        "winter-sets",
+        "women"
+      ],
+      "classification": "romero-source",
+      "imagePath": "products/winter-thursday-look.webp",
+      "color": "قهوه‌ای و کرم",
+      "previewSizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "previewPriceToman": 2490000
+    },
+    {
+      "slug": "winter-saturday-look",
+      "sku": "ROMERO-WINTER-SATURDAY-LOOK",
+      "name": "ست زمستانی موکا و سفید",
+      "categories": [
+        "winter-sets",
+        "women"
+      ],
+      "classification": "romero-source",
+      "imagePath": "products/winter-saturday-look.webp",
+      "color": "موکا و سفید",
+      "previewSizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "previewPriceToman": 2390000
+    },
+    {
+      "slug": "winter-pink-look",
+      "sku": "ROMERO-WINTER-PINK-LOOK",
+      "name": "ست زمستانی صورتی و جین",
+      "categories": [
+        "winter-sets",
+        "women"
+      ],
+      "classification": "romero-source",
+      "imagePath": "products/winter-pink-look.webp",
+      "color": "صورتی، کرم و آبی",
+      "previewSizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "previewPriceToman": 2190000
+    }
+  ]
+}
