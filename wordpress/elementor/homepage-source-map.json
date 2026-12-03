@@ -1,0 +1,220 @@
+{
+  "sourceCommit": "a6f8cae98bb6cedff79169853a6f091df4f5e1a9",
+  "sourceBlob": "cada79cc9823a32efd3bec7de749fb208ee24314",
+  "sourcePath": "index.html",
+  "destinationExistingPageId": 14,
+  "installStatus": "not-installed; draft-only",
+  "publishAllowed": false,
+  "notes": [
+    "Template is initial native Elementor structure, not visual parity. Do not create another homepage; insert into existing page 14 only after backing up its current Elementor data.",
+    "All image widgets intentionally lack WordPress attachment IDs. Resolve media from exact source, verify rights and image dimensions, upload once, and bind media IDs to widget IDs. Do not enable unrestricted SVG uploads; rasterize inline SVGs.",
+    "Source root preview was not accessible for visual comparison. Exclude romero-pro/ entirely; retain actual root layout and approved interactions, not demo price/cart code.",
+    "Shortcode product rows only show eligible published catalog products. Sale archive filter URL is provisional, requires implementation/verification. Never publish placeholder products for filling rows.",
+    "Header/footer are separate global templates; this file is body only. Do not publish until hotspot and orbit widgets, media, dynamic product rows, menu and responsive parity are complete."
+  ],
+  "sections": [
+    "winter banner + 12 circular categories",
+    "new arrivals",
+    "shop the look",
+    "sale products",
+    "3D rack",
+    "style edits",
+    "brand tiles"
+  ],
+  "media": [
+    {
+      "widget_id": "0000006",
+      "key": "winter-banner",
+      "source": {
+        "file": "index.html",
+        "selector": "#romero-round-categories .rc-banner img",
+        "format": "embedded-jpeg-data-uri"
+      },
+      "alt": "کالکشن جدید زنانه"
+    },
+    {
+      "widget_id": "0000009",
+      "key": "category-coats",
+      "source": {
+        "file": "index.html",
+        "selector": ".rc-item[href=\"categories/coats.html\"] svg",
+        "format": "inline-svg-rasterize-before-upload"
+      },
+      "alt": "کت و پالتو"
+    },
+    {
+      "widget_id": "000000c",
+      "key": "category-jeans",
+      "source": {
+        "file": "index.html",
+        "selector": ".rc-item[href=\"categories/jeans.html\"] svg",
+        "format": "inline-svg-rasterize-before-upload"
+      },
+      "alt": "شلوار و جین"
+    },
+    {
+      "widget_id": "000000f",
+      "key": "category-blouses",
+      "source": {
+        "file": "index.html",
+        "selector": ".rc-item[href=\"categories/blouses.html\"] svg",
+        "format": "inline-svg-rasterize-before-upload"
+      },
+      "alt": "شومیز"
+    },
+    {
+      "widget_id": "0000012",
+      "key": "category-tshirts",
+      "source": {
+        "file": "index.html",
+        "selector": ".rc-item[href=\"categories/tshirts.html\"] svg",
+        "format": "inline-svg-rasterize-before-upload"
+      },
+      "alt": "تیشرت"
+    },
+    {
+      "widget_id": "0000015",
+      "key": "category-hoodies",
+      "source": {
+        "file": "index.html",
+        "selector": ".rc-item[href=\"categories/hoodies.html\"] svg",
+        "format": "inline-svg-rasterize-before-upload"
+      },
+      "alt": "هودی و سویشرت"
+    },
+    {
+      "widget_id": "0000018",
+      "key": "category-dresses",
+      "source": {
+        "file": "index.html",
+        "selector": ".rc-item[href=\"categories/dresses.html\"] svg",
+        "format": "inline-svg-rasterize-before-upload"
+      },
+      "alt": "پیراهن زنانه"
+    },
+    {
+      "widget_id": "000001b",
+      "key": "category-bags",
+      "source": {
+        "file": "index.html",
+        "selector": ".rc-item[href=\"categories/bags.html\"] svg",
+        "format": "inline-svg-rasterize-before-upload"
+      },
+      "alt": "کیف زنانه"
+    },
+    {
+      "widget_id": "000001e",
+      "key": "category-sunglasses",
+      "source": {
+        "file": "index.html",
+        "selector": ".rc-item[href=\"categories/sunglasses.html\"] svg",
+        "format": "inline-svg-rasterize-before-upload"
+      },
+      "alt": "عینک آفتابی"
+    },
+    {
+      "widget_id": "0000021",
+      "key": "category-shoes",
+      "source": {
+        "file": "index.html",
+        "selector": ".rc-item[href=\"categories/shoes.html\"] svg",
+        "format": "inline-svg-rasterize-before-upload"
+      },
+      "alt": "کفش"
+    },
+    {
+      "widget_id": "0000024",
+      "key": "category-necklaces",
+      "source": {
+        "file": "index.html",
+        "selector": ".rc-item[href=\"categories/necklaces.html\"] svg",
+        "format": "inline-svg-rasterize-before-upload"
+      },
+      "alt": "زیورآلات"
+    },
+    {
+      "widget_id": "0000027",
+      "key": "category-knitwear",
+      "source": {
+        "file": "index.html",
+        "selector": ".rc-item[href=\"categories/knitwear.html\"] svg",
+        "format": "inline-svg-rasterize-before-upload"
+      },
+      "alt": "لباس بافت"
+    },
+    {
+      "widget_id": "000002a",
+      "key": "category-sport-sets",
+      "source": {
+        "file": "index.html",
+        "selector": ".rc-item[href=\"categories/sport-sets.html\"] svg",
+        "format": "inline-svg-rasterize-before-upload"
+      },
+      "alt": "ست اسپرت"
+    },
+    {
+      "widget_id": "0000031",
+      "key": "shop-look",
+      "source": {
+        "file": "romero_shoplook.jpg",
+        "format": "repository-image"
+      },
+      "alt": "استایل رومرو با کت طرح‌دار زغالی، عینک زرد و کیف مشکی"
+    },
+    {
+      "widget_id": "000003d",
+      "key": "style-streetwear",
+      "source": {
+        "file": "https://images.unsplash.com/photo-1539109136881-3be0616acf4b?auto=format&fit=crop&w=800&q=82",
+        "format": "external-source-review"
+      },
+      "alt": "استایل خیابانی"
+    },
+    {
+      "widget_id": "0000042",
+      "key": "style-casual",
+      "source": {
+        "file": "https://images.unsplash.com/photo-1544441893-675973e31985?auto=format&fit=crop&w=800&q=82",
+        "format": "external-source-review"
+      },
+      "alt": "کژوال روزمره"
+    },
+    {
+      "widget_id": "0000047",
+      "key": "style-accessories",
+      "source": {
+        "file": "products/samples/sample-necklaces-4.jpg",
+        "format": "repository-image"
+      },
+      "alt": "اکسسوری‌های استایل تو"
+    }
+  ],
+  "hotspots": [
+    {
+      "sku": "ROMERO-COAT",
+      "x": 46.1111,
+      "y": 33.5111
+    },
+    {
+      "sku": "ROMERO-SUNGLASSES",
+      "x": 38.5,
+      "y": 14.5778
+    },
+    {
+      "sku": "ROMERO-BAG",
+      "x": 63.8889,
+      "y": 53.5111
+    }
+  ],
+  "orbitSource": "orbit-atelier.html?embed=1&v=7",
+  "missing": [
+    "global header and mega menu",
+    "mobile navigation",
+    "all attachment IDs",
+    "custom WooCommerce hotspot widget",
+    "editable orbit/3D widget",
+    "verified dynamic outlet archive",
+    "exact mobile/desktop CSS parity",
+    "live tests"
+  ]
+}
