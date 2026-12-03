@@ -1,0 +1,785 @@
+{
+  "version": "0.4",
+  "title": "romero-home",
+  "type": "page",
+  "page_settings": {
+    "template": "elementor_canvas"
+  },
+  "content": [
+    {
+      "id": "0000008",
+      "elType": "container",
+      "isInner": false,
+      "settings": {
+        "_title": "هدر رومرو",
+        "content_width": "boxed",
+        "boxed_width": {
+          "unit": "px",
+          "size": 1320
+        },
+        "flex_direction": "column",
+        "background_background": "classic",
+        "background_color": "#202124"
+      },
+      "elements": [
+        {
+          "id": "0000001",
+          "elType": "widget",
+          "widgetType": "heading",
+          "settings": {
+            "title": "ROMERO COLLECTION",
+            "header_size": "h2",
+            "title_color": "#FFFFFF"
+          },
+          "elements": []
+        },
+        {
+          "id": "0000007",
+          "elType": "container",
+          "isInner": false,
+          "settings": {
+            "_title": "منوی اصلی",
+            "content_width": "boxed",
+            "boxed_width": {
+              "unit": "px",
+              "size": 1320
+            },
+            "flex_direction": "column",
+            "flex_direction_mobile": "column",
+            "flex_wrap": "wrap"
+          },
+          "elements": [
+            {
+              "id": "0000002",
+              "elType": "widget",
+              "widgetType": "button",
+              "settings": {
+                "text": "لباس زنانه",
+                "link": {
+                  "url": "/p-c/women-clothing/"
+                },
+                "background_color": "#8B1026",
+                "button_text_color": "#FFFFFF"
+              },
+              "elements": []
+            },
+            {
+              "id": "0000003",
+              "elType": "widget",
+              "widgetType": "button",
+              "settings": {
+                "text": "ست زمستانی",
+                "link": {
+                  "url": "/p-c/women-winter-sets/"
+                },
+                "background_color": "#8B1026",
+                "button_text_color": "#FFFFFF"
+              },
+              "elements": []
+            },
+            {
+              "id": "0000004",
+              "elType": "widget",
+              "widgetType": "button",
+              "settings": {
+                "text": "اوتلت",
+                "link": {
+                  "url": "/outlet/"
+                },
+                "background_color": "#8B1026",
+                "button_text_color": "#FFFFFF"
+              },
+              "elements": []
+            },
+            {
+              "id": "0000005",
+              "elType": "widget",
+              "widgetType": "button",
+              "settings": {
+                "text": "حساب کاربری",
+                "link": {
+                  "url": "/my-account/"
+                },
+                "background_color": "#8B1026",
+                "button_text_color": "#FFFFFF"
+              },
+              "elements": []
+            },
+            {
+              "id": "0000006",
+              "elType": "widget",
+              "widgetType": "button",
+              "settings": {
+                "text": "سبد خرید",
+                "link": {
+                  "url": "/cart/"
+                },
+                "background_color": "#8B1026",
+                "button_text_color": "#FFFFFF"
+              },
+              "elements": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "0000019",
+      "elType": "container",
+      "isInner": false,
+      "settings": {
+        "_title": "بنر زمستان",
+        "content_width": "boxed",
+        "boxed_width": {
+          "unit": "px",
+          "size": 1320
+        },
+        "flex_direction": "column"
+      },
+      "elements": [
+        {
+          "id": "0000015",
+          "elType": "widget",
+          "widgetType": "image",
+          "settings": {
+            "image": {
+              "url": "{{ROMERO_ASSET:winter-banner.jpg}}",
+              "id": 0,
+              "alt": "کالکشن زمستانی زنانه رومرو"
+            },
+            "image_size": "full"
+          },
+          "elements": []
+        },
+        {
+          "id": "0000016",
+          "elType": "widget",
+          "widgetType": "heading",
+          "settings": {
+            "title": "زمستان، به سبک تو",
+            "header_size": "h1",
+            "title_color": "#202124"
+          },
+          "elements": []
+        },
+        {
+          "id": "0000017",
+          "elType": "widget",
+          "widgetType": "text-editor",
+          "settings": {
+            "editor": "<p>کالکشن جدید زنانه</p>"
+          },
+          "elements": []
+        },
+        {
+          "id": "0000018",
+          "elType": "widget",
+          "widgetType": "button",
+          "settings": {
+            "text": "مشاهدهٔ کالکشن",
+            "link": {
+              "url": "/p-c/women-winter-sets/"
+            },
+            "background_color": "#8B1026",
+            "button_text_color": "#FFFFFF"
+          },
+          "elements": []
+        }
+      ]
+    },
+    {
+      "id": "000001a",
+      "elType": "container",
+      "isInner": false,
+      "settings": {
+        "_title": "دسته‌های زنانه",
+        "content_width": "boxed",
+        "boxed_width": {
+          "unit": "px",
+          "size": 1320
+        },
+        "flex_direction": "column",
+        "flex_wrap": "wrap"
+      },
+      "elements": [
+        {
+          "id": "0000009",
+          "elType": "widget",
+          "widgetType": "button",
+          "settings": {
+            "text": "کت و پالتو",
+            "link": {
+              "url": "/p-c/women-coats-and-jackets/"
+            },
+            "background_color": "#8B1026",
+            "button_text_color": "#FFFFFF"
+          },
+          "elements": []
+        },
+        {
+          "id": "000000a",
+          "elType": "widget",
+          "widgetType": "button",
+          "settings": {
+            "text": "شلوار و جین",
+            "link": {
+              "url": "/p-c/women-jeans/"
+            },
+            "background_color": "#8B1026",
+            "button_text_color": "#FFFFFF"
+          },
+          "elements": []
+        },
+        {
+          "id": "000000b",
+          "elType": "widget",
+          "widgetType": "button",
+          "settings": {
+            "text": "شومیز",
+            "link": {
+              "url": "/p-c/women-blouses/"
+            },
+            "background_color": "#8B1026",
+            "button_text_color": "#FFFFFF"
+          },
+          "elements": []
+        },
+        {
+          "id": "000000c",
+          "elType": "widget",
+          "widgetType": "button",
+          "settings": {
+            "text": "تیشرت",
+            "link": {
+              "url": "/p-c/women-t-shirts/"
+            },
+            "background_color": "#8B1026",
+            "button_text_color": "#FFFFFF"
+          },
+          "elements": []
+        },
+        {
+          "id": "000000d",
+          "elType": "widget",
+          "widgetType": "button",
+          "settings": {
+            "text": "هودی و سویشرت",
+            "link": {
+              "url": "/p-c/women-hoodies-and-sweatshirts/"
+            },
+            "background_color": "#8B1026",
+            "button_text_color": "#FFFFFF"
+          },
+          "elements": []
+        },
+        {
+          "id": "000000e",
+          "elType": "widget",
+          "widgetType": "button",
+          "settings": {
+            "text": "پیراهن زنانه",
+            "link": {
+              "url": "/p-c/women-dresses/"
+            },
+            "background_color": "#8B1026",
+            "button_text_color": "#FFFFFF"
+          },
+          "elements": []
+        },
+        {
+          "id": "000000f",
+          "elType": "widget",
+          "widgetType": "button",
+          "settings": {
+            "text": "کیف زنانه",
+            "link": {
+              "url": "/p-c/women-bags/"
+            },
+            "background_color": "#8B1026",
+            "button_text_color": "#FFFFFF"
+          },
+          "elements": []
+        },
+        {
+          "id": "0000010",
+          "elType": "widget",
+          "widgetType": "button",
+          "settings": {
+            "text": "عینک آفتابی",
+            "link": {
+              "url": "/p-c/women-sunglasses/"
+            },
+            "background_color": "#8B1026",
+            "button_text_color": "#FFFFFF"
+          },
+          "elements": []
+        },
+        {
+          "id": "0000011",
+          "elType": "widget",
+          "widgetType": "button",
+          "settings": {
+            "text": "کفش",
+            "link": {
+              "url": "/p-c/women-shoes/"
+            },
+            "background_color": "#8B1026",
+            "button_text_color": "#FFFFFF"
+          },
+          "elements": []
+        },
+        {
+          "id": "0000012",
+          "elType": "widget",
+          "widgetType": "button",
+          "settings": {
+            "text": "زیورآلات",
+            "link": {
+              "url": "/p-c/women-necklaces/"
+            },
+            "background_color": "#8B1026",
+            "button_text_color": "#FFFFFF"
+          },
+          "elements": []
+        },
+        {
+          "id": "0000013",
+          "elType": "widget",
+          "widgetType": "button",
+          "settings": {
+            "text": "لباس بافت",
+            "link": {
+              "url": "/p-c/women-knitwear/"
+            },
+            "background_color": "#8B1026",
+            "button_text_color": "#FFFFFF"
+          },
+          "elements": []
+        },
+        {
+          "id": "0000014",
+          "elType": "widget",
+          "widgetType": "button",
+          "settings": {
+            "text": "ست اسپرت",
+            "link": {
+              "url": "/p-c/women-activewear-sets/"
+            },
+            "background_color": "#8B1026",
+            "button_text_color": "#FFFFFF"
+          },
+          "elements": []
+        }
+      ]
+    },
+    {
+      "id": "000001d",
+      "elType": "container",
+      "isInner": false,
+      "settings": {
+        "_title": "تازه‌های رومرو",
+        "content_width": "boxed",
+        "boxed_width": {
+          "unit": "px",
+          "size": 1320
+        },
+        "flex_direction": "column"
+      },
+      "elements": [
+        {
+          "id": "000001b",
+          "elType": "widget",
+          "widgetType": "heading",
+          "settings": {
+            "title": "تازه‌های رومرو",
+            "header_size": "h2",
+            "title_color": "#202124"
+          },
+          "elements": []
+        },
+        {
+          "id": "000001c",
+          "elType": "widget",
+          "widgetType": "shortcode",
+          "settings": {
+            "shortcode": "[products limit=\"8\" columns=\"4\" orderby=\"date\" order=\"DESC\"]"
+          },
+          "elements": []
+        }
+      ]
+    },
+    {
+      "id": "0000020",
+      "elType": "container",
+      "isInner": false,
+      "settings": {
+        "_title": "رگال سه‌بعدی",
+        "content_width": "boxed",
+        "boxed_width": {
+          "unit": "px",
+          "size": 1320
+        },
+        "flex_direction": "column"
+      },
+      "elements": [
+        {
+          "id": "000001e",
+          "elType": "widget",
+          "widgetType": "heading",
+          "settings": {
+            "title": "ROMERO STYLE RACK",
+            "header_size": "h2",
+            "title_color": "#202124"
+          },
+          "elements": []
+        },
+        {
+          "id": "000001f",
+          "elType": "widget",
+          "widgetType": "text-editor",
+          "settings": {
+            "editor": "<p>این بخش پس از نصب ویجت اختصاصی رگال تکمیل می‌شود.</p>"
+          },
+          "elements": []
+        }
+      ]
+    },
+    {
+      "id": "0000023",
+      "elType": "container",
+      "isInner": false,
+      "settings": {
+        "_title": "خرید بر اساس استایل",
+        "content_width": "boxed",
+        "boxed_width": {
+          "unit": "px",
+          "size": 1320
+        },
+        "flex_direction": "column"
+      },
+      "elements": [
+        {
+          "id": "0000021",
+          "elType": "widget",
+          "widgetType": "heading",
+          "settings": {
+            "title": "استایلت را با رومرو بساز",
+            "header_size": "h2",
+            "title_color": "#202124"
+          },
+          "elements": []
+        },
+        {
+          "id": "0000022",
+          "elType": "widget",
+          "widgetType": "text-editor",
+          "settings": {
+            "editor": "<p>روی هر قسمت عکس بزن و آیتم‌های این استایل را کشف کن.</p>"
+          },
+          "elements": []
+        }
+      ]
+    },
+    {
+      "id": "0000026",
+      "elType": "container",
+      "isInner": false,
+      "settings": {
+        "_title": "تخفیف‌دارها",
+        "content_width": "boxed",
+        "boxed_width": {
+          "unit": "px",
+          "size": 1320
+        },
+        "flex_direction": "column"
+      },
+      "elements": [
+        {
+          "id": "0000024",
+          "elType": "widget",
+          "widgetType": "heading",
+          "settings": {
+            "title": "تخفیف‌دارها",
+            "header_size": "h2",
+            "title_color": "#202124"
+          },
+          "elements": []
+        },
+        {
+          "id": "0000025",
+          "elType": "widget",
+          "widgetType": "shortcode",
+          "settings": {
+            "shortcode": "[sale_products limit=\"8\" columns=\"4\"]"
+          },
+          "elements": []
+        }
+      ]
+    },
+    {
+      "id": "0000031",
+      "elType": "container",
+      "isInner": false,
+      "settings": {
+        "_title": "کالکشن‌های رومرو",
+        "content_width": "boxed",
+        "boxed_width": {
+          "unit": "px",
+          "size": 1320
+        },
+        "flex_direction": "column"
+      },
+      "elements": [
+        {
+          "id": "0000030",
+          "elType": "widget",
+          "widgetType": "heading",
+          "settings": {
+            "title": "از رومرو، برای استایل تو",
+            "header_size": "h2",
+            "title_color": "#202124"
+          },
+          "elements": []
+        },
+        {
+          "id": "0000029",
+          "elType": "container",
+          "isInner": false,
+          "settings": {
+            "_title": "استایل خیابانی",
+            "content_width": "boxed",
+            "boxed_width": {
+              "unit": "px",
+              "size": 1320
+            },
+            "flex_direction": "column"
+          },
+          "elements": [
+            {
+              "id": "0000027",
+              "elType": "widget",
+              "widgetType": "image",
+              "settings": {
+                "image": {
+                  "url": "https://images.unsplash.com/photo-1539109136881-3be0616acf4b?auto=format&fit=crop&w=800&q=82",
+                  "id": 0,
+                  "alt": "استایل خیابانی"
+                },
+                "image_size": "full"
+              },
+              "elements": []
+            },
+            {
+              "id": "0000028",
+              "elType": "widget",
+              "widgetType": "button",
+              "settings": {
+                "text": "استایل خیابانی",
+                "link": {
+                  "url": "/p-c/women-streetwear/"
+                },
+                "background_color": "#8B1026",
+                "button_text_color": "#FFFFFF"
+              },
+              "elements": []
+            }
+          ]
+        },
+        {
+          "id": "000002c",
+          "elType": "container",
+          "isInner": false,
+          "settings": {
+            "_title": "کژوال روزمره",
+            "content_width": "boxed",
+            "boxed_width": {
+              "unit": "px",
+              "size": 1320
+            },
+            "flex_direction": "column"
+          },
+          "elements": [
+            {
+              "id": "000002a",
+              "elType": "widget",
+              "widgetType": "image",
+              "settings": {
+                "image": {
+                  "url": "https://images.unsplash.com/photo-1544441893-675973e31985?auto=format&fit=crop&w=800&q=82",
+                  "id": 0,
+                  "alt": "کژوال روزمره"
+                },
+                "image_size": "full"
+              },
+              "elements": []
+            },
+            {
+              "id": "000002b",
+              "elType": "widget",
+              "widgetType": "button",
+              "settings": {
+                "text": "کژوال روزمره",
+                "link": {
+                  "url": "/p-c/women-casual-wear/"
+                },
+                "background_color": "#8B1026",
+                "button_text_color": "#FFFFFF"
+              },
+              "elements": []
+            }
+          ]
+        },
+        {
+          "id": "000002f",
+          "elType": "container",
+          "isInner": false,
+          "settings": {
+            "_title": "اکسسوری‌های استایل تو؛ مجموعه گردنبندهای زنانه",
+            "content_width": "boxed",
+            "boxed_width": {
+              "unit": "px",
+              "size": 1320
+            },
+            "flex_direction": "column"
+          },
+          "elements": [
+            {
+              "id": "000002d",
+              "elType": "widget",
+              "widgetType": "image",
+              "settings": {
+                "image": {
+                  "url": "{{ROMERO_SOURCE:products/samples/sample-necklaces-4.jpg}}",
+                  "id": 0,
+                  "alt": "اکسسوری‌های استایل تو؛ مجموعه گردنبندهای زنانه"
+                },
+                "image_size": "full"
+              },
+              "elements": []
+            },
+            {
+              "id": "000002e",
+              "elType": "widget",
+              "widgetType": "button",
+              "settings": {
+                "text": "اکسسوری‌های استایل تو؛ مجموعه گردنبندهای زنانه",
+                "link": {
+                  "url": "/p-c/women-accessories/"
+                },
+                "background_color": "#8B1026",
+                "button_text_color": "#FFFFFF"
+              },
+              "elements": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "0000039",
+      "elType": "container",
+      "isInner": false,
+      "settings": {
+        "_title": "فوتر رومرو",
+        "content_width": "boxed",
+        "boxed_width": {
+          "unit": "px",
+          "size": 1320
+        },
+        "flex_direction": "column"
+      },
+      "elements": [
+        {
+          "id": "0000032",
+          "elType": "widget",
+          "widgetType": "heading",
+          "settings": {
+            "title": "ROMERO COLLECTION",
+            "header_size": "h2",
+            "title_color": "#202124"
+          },
+          "elements": []
+        },
+        {
+          "id": "0000033",
+          "elType": "widget",
+          "widgetType": "text-editor",
+          "settings": {
+            "editor": "<p>استایل خودت را زندگی کن.</p>"
+          },
+          "elements": []
+        },
+        {
+          "id": "0000034",
+          "elType": "widget",
+          "widgetType": "button",
+          "settings": {
+            "text": "تماس با رومرو",
+            "link": {
+              "url": "tel:+989381113867"
+            },
+            "background_color": "#8B1026",
+            "button_text_color": "#FFFFFF"
+          },
+          "elements": []
+        },
+        {
+          "id": "0000035",
+          "elType": "widget",
+          "widgetType": "button",
+          "settings": {
+            "text": "اینستاگرام رومرو",
+            "link": {
+              "url": "https://instagram.com/romero__collection"
+            },
+            "background_color": "#8B1026",
+            "button_text_color": "#FFFFFF"
+          },
+          "elements": []
+        },
+        {
+          "id": "0000036",
+          "elType": "widget",
+          "widgetType": "button",
+          "settings": {
+            "text": "فروشگاه",
+            "link": {
+              "url": "/shop/"
+            },
+            "background_color": "#8B1026",
+            "button_text_color": "#FFFFFF"
+          },
+          "elements": []
+        },
+        {
+          "id": "0000037",
+          "elType": "widget",
+          "widgetType": "button",
+          "settings": {
+            "text": "درباره رومرو",
+            "link": {
+              "url": "/about-us/"
+            },
+            "background_color": "#8B1026",
+            "button_text_color": "#FFFFFF"
+          },
+          "elements": []
+        },
+        {
+          "id": "0000038",
+          "elType": "widget",
+          "widgetType": "button",
+          "settings": {
+            "text": "ارتباط با ما",
+            "link": {
+              "url": "/contact-us/"
+            },
+            "background_color": "#8B1026",
+            "button_text_color": "#FFFFFF"
+          },
+          "elements": []
+        }
+      ]
+    }
+  ]
+}
