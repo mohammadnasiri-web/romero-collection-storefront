@@ -1,0 +1,133 @@
+<!-- Place this HTML widget in the shared Elementor header alongside its existing Romero mega menu. -->
+<style>
+  .romero-mobile-nav { display: none; }
+  @media (max-width: 767px) {
+    .romero-mobile-nav {
+      position: fixed;
+      z-index: 10001;
+      inset: auto 0 0;
+      display: grid;
+      grid-template-columns: repeat(5, minmax(0, 1fr));
+      min-height: calc(65px + env(safe-area-inset-bottom, 0px));
+      padding: 3px 4px calc(3px + env(safe-area-inset-bottom, 0px));
+      background: #fff;
+      border-top: 1px solid #e8e4e6;
+      box-shadow: 0 -3px 12px rgb(32 33 36 / 7%);
+      font: inherit;
+      direction: rtl;
+    }
+    .romero-mobile-nav > :is(a, button, span) {
+      display: grid;
+      grid-template-rows: 23px auto;
+      align-content: center;
+      justify-items: center;
+      min-height: 48px;
+      padding: 3px 0;
+      background: transparent;
+      border: 0;
+      border-radius: 0;
+      color: #202124;
+      font: inherit;
+      font-size: clamp(9px, 2.8vw, 11px);
+      line-height: 1.4;
+      text-align: center;
+      text-decoration: none;
+    }
+    .romero-mobile-nav button { cursor: pointer; }
+    .romero-mobile-nav [aria-current="page"],
+    .romero-mobile-nav [aria-expanded="true"] { color: #8b1026; font-weight: 700; }
+    .romero-mobile-nav [aria-disabled="true"] { color: #69656a; }
+    .romero-mobile-nav :focus-visible { outline: 2px solid #8b1026; outline-offset: -2px; }
+    .romero-mobile-nav .romero-mobile-icon { position: relative; font-size: 19px; line-height: 1; }
+    .romero-mobile-nav [data-romero-cart-count] {
+      position: absolute;
+      inset: -4px 13px auto auto;
+      min-width: 16px;
+      padding: 1px 3px;
+      border-radius: 10px;
+      background: #8b1026;
+      color: #fff;
+      font-size: 10px;
+      line-height: 1.4;
+    }
+    @media (max-width: 760px) {
+      body:has(.romero-mobile-nav button[aria-controls]) :is([data-id="175e9957"], [data-id="280d517b"]) .romero-mega-toggle:not(.romero-mobile-nav button),
+      body:has(.romero-mobile-nav button[aria-controls]) :is([data-id="175e9957"], [data-id="280d517b"]) .elementor-widget-button:has(a:is([href*="/cart/"], [href*="/my-account/"])) {
+        display: none !important;
+      }
+      body:has(.romero-mobile-nav button[aria-controls]) :is([data-id="175e9957"], [data-id="280d517b"]) .romero-mega.is-open {
+        bottom: calc(65px + env(safe-area-inset-bottom, 0px)) !important;
+      }
+    }
+  }
+</style>
+<nav class="romero-mobile-nav" aria-label="ناوبری موبایل">
+  <a href="/"><span class="romero-mobile-icon" aria-hidden="true">⌂</span>خانه</a>
+  <button type="button" class="romero-mega-toggle" aria-expanded="false">
+    <span class="romero-mobile-icon" aria-hidden="true">▦</span>دسته‌بندی‌ها
+  </button>
+  <span aria-disabled="true"><span class="romero-mobile-icon" aria-hidden="true">♡</span>علاقه‌مندی</span>
+  <a href="/cart/">
+    <span class="romero-mobile-icon" aria-hidden="true">🛒<span data-romero-cart-count hidden></span></span>
+    سبد خرید
+  </a>
+  <a href="/my-account/"><span class="romero-mobile-icon" aria-hidden="true">♙</span>حساب کاربری</a>
+</nav>
+<script>
+  (() => {
+    const nav = document.currentScript.previousElementSibling;
+    const viewport = matchMedia('(max-width: 767px)');
+    const category = nav.querySelector('button');
+    const cartLink = nav.querySelector('a[href="/cart/"]');
+    const badge = nav.querySelector('[data-romero-cart-count]');
+    const formatter = new Intl.NumberFormat('fa-IR');
+    const currentPath = location.pathname.replace(/\/$/, '');
+    let activeRequest;
+
+    nav.querySelectorAll('a').forEach((link) => {
+      if (new URL(link.href).pathname.replace(/\/$/, '') === currentPath) {
+        link.setAttribute('aria-current', 'page');
+      }
+    });
+
+    function disableMissingMenu() {
+      if (!category.hasAttribute('aria-controls')) {
+        category.disabled = true;
+        category.setAttribute('aria-disabled', 'true');
+      }
+    }
+
+    async function updateCartCount() {
+      if (!viewport.matches) return;
+      activeRequest?.abort();
+      const request = new AbortController();
+      activeRequest = request;
+      try {
+        const response = await fetch('/wp-json/wc/store/v1/cart', {
+          credentials: 'same-origin',
+          cache: 'no-store',
+          signal: request.signal
+        });
+        if (!response.ok) return;
+        const { items_count: count } = await response.json();
+        if (!Number.isSafeInteger(count) || count < 0 || request.signal.aborted) return;
+        const label = formatter.format(count);
+        badge.textContent = label;
+        badge.hidden = count === 0;
+        cartLink.setAttribute('aria-label', 'سبد خرید، ' + label + ' کالا');
+      } catch {
+        // Keep the cart link usable if the Store API is unavailable.
+      }
+    }
+
+    window.addEventListener('load', disableMissingMenu, { once: true });
+    window.addEventListener('pageshow', updateCartCount);
+    viewport.addEventListener('change', updateCartCount);
+    document.addEventListener('wc-blocks_added_to_cart', updateCartCount);
+    document.addEventListener('wc-blocks_removed_from_cart', updateCartCount);
+    window.jQuery?.(document.body).on(
+      'added_to_cart removed_from_cart updated_wc_div',
+      updateCartCount
+    );
+  })();
+</script>
